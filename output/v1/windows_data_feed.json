@@ -34462,7 +34462,7 @@
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-32215"
             },
             "CVE-2026-32216": {
-              "severity": "Important",
+              "severity": "Moderate",
               "cvss_score": 5.5,
               "actively_exploited": false,
               "in_kev": false,
@@ -34910,40 +34910,26 @@
           "ProductVersion": "10.0.28000.1575",
           "SecurityInfo": "https://support.microsoft.com/help/5077179",
           "CVEs": {
-            "CVE-2026-21519": {
+            "CVE-2026-20846": {
+              "severity": "Important",
+              "cvss_score": 7.5,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-20846"
+            },
+            "CVE-2026-21231": {
               "severity": "Important",
               "cvss_score": 7.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21519"
-            },
-            "CVE-2026-21248": {
-              "severity": "Important",
-              "cvss_score": 7.3,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21248"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21231"
             },
-            "CVE-2026-21247": {
+            "CVE-2026-21232": {
               "severity": "Important",
-              "cvss_score": 7.3,
+              "cvss_score": 7.8,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21247"
-            },
-            "CVE-2026-21242": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21242"
-            },
-            "CVE-2026-21235": {
-              "severity": "Important",
-              "cvss_score": 7.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21235"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21232"
             },
             "CVE-2026-21234": {
               "severity": "Important",
@@ -34952,6 +34938,13 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21234"
             },
+            "CVE-2026-21235": {
+              "severity": "Important",
+              "cvss_score": 7.3,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21235"
+            },
             "CVE-2026-21236": {
               "severity": "Important",
               "cvss_score": 7.8,
@@ -34959,82 +34952,19 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21236"
             },
-            "CVE-2026-21533": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21533"
-            },
-            "CVE-2026-21513": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21513"
-            },
-            "CVE-2026-21510": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21510"
-            },
-            "CVE-2026-21525": {
-              "severity": "Moderate",
-              "cvss_score": 6.2,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21525"
-            },
-            "CVE-2026-21508": {
+            "CVE-2026-21237": {
               "severity": "Important",
               "cvss_score": 7.0,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21508"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21237"
             },
-            "CVE-2026-21255": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21255"
-            },
-            "CVE-2026-21253": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21253"
-            },
-            "CVE-2026-21250": {
+            "CVE-2026-21238": {
               "severity": "Important",
               "cvss_score": 7.8,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21250"
-            },
-            "CVE-2026-21249": {
-              "severity": "Important",
-              "cvss_score": 3.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21249"
-            },
-            "CVE-2026-21245": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21245"
-            },
-            "CVE-2026-21244": {
-              "severity": "Important",
-              "cvss_score": 7.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21244"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21238"
             },
             "CVE-2026-21240": {
               "severity": "Important",
@@ -35050,40 +34980,110 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21241"
             },
-            "CVE-2026-21238": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21238"
-            },
-            "CVE-2026-21237": {
+            "CVE-2026-21242": {
               "severity": "Important",
               "cvss_score": 7.0,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21237"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21242"
             },
-            "CVE-2026-21232": {
+            "CVE-2026-21244": {
+              "severity": "Important",
+              "cvss_score": 7.3,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21244"
+            },
+            "CVE-2026-21245": {
               "severity": "Important",
               "cvss_score": 7.8,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21232"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21245"
             },
-            "CVE-2026-21231": {
+            "CVE-2026-21247": {
+              "severity": "Important",
+              "cvss_score": 7.3,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21247"
+            },
+            "CVE-2026-21248": {
+              "severity": "Important",
+              "cvss_score": 7.3,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21248"
+            },
+            "CVE-2026-21249": {
+              "severity": "Important",
+              "cvss_score": 3.3,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21249"
+            },
+            "CVE-2026-21250": {
               "severity": "Important",
               "cvss_score": 7.8,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21231"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21250"
             },
-            "CVE-2026-20846": {
+            "CVE-2026-21253": {
               "severity": "Important",
-              "cvss_score": 7.5,
+              "cvss_score": 7.0,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-20846"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21253"
+            },
+            "CVE-2026-21255": {
+              "severity": "Important",
+              "cvss_score": 8.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21255"
+            },
+            "CVE-2026-21508": {
+              "severity": "Important",
+              "cvss_score": 7.0,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21508"
+            },
+            "CVE-2026-21510": {
+              "severity": "Important",
+              "cvss_score": 8.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21510"
+            },
+            "CVE-2026-21513": {
+              "severity": "Important",
+              "cvss_score": 8.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21513"
+            },
+            "CVE-2026-21519": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21519"
+            },
+            "CVE-2026-21525": {
+              "severity": "Moderate",
+              "cvss_score": 6.2,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21525"
+            },
+            "CVE-2026-21533": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21533"
             }
           },
           "ActivelyExploitedCVEs": [
@@ -57681,6 +57681,13 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-32156"
             },
+            "CVE-2026-32157": {
+              "severity": "Critical",
+              "cvss_score": 8.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-32157"
+            },
             "CVE-2026-32158": {
               "severity": "Important",
               "cvss_score": 7.8,
@@ -57910,7 +57917,7 @@
             "CVE-2026-32202",
             "CVE-2026-33824"
           ],
-          "UniqueCVEsCount": 122,
+          "UniqueCVEsCount": 123,
           "DaysSincePreviousRelease": 14,
           "Supersedes": "5079473",
           "PatchTuesdayRelease": true
@@ -58245,33 +58252,26 @@
           "ProductVersion": "10.0.26200.7840",
           "SecurityInfo": "https://support.microsoft.com/help/5077181",
           "CVEs": {
-            "CVE-2026-21519": {
+            "CVE-2026-20846": {
+              "severity": "Important",
+              "cvss_score": 7.5,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-20846"
+            },
+            "CVE-2026-21231": {
               "severity": "Important",
               "cvss_score": 7.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21519"
-            },
-            "CVE-2026-21248": {
-              "severity": "Important",
-              "cvss_score": 7.3,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21248"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21231"
             },
-            "CVE-2026-21247": {
+            "CVE-2026-21232": {
               "severity": "Important",
-              "cvss_score": 7.3,
+              "cvss_score": 7.8,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21247"
-            },
-            "CVE-2026-21242": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21242"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21232"
             },
             "CVE-2026-21234": {
               "severity": "Important",
@@ -58287,82 +58287,26 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21236"
             },
-            "CVE-2026-21533": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21533"
-            },
-            "CVE-2026-21513": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21513"
-            },
-            "CVE-2026-21510": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21510"
-            },
-            "CVE-2026-21525": {
-              "severity": "Moderate",
-              "cvss_score": 6.2,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21525"
-            },
-            "CVE-2026-21508": {
+            "CVE-2026-21237": {
               "severity": "Important",
               "cvss_score": 7.0,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21508"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21237"
             },
-            "CVE-2026-21255": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21255"
-            },
-            "CVE-2026-21253": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21253"
-            },
-            "CVE-2026-21250": {
+            "CVE-2026-21238": {
               "severity": "Important",
               "cvss_score": 7.8,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21250"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21238"
             },
-            "CVE-2026-21249": {
-              "severity": "Important",
-              "cvss_score": 3.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21249"
-            },
-            "CVE-2026-21245": {
+            "CVE-2026-21239": {
               "severity": "Important",
               "cvss_score": 7.8,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21245"
-            },
-            "CVE-2026-21244": {
-              "severity": "Important",
-              "cvss_score": 7.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21244"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21239"
             },
             "CVE-2026-21240": {
               "severity": "Important",
@@ -58378,40 +58322,26 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21241"
             },
-            "CVE-2026-21239": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21239"
-            },
-            "CVE-2026-21238": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21238"
-            },
-            "CVE-2026-21237": {
+            "CVE-2026-21242": {
               "severity": "Important",
               "cvss_score": 7.0,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21237"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21242"
             },
-            "CVE-2026-21232": {
+            "CVE-2026-21244": {
+              "severity": "Important",
+              "cvss_score": 7.3,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21244"
+            },
+            "CVE-2026-21245": {
               "severity": "Important",
               "cvss_score": 7.8,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21232"
-            },
-            "CVE-2026-21231": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21231"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21245"
             },
             "CVE-2026-21246": {
               "severity": "Important",
@@ -58420,12 +58350,89 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21246"
             },
-            "CVE-2026-20846": {
+            "CVE-2026-21247": {
               "severity": "Important",
-              "cvss_score": 7.5,
+              "cvss_score": 7.3,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-20846"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21247"
+            },
+            "CVE-2026-21248": {
+              "severity": "Important",
+              "cvss_score": 7.3,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21248"
+            },
+            "CVE-2026-21249": {
+              "severity": "Important",
+              "cvss_score": 3.3,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21249"
+            },
+            "CVE-2026-21250": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21250"
+            },
+            "CVE-2026-21253": {
+              "severity": "Important",
+              "cvss_score": 7.0,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21253"
+            },
+            "CVE-2026-21255": {
+              "severity": "Important",
+              "cvss_score": 8.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21255"
+            },
+            "CVE-2026-21508": {
+              "severity": "Important",
+              "cvss_score": 7.0,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21508"
+            },
+            "CVE-2026-21510": {
+              "severity": "Important",
+              "cvss_score": 8.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21510"
+            },
+            "CVE-2026-21513": {
+              "severity": "Important",
+              "cvss_score": 8.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21513"
+            },
+            "CVE-2026-21519": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21519"
+            },
+            "CVE-2026-21525": {
+              "severity": "Moderate",
+              "cvss_score": 6.2,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21525"
+            },
+            "CVE-2026-21533": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21533"
             }
           },
           "ActivelyExploitedCVEs": [
@@ -81964,6 +81971,13 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-32156"
             },
+            "CVE-2026-32157": {
+              "severity": "Critical",
+              "cvss_score": 8.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-32157"
+            },
             "CVE-2026-32158": {
               "severity": "Important",
               "cvss_score": 7.8,
@@ -82193,7 +82207,7 @@
             "CVE-2026-32202",
             "CVE-2026-33824"
           ],
-          "UniqueCVEsCount": 122,
+          "UniqueCVEsCount": 123,
           "DaysSincePreviousRelease": 14,
           "Supersedes": "5078740",
           "PatchTuesdayRelease": true
@@ -82528,33 +82542,33 @@
           "ProductVersion": "10.0.26100.7840",
           "SecurityInfo": "https://support.microsoft.com/help/5077181",
           "CVEs": {
-            "CVE-2026-21519": {
+            "CVE-2026-20846": {
+              "severity": "Important",
+              "cvss_score": 7.5,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-20846"
+            },
+            "CVE-2026-21222": {
+              "severity": "Important",
+              "cvss_score": 5.5,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21222"
+            },
+            "CVE-2026-21231": {
               "severity": "Important",
               "cvss_score": 7.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21519"
-            },
-            "CVE-2026-21248": {
-              "severity": "Important",
-              "cvss_score": 7.3,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21248"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21231"
             },
-            "CVE-2026-21247": {
+            "CVE-2026-21232": {
               "severity": "Important",
-              "cvss_score": 7.3,
+              "cvss_score": 7.8,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21247"
-            },
-            "CVE-2026-21242": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21242"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21232"
             },
             "CVE-2026-21234": {
               "severity": "Important",
@@ -82570,82 +82584,26 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21236"
             },
-            "CVE-2026-21533": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21533"
-            },
-            "CVE-2026-21513": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21513"
-            },
-            "CVE-2026-21510": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21510"
-            },
-            "CVE-2026-21525": {
-              "severity": "Moderate",
-              "cvss_score": 6.2,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21525"
-            },
-            "CVE-2026-21508": {
+            "CVE-2026-21237": {
               "severity": "Important",
               "cvss_score": 7.0,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21508"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21237"
             },
-            "CVE-2026-21255": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21255"
-            },
-            "CVE-2026-21253": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21253"
-            },
-            "CVE-2026-21250": {
+            "CVE-2026-21238": {
               "severity": "Important",
               "cvss_score": 7.8,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21250"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21238"
             },
-            "CVE-2026-21249": {
-              "severity": "Important",
-              "cvss_score": 3.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21249"
-            },
-            "CVE-2026-21245": {
+            "CVE-2026-21239": {
               "severity": "Important",
               "cvss_score": 7.8,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21245"
-            },
-            "CVE-2026-21244": {
-              "severity": "Important",
-              "cvss_score": 7.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21244"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21239"
             },
             "CVE-2026-21240": {
               "severity": "Important",
@@ -82661,47 +82619,26 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21241"
             },
-            "CVE-2026-21239": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21239"
-            },
-            "CVE-2026-21238": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21238"
-            },
-            "CVE-2026-21237": {
+            "CVE-2026-21242": {
               "severity": "Important",
               "cvss_score": 7.0,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21237"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21242"
             },
-            "CVE-2026-21232": {
+            "CVE-2026-21244": {
+              "severity": "Important",
+              "cvss_score": 7.3,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21244"
+            },
+            "CVE-2026-21245": {
               "severity": "Important",
               "cvss_score": 7.8,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21232"
-            },
-            "CVE-2026-21231": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21231"
-            },
-            "CVE-2026-21222": {
-              "severity": "Important",
-              "cvss_score": 5.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21222"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21245"
             },
             "CVE-2026-21246": {
               "severity": "Important",
@@ -82710,12 +82647,89 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21246"
             },
-            "CVE-2026-20846": {
+            "CVE-2026-21247": {
               "severity": "Important",
-              "cvss_score": 7.5,
+              "cvss_score": 7.3,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-20846"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21247"
+            },
+            "CVE-2026-21248": {
+              "severity": "Important",
+              "cvss_score": 7.3,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21248"
+            },
+            "CVE-2026-21249": {
+              "severity": "Important",
+              "cvss_score": 3.3,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21249"
+            },
+            "CVE-2026-21250": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21250"
+            },
+            "CVE-2026-21253": {
+              "severity": "Important",
+              "cvss_score": 7.0,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21253"
+            },
+            "CVE-2026-21255": {
+              "severity": "Important",
+              "cvss_score": 8.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21255"
+            },
+            "CVE-2026-21508": {
+              "severity": "Important",
+              "cvss_score": 7.0,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21508"
+            },
+            "CVE-2026-21510": {
+              "severity": "Important",
+              "cvss_score": 8.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21510"
+            },
+            "CVE-2026-21513": {
+              "severity": "Important",
+              "cvss_score": 8.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21513"
+            },
+            "CVE-2026-21519": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21519"
+            },
+            "CVE-2026-21525": {
+              "severity": "Moderate",
+              "cvss_score": 6.2,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21525"
+            },
+            "CVE-2026-21533": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21533"
             }
           },
           "ActivelyExploitedCVEs": [
@@ -102912,6 +102926,13 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-32156"
             },
+            "CVE-2026-32157": {
+              "severity": "Critical",
+              "cvss_score": 8.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-32157"
+            },
             "CVE-2026-32158": {
               "severity": "Important",
               "cvss_score": 7.8,
@@ -103099,7 +103120,7 @@
             "CVE-2026-32202",
             "CVE-2026-33824"
           ],
-          "UniqueCVEsCount": 116,
+          "UniqueCVEsCount": 117,
           "DaysSincePreviousRelease": 35,
           "Supersedes": "5078883",
           "PatchTuesdayRelease": true
@@ -103410,40 +103431,33 @@
           "ProductVersion": "10.0.22631.6649",
           "SecurityInfo": "https://support.microsoft.com/help/5075941",
           "CVEs": {
-            "CVE-2026-21519": {
+            "CVE-2026-20846": {
+              "severity": "Important",
+              "cvss_score": 7.5,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-20846"
+            },
+            "CVE-2026-21222": {
+              "severity": "Important",
+              "cvss_score": 5.5,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21222"
+            },
+            "CVE-2026-21231": {
               "severity": "Important",
               "cvss_score": 7.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21519"
-            },
-            "CVE-2026-21248": {
-              "severity": "Important",
-              "cvss_score": 7.3,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21248"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21231"
             },
-            "CVE-2026-21247": {
+            "CVE-2026-21232": {
               "severity": "Important",
-              "cvss_score": 7.3,
+              "cvss_score": 7.8,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21247"
-            },
-            "CVE-2026-21242": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21242"
-            },
-            "CVE-2026-21235": {
-              "severity": "Important",
-              "cvss_score": 7.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21235"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21232"
             },
             "CVE-2026-21234": {
               "severity": "Important",
@@ -103452,6 +103466,13 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21234"
             },
+            "CVE-2026-21235": {
+              "severity": "Important",
+              "cvss_score": 7.3,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21235"
+            },
             "CVE-2026-21236": {
               "severity": "Important",
               "cvss_score": 7.8,
@@ -103459,68 +103480,26 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21236"
             },
-            "CVE-2026-21533": {
+            "CVE-2026-21237": {
+              "severity": "Important",
+              "cvss_score": 7.0,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21237"
+            },
+            "CVE-2026-21238": {
               "severity": "Important",
               "cvss_score": 7.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21533"
-            },
-            "CVE-2026-21513": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21513"
-            },
-            "CVE-2026-21510": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21510"
-            },
-            "CVE-2026-21525": {
-              "severity": "Moderate",
-              "cvss_score": 6.2,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21525"
-            },
-            "CVE-2026-21508": {
-              "severity": "Important",
-              "cvss_score": 7.0,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21508"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21238"
             },
-            "CVE-2026-21255": {
+            "CVE-2026-21239": {
               "severity": "Important",
-              "cvss_score": 8.8,
+              "cvss_score": 7.8,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21255"
-            },
-            "CVE-2026-21253": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21253"
-            },
-            "CVE-2026-21249": {
-              "severity": "Important",
-              "cvss_score": 3.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21249"
-            },
-            "CVE-2026-21244": {
-              "severity": "Important",
-              "cvss_score": 7.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21244"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21239"
             },
             "CVE-2026-21240": {
               "severity": "Important",
@@ -103536,47 +103515,19 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21241"
             },
-            "CVE-2026-21239": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21239"
-            },
-            "CVE-2026-21238": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21238"
-            },
-            "CVE-2026-21237": {
+            "CVE-2026-21242": {
               "severity": "Important",
               "cvss_score": 7.0,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21237"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21242"
             },
-            "CVE-2026-21232": {
+            "CVE-2026-21244": {
               "severity": "Important",
-              "cvss_score": 7.8,
+              "cvss_score": 7.3,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21232"
-            },
-            "CVE-2026-21231": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21231"
-            },
-            "CVE-2026-21222": {
-              "severity": "Important",
-              "cvss_score": 5.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21222"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21244"
             },
             "CVE-2026-21246": {
               "severity": "Important",
@@ -103585,12 +103536,82 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21246"
             },
-            "CVE-2026-20846": {
+            "CVE-2026-21247": {
               "severity": "Important",
-              "cvss_score": 7.5,
+              "cvss_score": 7.3,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-20846"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21247"
+            },
+            "CVE-2026-21248": {
+              "severity": "Important",
+              "cvss_score": 7.3,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21248"
+            },
+            "CVE-2026-21249": {
+              "severity": "Important",
+              "cvss_score": 3.3,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21249"
+            },
+            "CVE-2026-21253": {
+              "severity": "Important",
+              "cvss_score": 7.0,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21253"
+            },
+            "CVE-2026-21255": {
+              "severity": "Important",
+              "cvss_score": 8.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21255"
+            },
+            "CVE-2026-21508": {
+              "severity": "Important",
+              "cvss_score": 7.0,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21508"
+            },
+            "CVE-2026-21510": {
+              "severity": "Important",
+              "cvss_score": 8.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21510"
+            },
+            "CVE-2026-21513": {
+              "severity": "Important",
+              "cvss_score": 8.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21513"
+            },
+            "CVE-2026-21519": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21519"
+            },
+            "CVE-2026-21525": {
+              "severity": "Moderate",
+              "cvss_score": 6.2,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21525"
+            },
+            "CVE-2026-21533": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21533"
             }
           },
           "ActivelyExploitedCVEs": [
@@ -124619,6 +124640,13 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-32156"
             },
+            "CVE-2026-32157": {
+              "severity": "Critical",
+              "cvss_score": 8.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-32157"
+            },
             "CVE-2026-32158": {
               "severity": "Important",
               "cvss_score": 7.8,
@@ -124785,7 +124813,7 @@
             "CVE-2026-32202",
             "CVE-2026-33824"
           ],
-          "UniqueCVEsCount": 101,
+          "UniqueCVEsCount": 102,
           "DaysSincePreviousRelease": 35,
           "Supersedes": "5078752",
           "PatchTuesdayRelease": true
@@ -125089,138 +125117,12 @@
           "ProductVersion": "10.0.17763.8389",
           "SecurityInfo": "https://support.microsoft.com/help/5075904",
           "CVEs": {
-            "CVE-2026-21519": {
+            "CVE-2026-20846": {
               "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21519"
-            },
-            "CVE-2026-21248": {
-              "severity": "Important",
-              "cvss_score": 7.3,
+              "cvss_score": 7.5,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21248"
-            },
-            "CVE-2026-21247": {
-              "severity": "Important",
-              "cvss_score": 7.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21247"
-            },
-            "CVE-2026-21235": {
-              "severity": "Important",
-              "cvss_score": 7.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21235"
-            },
-            "CVE-2026-21234": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21234"
-            },
-            "CVE-2026-21236": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21236"
-            },
-            "CVE-2026-21533": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21533"
-            },
-            "CVE-2026-21513": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21513"
-            },
-            "CVE-2026-21510": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21510"
-            },
-            "CVE-2026-21525": {
-              "severity": "Moderate",
-              "cvss_score": 6.2,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21525"
-            },
-            "CVE-2026-21508": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21508"
-            },
-            "CVE-2026-21255": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21255"
-            },
-            "CVE-2026-21253": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21253"
-            },
-            "CVE-2026-21249": {
-              "severity": "Important",
-              "cvss_score": 3.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21249"
-            },
-            "CVE-2026-21244": {
-              "severity": "Important",
-              "cvss_score": 7.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21244"
-            },
-            "CVE-2026-21240": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21240"
-            },
-            "CVE-2026-21239": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21239"
-            },
-            "CVE-2026-21238": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21238"
-            },
-            "CVE-2026-21231": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21231"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-20846"
             },
             "CVE-2026-21222": {
               "severity": "Important",
@@ -125229,6 +125131,62 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21222"
             },
+            "CVE-2026-21231": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21231"
+            },
+            "CVE-2026-21234": {
+              "severity": "Important",
+              "cvss_score": 7.0,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21234"
+            },
+            "CVE-2026-21235": {
+              "severity": "Important",
+              "cvss_score": 7.3,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21235"
+            },
+            "CVE-2026-21236": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21236"
+            },
+            "CVE-2026-21238": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21238"
+            },
+            "CVE-2026-21239": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21239"
+            },
+            "CVE-2026-21240": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21240"
+            },
+            "CVE-2026-21244": {
+              "severity": "Important",
+              "cvss_score": 7.3,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21244"
+            },
             "CVE-2026-21246": {
               "severity": "Important",
               "cvss_score": 7.8,
@@ -125236,12 +125194,82 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21246"
             },
-            "CVE-2026-20846": {
+            "CVE-2026-21247": {
               "severity": "Important",
-              "cvss_score": 7.5,
+              "cvss_score": 7.3,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-20846"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21247"
+            },
+            "CVE-2026-21248": {
+              "severity": "Important",
+              "cvss_score": 7.3,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21248"
+            },
+            "CVE-2026-21249": {
+              "severity": "Important",
+              "cvss_score": 3.3,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21249"
+            },
+            "CVE-2026-21253": {
+              "severity": "Important",
+              "cvss_score": 7.0,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21253"
+            },
+            "CVE-2026-21255": {
+              "severity": "Important",
+              "cvss_score": 8.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21255"
+            },
+            "CVE-2026-21508": {
+              "severity": "Important",
+              "cvss_score": 7.0,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21508"
+            },
+            "CVE-2026-21510": {
+              "severity": "Important",
+              "cvss_score": 8.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21510"
+            },
+            "CVE-2026-21513": {
+              "severity": "Important",
+              "cvss_score": 8.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21513"
+            },
+            "CVE-2026-21519": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21519"
+            },
+            "CVE-2026-21525": {
+              "severity": "Moderate",
+              "cvss_score": 6.2,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21525"
+            },
+            "CVE-2026-21533": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21533"
             }
           },
           "ActivelyExploitedCVEs": [
@@ -143435,6 +143463,13 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-32156"
             },
+            "CVE-2026-32157": {
+              "severity": "Critical",
+              "cvss_score": 8.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-32157"
+            },
             "CVE-2026-32164": {
               "severity": "Important",
               "cvss_score": 7.8,
@@ -143552,7 +143587,7 @@
             "CVE-2026-32202",
             "CVE-2026-33824"
           ],
-          "UniqueCVEsCount": 81,
+          "UniqueCVEsCount": 82,
           "DaysSincePreviousRelease": 35,
           "Supersedes": "5078938",
           "PatchTuesdayRelease": true
@@ -143821,26 +143856,26 @@
           "ProductVersion": "10.0.14393.8868",
           "SecurityInfo": "https://support.microsoft.com/help/5075999",
           "CVEs": {
-            "CVE-2026-21519": {
+            "CVE-2026-20846": {
+              "severity": "Important",
+              "cvss_score": 7.5,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-20846"
+            },
+            "CVE-2026-21222": {
+              "severity": "Important",
+              "cvss_score": 5.5,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21222"
+            },
+            "CVE-2026-21231": {
               "severity": "Important",
               "cvss_score": 7.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21519"
-            },
-            "CVE-2026-21248": {
-              "severity": "Important",
-              "cvss_score": 7.3,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21248"
-            },
-            "CVE-2026-21247": {
-              "severity": "Important",
-              "cvss_score": 7.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21247"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21231"
             },
             "CVE-2026-21235": {
               "severity": "Important",
@@ -143856,68 +143891,12 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21236"
             },
-            "CVE-2026-21533": {
+            "CVE-2026-21238": {
               "severity": "Important",
               "cvss_score": 7.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21533"
-            },
-            "CVE-2026-21513": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21513"
-            },
-            "CVE-2026-21510": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21510"
-            },
-            "CVE-2026-21525": {
-              "severity": "Moderate",
-              "cvss_score": 6.2,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21525"
-            },
-            "CVE-2026-21508": {
-              "severity": "Important",
-              "cvss_score": 7.0,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21508"
-            },
-            "CVE-2026-21255": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21255"
-            },
-            "CVE-2026-21253": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21253"
-            },
-            "CVE-2026-21249": {
-              "severity": "Important",
-              "cvss_score": 3.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21249"
-            },
-            "CVE-2026-21244": {
-              "severity": "Important",
-              "cvss_score": 7.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21244"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21238"
             },
             "CVE-2026-21239": {
               "severity": "Important",
@@ -143926,26 +143905,12 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21239"
             },
-            "CVE-2026-21238": {
+            "CVE-2026-21244": {
               "severity": "Important",
-              "cvss_score": 7.8,
+              "cvss_score": 7.3,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21238"
-            },
-            "CVE-2026-21231": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21231"
-            },
-            "CVE-2026-21222": {
-              "severity": "Important",
-              "cvss_score": 5.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21222"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21244"
             },
             "CVE-2026-21246": {
               "severity": "Important",
@@ -143954,12 +143919,82 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21246"
             },
-            "CVE-2026-20846": {
+            "CVE-2026-21247": {
               "severity": "Important",
-              "cvss_score": 7.5,
+              "cvss_score": 7.3,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-20846"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21247"
+            },
+            "CVE-2026-21248": {
+              "severity": "Important",
+              "cvss_score": 7.3,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21248"
+            },
+            "CVE-2026-21249": {
+              "severity": "Important",
+              "cvss_score": 3.3,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21249"
+            },
+            "CVE-2026-21253": {
+              "severity": "Important",
+              "cvss_score": 7.0,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21253"
+            },
+            "CVE-2026-21255": {
+              "severity": "Important",
+              "cvss_score": 8.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21255"
+            },
+            "CVE-2026-21508": {
+              "severity": "Important",
+              "cvss_score": 7.0,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21508"
+            },
+            "CVE-2026-21510": {
+              "severity": "Important",
+              "cvss_score": 8.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21510"
+            },
+            "CVE-2026-21513": {
+              "severity": "Important",
+              "cvss_score": 8.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21513"
+            },
+            "CVE-2026-21519": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21519"
+            },
+            "CVE-2026-21525": {
+              "severity": "Moderate",
+              "cvss_score": 6.2,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21525"
+            },
+            "CVE-2026-21533": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21533"
             }
           },
           "ActivelyExploitedCVEs": [
@@ -165061,6 +165096,13 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-32156"
             },
+            "CVE-2026-32157": {
+              "severity": "Critical",
+              "cvss_score": 8.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-32157"
+            },
             "CVE-2026-32158": {
               "severity": "Important",
               "cvss_score": 7.8,
@@ -165241,7 +165283,7 @@
             "CVE-2026-32202",
             "CVE-2026-33824"
           ],
-          "UniqueCVEsCount": 108,
+          "UniqueCVEsCount": 109,
           "DaysSincePreviousRelease": 35,
           "Supersedes": "5078885",
           "PatchTuesdayRelease": true
@@ -165566,152 +165608,12 @@
           "ProductVersion": "10.0.19045.6937",
           "SecurityInfo": "https://support.microsoft.com/help/5075912",
           "CVEs": {
-            "CVE-2026-21519": {
+            "CVE-2026-20846": {
               "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21519"
-            },
-            "CVE-2026-21248": {
-              "severity": "Important",
-              "cvss_score": 7.3,
+              "cvss_score": 7.5,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21248"
-            },
-            "CVE-2026-21247": {
-              "severity": "Important",
-              "cvss_score": 7.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21247"
-            },
-            "CVE-2026-21242": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21242"
-            },
-            "CVE-2026-21235": {
-              "severity": "Important",
-              "cvss_score": 7.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21235"
-            },
-            "CVE-2026-21234": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21234"
-            },
-            "CVE-2026-21236": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21236"
-            },
-            "CVE-2026-21533": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21533"
-            },
-            "CVE-2026-21513": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21513"
-            },
-            "CVE-2026-21510": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21510"
-            },
-            "CVE-2026-21525": {
-              "severity": "Moderate",
-              "cvss_score": 6.2,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21525"
-            },
-            "CVE-2026-21508": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21508"
-            },
-            "CVE-2026-21255": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21255"
-            },
-            "CVE-2026-21253": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21253"
-            },
-            "CVE-2026-21249": {
-              "severity": "Important",
-              "cvss_score": 3.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21249"
-            },
-            "CVE-2026-21244": {
-              "severity": "Important",
-              "cvss_score": 7.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21244"
-            },
-            "CVE-2026-21240": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21240"
-            },
-            "CVE-2026-21239": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21239"
-            },
-            "CVE-2026-21238": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21238"
-            },
-            "CVE-2026-21237": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21237"
-            },
-            "CVE-2026-21231": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21231"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-20846"
             },
             "CVE-2026-21222": {
               "severity": "Important",
@@ -165720,6 +165622,76 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21222"
             },
+            "CVE-2026-21231": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21231"
+            },
+            "CVE-2026-21234": {
+              "severity": "Important",
+              "cvss_score": 7.0,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21234"
+            },
+            "CVE-2026-21235": {
+              "severity": "Important",
+              "cvss_score": 7.3,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21235"
+            },
+            "CVE-2026-21236": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21236"
+            },
+            "CVE-2026-21237": {
+              "severity": "Important",
+              "cvss_score": 7.0,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21237"
+            },
+            "CVE-2026-21238": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21238"
+            },
+            "CVE-2026-21239": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21239"
+            },
+            "CVE-2026-21240": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21240"
+            },
+            "CVE-2026-21242": {
+              "severity": "Important",
+              "cvss_score": 7.0,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21242"
+            },
+            "CVE-2026-21244": {
+              "severity": "Important",
+              "cvss_score": 7.3,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21244"
+            },
             "CVE-2026-21246": {
               "severity": "Important",
               "cvss_score": 7.8,
@@ -165727,12 +165699,82 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21246"
             },
-            "CVE-2026-20846": {
+            "CVE-2026-21247": {
               "severity": "Important",
-              "cvss_score": 7.5,
+              "cvss_score": 7.3,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-20846"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21247"
+            },
+            "CVE-2026-21248": {
+              "severity": "Important",
+              "cvss_score": 7.3,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21248"
+            },
+            "CVE-2026-21249": {
+              "severity": "Important",
+              "cvss_score": 3.3,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21249"
+            },
+            "CVE-2026-21253": {
+              "severity": "Important",
+              "cvss_score": 7.0,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21253"
+            },
+            "CVE-2026-21255": {
+              "severity": "Important",
+              "cvss_score": 8.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21255"
+            },
+            "CVE-2026-21508": {
+              "severity": "Important",
+              "cvss_score": 7.0,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21508"
+            },
+            "CVE-2026-21510": {
+              "severity": "Important",
+              "cvss_score": 8.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21510"
+            },
+            "CVE-2026-21513": {
+              "severity": "Important",
+              "cvss_score": 8.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21513"
+            },
+            "CVE-2026-21519": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21519"
+            },
+            "CVE-2026-21525": {
+              "severity": "Moderate",
+              "cvss_score": 6.2,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21525"
+            },
+            "CVE-2026-21533": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21533"
             }
           },
           "ActivelyExploitedCVEs": [
@@ -186518,6 +186560,13 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-32156"
             },
+            "CVE-2026-32157": {
+              "severity": "Critical",
+              "cvss_score": 8.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-32157"
+            },
             "CVE-2026-32158": {
               "severity": "Important",
               "cvss_score": 7.8,
@@ -186698,7 +186747,7 @@
             "CVE-2026-32202",
             "CVE-2026-33824"
           ],
-          "UniqueCVEsCount": 108,
+          "UniqueCVEsCount": 109,
           "DaysSincePreviousRelease": 35,
           "Supersedes": "5078885",
           "PatchTuesdayRelease": true
@@ -187023,152 +187072,12 @@
           "ProductVersion": "10.0.19044.6937",
           "SecurityInfo": "https://support.microsoft.com/help/5075912",
           "CVEs": {
-            "CVE-2026-21519": {
+            "CVE-2026-20846": {
               "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21519"
-            },
-            "CVE-2026-21248": {
-              "severity": "Important",
-              "cvss_score": 7.3,
+              "cvss_score": 7.5,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21248"
-            },
-            "CVE-2026-21247": {
-              "severity": "Important",
-              "cvss_score": 7.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21247"
-            },
-            "CVE-2026-21242": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21242"
-            },
-            "CVE-2026-21235": {
-              "severity": "Important",
-              "cvss_score": 7.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21235"
-            },
-            "CVE-2026-21234": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21234"
-            },
-            "CVE-2026-21236": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21236"
-            },
-            "CVE-2026-21533": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21533"
-            },
-            "CVE-2026-21513": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21513"
-            },
-            "CVE-2026-21510": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21510"
-            },
-            "CVE-2026-21525": {
-              "severity": "Moderate",
-              "cvss_score": 6.2,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21525"
-            },
-            "CVE-2026-21508": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21508"
-            },
-            "CVE-2026-21255": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21255"
-            },
-            "CVE-2026-21253": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21253"
-            },
-            "CVE-2026-21249": {
-              "severity": "Important",
-              "cvss_score": 3.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21249"
-            },
-            "CVE-2026-21244": {
-              "severity": "Important",
-              "cvss_score": 7.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21244"
-            },
-            "CVE-2026-21240": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21240"
-            },
-            "CVE-2026-21239": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21239"
-            },
-            "CVE-2026-21238": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21238"
-            },
-            "CVE-2026-21237": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21237"
-            },
-            "CVE-2026-21231": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21231"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-20846"
             },
             "CVE-2026-21222": {
               "severity": "Important",
@@ -187177,6 +187086,76 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21222"
             },
+            "CVE-2026-21231": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21231"
+            },
+            "CVE-2026-21234": {
+              "severity": "Important",
+              "cvss_score": 7.0,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21234"
+            },
+            "CVE-2026-21235": {
+              "severity": "Important",
+              "cvss_score": 7.3,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21235"
+            },
+            "CVE-2026-21236": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21236"
+            },
+            "CVE-2026-21237": {
+              "severity": "Important",
+              "cvss_score": 7.0,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21237"
+            },
+            "CVE-2026-21238": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21238"
+            },
+            "CVE-2026-21239": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21239"
+            },
+            "CVE-2026-21240": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21240"
+            },
+            "CVE-2026-21242": {
+              "severity": "Important",
+              "cvss_score": 7.0,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21242"
+            },
+            "CVE-2026-21244": {
+              "severity": "Important",
+              "cvss_score": 7.3,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21244"
+            },
             "CVE-2026-21246": {
               "severity": "Important",
               "cvss_score": 7.8,
@@ -187184,12 +187163,82 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21246"
             },
-            "CVE-2026-20846": {
+            "CVE-2026-21247": {
               "severity": "Important",
-              "cvss_score": 7.5,
+              "cvss_score": 7.3,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-20846"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21247"
+            },
+            "CVE-2026-21248": {
+              "severity": "Important",
+              "cvss_score": 7.3,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21248"
+            },
+            "CVE-2026-21249": {
+              "severity": "Important",
+              "cvss_score": 3.3,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21249"
+            },
+            "CVE-2026-21253": {
+              "severity": "Important",
+              "cvss_score": 7.0,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21253"
+            },
+            "CVE-2026-21255": {
+              "severity": "Important",
+              "cvss_score": 8.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21255"
+            },
+            "CVE-2026-21508": {
+              "severity": "Important",
+              "cvss_score": 7.0,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21508"
+            },
+            "CVE-2026-21510": {
+              "severity": "Important",
+              "cvss_score": 8.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21510"
+            },
+            "CVE-2026-21513": {
+              "severity": "Important",
+              "cvss_score": 8.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21513"
+            },
+            "CVE-2026-21519": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21519"
+            },
+            "CVE-2026-21525": {
+              "severity": "Moderate",
+              "cvss_score": 6.2,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21525"
+            },
+            "CVE-2026-21533": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21533"
             }
           },
           "ActivelyExploitedCVEs": [
@@ -211574,6 +211623,13 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-32156"
             },
+            "CVE-2026-32157": {
+              "severity": "Critical",
+              "cvss_score": 8.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-32157"
+            },
             "CVE-2026-32158": {
               "severity": "Important",
               "cvss_score": 7.8,
@@ -211803,7 +211859,7 @@
             "CVE-2026-32202",
             "CVE-2026-33824"
           ],
-          "UniqueCVEsCount": 125,
+          "UniqueCVEsCount": 126,
           "DaysSincePreviousRelease": 35,
           "Supersedes": "5078740",
           "PatchTuesdayRelease": true
@@ -212100,33 +212156,33 @@
           "ProductVersion": "10.0.26100.32370",
           "SecurityInfo": "https://support.microsoft.com/help/5075899",
           "CVEs": {
-            "CVE-2026-21519": {
+            "CVE-2026-20846": {
+              "severity": "Important",
+              "cvss_score": 7.5,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-20846"
+            },
+            "CVE-2026-21222": {
+              "severity": "Important",
+              "cvss_score": 5.5,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21222"
+            },
+            "CVE-2026-21231": {
               "severity": "Important",
               "cvss_score": 7.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21519"
-            },
-            "CVE-2026-21248": {
-              "severity": "Important",
-              "cvss_score": 7.3,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21248"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21231"
             },
-            "CVE-2026-21247": {
+            "CVE-2026-21232": {
               "severity": "Important",
-              "cvss_score": 7.3,
+              "cvss_score": 7.8,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21247"
-            },
-            "CVE-2026-21242": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21242"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21232"
             },
             "CVE-2026-21234": {
               "severity": "Important",
@@ -212142,96 +212198,26 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21236"
             },
-            "CVE-2026-21533": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21533"
-            },
-            "CVE-2026-21513": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21513"
-            },
-            "CVE-2026-21510": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21510"
-            },
-            "CVE-2026-21525": {
-              "severity": "Moderate",
-              "cvss_score": 6.2,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21525"
-            },
-            "CVE-2026-21508": {
+            "CVE-2026-21237": {
               "severity": "Important",
               "cvss_score": 7.0,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21508"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21237"
             },
-            "CVE-2026-21255": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21255"
-            },
-            "CVE-2026-21253": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21253"
-            },
-            "CVE-2026-21251": {
+            "CVE-2026-21238": {
               "severity": "Important",
               "cvss_score": 7.8,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21251"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21238"
             },
-            "CVE-2026-21250": {
+            "CVE-2026-21239": {
               "severity": "Important",
               "cvss_score": 7.8,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21250"
-            },
-            "CVE-2026-21249": {
-              "severity": "Important",
-              "cvss_score": 3.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21249"
-            },
-            "CVE-2026-21245": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21245"
-            },
-            "CVE-2026-21244": {
-              "severity": "Important",
-              "cvss_score": 7.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21244"
-            },
-            "CVE-2026-21243": {
-              "severity": "Important",
-              "cvss_score": 7.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21243"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21239"
             },
             "CVE-2026-21240": {
               "severity": "Important",
@@ -212247,47 +212233,33 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21241"
             },
-            "CVE-2026-21239": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21239"
-            },
-            "CVE-2026-21238": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21238"
-            },
-            "CVE-2026-21237": {
+            "CVE-2026-21242": {
               "severity": "Important",
               "cvss_score": 7.0,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21237"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21242"
             },
-            "CVE-2026-21232": {
+            "CVE-2026-21243": {
+              "severity": "Important",
+              "cvss_score": 7.5,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21243"
+            },
+            "CVE-2026-21244": {
+              "severity": "Important",
+              "cvss_score": 7.3,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21244"
+            },
+            "CVE-2026-21245": {
               "severity": "Important",
               "cvss_score": 7.8,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21232"
-            },
-            "CVE-2026-21231": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21231"
-            },
-            "CVE-2026-21222": {
-              "severity": "Important",
-              "cvss_score": 5.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21222"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21245"
             },
             "CVE-2026-21246": {
               "severity": "Important",
@@ -212296,12 +212268,96 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21246"
             },
-            "CVE-2026-20846": {
+            "CVE-2026-21247": {
               "severity": "Important",
-              "cvss_score": 7.5,
+              "cvss_score": 7.3,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-20846"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21247"
+            },
+            "CVE-2026-21248": {
+              "severity": "Important",
+              "cvss_score": 7.3,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21248"
+            },
+            "CVE-2026-21249": {
+              "severity": "Important",
+              "cvss_score": 3.3,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21249"
+            },
+            "CVE-2026-21250": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21250"
+            },
+            "CVE-2026-21251": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21251"
+            },
+            "CVE-2026-21253": {
+              "severity": "Important",
+              "cvss_score": 7.0,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21253"
+            },
+            "CVE-2026-21255": {
+              "severity": "Important",
+              "cvss_score": 8.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21255"
+            },
+            "CVE-2026-21508": {
+              "severity": "Important",
+              "cvss_score": 7.0,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21508"
+            },
+            "CVE-2026-21510": {
+              "severity": "Important",
+              "cvss_score": 8.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21510"
+            },
+            "CVE-2026-21513": {
+              "severity": "Important",
+              "cvss_score": 8.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21513"
+            },
+            "CVE-2026-21519": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21519"
+            },
+            "CVE-2026-21525": {
+              "severity": "Moderate",
+              "cvss_score": 6.2,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21525"
+            },
+            "CVE-2026-21533": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21533"
             }
           },
           "ActivelyExploitedCVEs": [
@@ -234992,6 +235048,13 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-32156"
             },
+            "CVE-2026-32157": {
+              "severity": "Critical",
+              "cvss_score": 8.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-32157"
+            },
             "CVE-2026-32158": {
               "severity": "Important",
               "cvss_score": 7.8,
@@ -235193,7 +235256,7 @@
             "CVE-2026-32202",
             "CVE-2026-33824"
           ],
-          "UniqueCVEsCount": 123,
+          "UniqueCVEsCount": 124,
           "DaysSincePreviousRelease": 35,
           "Supersedes": "5078734",
           "PatchTuesdayRelease": true
@@ -235511,40 +235574,40 @@
           "ProductVersion": "10.0.25398.2149",
           "SecurityInfo": "https://support.microsoft.com/help/5075897",
           "CVEs": {
-            "CVE-2026-21519": {
+            "CVE-2023-2804": {
+              "severity": "Important",
+              "cvss_score": 6.5,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2023-2804"
+            },
+            "CVE-2026-20846": {
+              "severity": "Important",
+              "cvss_score": 7.5,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-20846"
+            },
+            "CVE-2026-21222": {
+              "severity": "Important",
+              "cvss_score": 5.5,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21222"
+            },
+            "CVE-2026-21231": {
               "severity": "Important",
               "cvss_score": 7.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21519"
-            },
-            "CVE-2026-21248": {
-              "severity": "Important",
-              "cvss_score": 7.3,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21248"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21231"
             },
-            "CVE-2026-21247": {
+            "CVE-2026-21232": {
               "severity": "Important",
-              "cvss_score": 7.3,
+              "cvss_score": 7.8,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21247"
-            },
-            "CVE-2026-21242": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21242"
-            },
-            "CVE-2026-21235": {
-              "severity": "Important",
-              "cvss_score": 7.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21235"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21232"
             },
             "CVE-2026-21234": {
               "severity": "Important",
@@ -235553,6 +235616,13 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21234"
             },
+            "CVE-2026-21235": {
+              "severity": "Important",
+              "cvss_score": 7.3,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21235"
+            },
             "CVE-2026-21236": {
               "severity": "Important",
               "cvss_score": 7.8,
@@ -235560,96 +235630,26 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21236"
             },
-            "CVE-2026-21533": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21533"
-            },
-            "CVE-2026-21513": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21513"
-            },
-            "CVE-2026-21510": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21510"
-            },
-            "CVE-2026-21525": {
-              "severity": "Moderate",
-              "cvss_score": 6.2,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21525"
-            },
-            "CVE-2026-21508": {
+            "CVE-2026-21237": {
               "severity": "Important",
               "cvss_score": 7.0,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21508"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21237"
             },
-            "CVE-2026-21255": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21255"
-            },
-            "CVE-2026-21253": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21253"
-            },
-            "CVE-2023-2804": {
-              "severity": "Important",
-              "cvss_score": 6.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2023-2804"
-            },
-            "CVE-2026-21251": {
+            "CVE-2026-21238": {
               "severity": "Important",
               "cvss_score": 7.8,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21251"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21238"
             },
-            "CVE-2026-21250": {
+            "CVE-2026-21239": {
               "severity": "Important",
               "cvss_score": 7.8,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21250"
-            },
-            "CVE-2026-21249": {
-              "severity": "Important",
-              "cvss_score": 3.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21249"
-            },
-            "CVE-2026-21244": {
-              "severity": "Important",
-              "cvss_score": 7.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21244"
-            },
-            "CVE-2026-21243": {
-              "severity": "Important",
-              "cvss_score": 7.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21243"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21239"
             },
             "CVE-2026-21240": {
               "severity": "Important",
@@ -235665,47 +235665,26 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21241"
             },
-            "CVE-2026-21239": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21239"
-            },
-            "CVE-2026-21238": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21238"
-            },
-            "CVE-2026-21237": {
+            "CVE-2026-21242": {
               "severity": "Important",
               "cvss_score": 7.0,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21237"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21242"
             },
-            "CVE-2026-21232": {
+            "CVE-2026-21243": {
               "severity": "Important",
-              "cvss_score": 7.8,
+              "cvss_score": 7.5,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21232"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21243"
             },
-            "CVE-2026-21231": {
+            "CVE-2026-21244": {
               "severity": "Important",
-              "cvss_score": 7.8,
+              "cvss_score": 7.3,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21231"
-            },
-            "CVE-2026-21222": {
-              "severity": "Important",
-              "cvss_score": 5.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21222"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21244"
             },
             "CVE-2026-21246": {
               "severity": "Important",
@@ -235714,12 +235693,96 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21246"
             },
-            "CVE-2026-20846": {
+            "CVE-2026-21247": {
               "severity": "Important",
-              "cvss_score": 7.5,
+              "cvss_score": 7.3,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-20846"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21247"
+            },
+            "CVE-2026-21248": {
+              "severity": "Important",
+              "cvss_score": 7.3,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21248"
+            },
+            "CVE-2026-21249": {
+              "severity": "Important",
+              "cvss_score": 3.3,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21249"
+            },
+            "CVE-2026-21250": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21250"
+            },
+            "CVE-2026-21251": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21251"
+            },
+            "CVE-2026-21253": {
+              "severity": "Important",
+              "cvss_score": 7.0,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21253"
+            },
+            "CVE-2026-21255": {
+              "severity": "Important",
+              "cvss_score": 8.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21255"
+            },
+            "CVE-2026-21508": {
+              "severity": "Important",
+              "cvss_score": 7.0,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21508"
+            },
+            "CVE-2026-21510": {
+              "severity": "Important",
+              "cvss_score": 8.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21510"
+            },
+            "CVE-2026-21513": {
+              "severity": "Important",
+              "cvss_score": 8.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21513"
+            },
+            "CVE-2026-21519": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21519"
+            },
+            "CVE-2026-21525": {
+              "severity": "Moderate",
+              "cvss_score": 6.2,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21525"
+            },
+            "CVE-2026-21533": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21533"
             }
           },
           "ActivelyExploitedCVEs": [
@@ -257094,6 +257157,13 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-32156"
             },
+            "CVE-2026-32157": {
+              "severity": "Critical",
+              "cvss_score": 8.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-32157"
+            },
             "CVE-2026-32158": {
               "severity": "Important",
               "cvss_score": 7.8,
@@ -257253,7 +257323,7 @@
             "CVE-2026-32202",
             "CVE-2026-33824"
           ],
-          "UniqueCVEsCount": 104,
+          "UniqueCVEsCount": 105,
           "DaysSincePreviousRelease": 35,
           "Supersedes": "5078752",
           "PatchTuesdayRelease": true
@@ -257543,152 +257613,12 @@
           "ProductVersion": "10.0.17763.8389",
           "SecurityInfo": "https://support.microsoft.com/help/5075904",
           "CVEs": {
-            "CVE-2026-21519": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21519"
-            },
-            "CVE-2026-21248": {
-              "severity": "Important",
-              "cvss_score": 7.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21248"
-            },
-            "CVE-2026-21247": {
-              "severity": "Important",
-              "cvss_score": 7.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21247"
-            },
-            "CVE-2026-21235": {
-              "severity": "Important",
-              "cvss_score": 7.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21235"
-            },
-            "CVE-2026-21234": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21234"
-            },
-            "CVE-2026-21236": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21236"
-            },
-            "CVE-2026-21533": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21533"
-            },
-            "CVE-2026-21513": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21513"
-            },
-            "CVE-2026-21510": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21510"
-            },
-            "CVE-2026-21525": {
-              "severity": "Moderate",
-              "cvss_score": 6.2,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21525"
-            },
-            "CVE-2026-21508": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21508"
-            },
-            "CVE-2026-21255": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21255"
-            },
-            "CVE-2026-21253": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21253"
-            },
-            "CVE-2026-21251": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21251"
-            },
-            "CVE-2026-21249": {
-              "severity": "Important",
-              "cvss_score": 3.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21249"
-            },
-            "CVE-2026-21244": {
-              "severity": "Important",
-              "cvss_score": 7.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21244"
-            },
-            "CVE-2026-21243": {
+            "CVE-2026-20846": {
               "severity": "Important",
               "cvss_score": 7.5,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21243"
-            },
-            "CVE-2026-21240": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21240"
-            },
-            "CVE-2026-21239": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21239"
-            },
-            "CVE-2026-21238": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21238"
-            },
-            "CVE-2026-21231": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21231"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-20846"
             },
             "CVE-2026-21222": {
               "severity": "Important",
@@ -257697,6 +257627,69 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21222"
             },
+            "CVE-2026-21231": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21231"
+            },
+            "CVE-2026-21234": {
+              "severity": "Important",
+              "cvss_score": 7.0,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21234"
+            },
+            "CVE-2026-21235": {
+              "severity": "Important",
+              "cvss_score": 7.3,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21235"
+            },
+            "CVE-2026-21236": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21236"
+            },
+            "CVE-2026-21238": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21238"
+            },
+            "CVE-2026-21239": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21239"
+            },
+            "CVE-2026-21240": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21240"
+            },
+            "CVE-2026-21243": {
+              "severity": "Important",
+              "cvss_score": 7.5,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21243"
+            },
+            "CVE-2026-21244": {
+              "severity": "Important",
+              "cvss_score": 7.3,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21244"
+            },
             "CVE-2026-21246": {
               "severity": "Important",
               "cvss_score": 7.8,
@@ -257704,12 +257697,89 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21246"
             },
-            "CVE-2026-20846": {
+            "CVE-2026-21247": {
               "severity": "Important",
-              "cvss_score": 7.5,
+              "cvss_score": 7.3,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-20846"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21247"
+            },
+            "CVE-2026-21248": {
+              "severity": "Important",
+              "cvss_score": 7.3,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21248"
+            },
+            "CVE-2026-21249": {
+              "severity": "Important",
+              "cvss_score": 3.3,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21249"
+            },
+            "CVE-2026-21251": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21251"
+            },
+            "CVE-2026-21253": {
+              "severity": "Important",
+              "cvss_score": 7.0,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21253"
+            },
+            "CVE-2026-21255": {
+              "severity": "Important",
+              "cvss_score": 8.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21255"
+            },
+            "CVE-2026-21508": {
+              "severity": "Important",
+              "cvss_score": 7.0,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21508"
+            },
+            "CVE-2026-21510": {
+              "severity": "Important",
+              "cvss_score": 8.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21510"
+            },
+            "CVE-2026-21513": {
+              "severity": "Important",
+              "cvss_score": 8.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21513"
+            },
+            "CVE-2026-21519": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21519"
+            },
+            "CVE-2026-21525": {
+              "severity": "Moderate",
+              "cvss_score": 6.2,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21525"
+            },
+            "CVE-2026-21533": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21533"
             }
           },
           "ActivelyExploitedCVEs": [
@@ -275912,6 +275982,13 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-32156"
             },
+            "CVE-2026-32157": {
+              "severity": "Critical",
+              "cvss_score": 8.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-32157"
+            },
             "CVE-2026-32164": {
               "severity": "Important",
               "cvss_score": 7.8,
@@ -276022,7 +276099,7 @@
             "CVE-2026-32202",
             "CVE-2026-33824"
           ],
-          "UniqueCVEsCount": 85,
+          "UniqueCVEsCount": 86,
           "DaysSincePreviousRelease": 35,
           "Supersedes": "5078938",
           "PatchTuesdayRelease": true
@@ -276284,26 +276361,26 @@
           "ProductVersion": "10.0.14393.8868",
           "SecurityInfo": "https://support.microsoft.com/help/5075999",
           "CVEs": {
-            "CVE-2026-21519": {
+            "CVE-2026-20846": {
+              "severity": "Important",
+              "cvss_score": 7.5,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-20846"
+            },
+            "CVE-2026-21222": {
+              "severity": "Important",
+              "cvss_score": 5.5,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21222"
+            },
+            "CVE-2026-21231": {
               "severity": "Important",
               "cvss_score": 7.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21519"
-            },
-            "CVE-2026-21248": {
-              "severity": "Important",
-              "cvss_score": 7.3,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21248"
-            },
-            "CVE-2026-21247": {
-              "severity": "Important",
-              "cvss_score": 7.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21247"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21231"
             },
             "CVE-2026-21235": {
               "severity": "Important",
@@ -276319,75 +276396,12 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21236"
             },
-            "CVE-2026-21533": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21533"
-            },
-            "CVE-2026-21513": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21513"
-            },
-            "CVE-2026-21510": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21510"
-            },
-            "CVE-2026-21525": {
-              "severity": "Moderate",
-              "cvss_score": 6.2,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21525"
-            },
-            "CVE-2026-21508": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21508"
-            },
-            "CVE-2026-21255": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21255"
-            },
-            "CVE-2026-21253": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21253"
-            },
-            "CVE-2026-21251": {
+            "CVE-2026-21238": {
               "severity": "Important",
               "cvss_score": 7.8,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21251"
-            },
-            "CVE-2026-21249": {
-              "severity": "Important",
-              "cvss_score": 3.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21249"
-            },
-            "CVE-2026-21244": {
-              "severity": "Important",
-              "cvss_score": 7.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21244"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21238"
             },
             "CVE-2026-21239": {
               "severity": "Important",
@@ -276396,26 +276410,12 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21239"
             },
-            "CVE-2026-21238": {
+            "CVE-2026-21244": {
               "severity": "Important",
-              "cvss_score": 7.8,
+              "cvss_score": 7.3,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21238"
-            },
-            "CVE-2026-21231": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21231"
-            },
-            "CVE-2026-21222": {
-              "severity": "Important",
-              "cvss_score": 5.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21222"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21244"
             },
             "CVE-2026-21246": {
               "severity": "Important",
@@ -276424,12 +276424,89 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21246"
             },
-            "CVE-2026-20846": {
+            "CVE-2026-21247": {
               "severity": "Important",
-              "cvss_score": 7.5,
+              "cvss_score": 7.3,
               "actively_exploited": false,
               "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-20846"
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21247"
+            },
+            "CVE-2026-21248": {
+              "severity": "Important",
+              "cvss_score": 7.3,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21248"
+            },
+            "CVE-2026-21249": {
+              "severity": "Important",
+              "cvss_score": 3.3,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21249"
+            },
+            "CVE-2026-21251": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21251"
+            },
+            "CVE-2026-21253": {
+              "severity": "Important",
+              "cvss_score": 7.0,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21253"
+            },
+            "CVE-2026-21255": {
+              "severity": "Important",
+              "cvss_score": 8.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21255"
+            },
+            "CVE-2026-21508": {
+              "severity": "Important",
+              "cvss_score": 7.0,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21508"
+            },
+            "CVE-2026-21510": {
+              "severity": "Important",
+              "cvss_score": 8.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21510"
+            },
+            "CVE-2026-21513": {
+              "severity": "Important",
+              "cvss_score": 8.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21513"
+            },
+            "CVE-2026-21519": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21519"
+            },
+            "CVE-2026-21525": {
+              "severity": "Moderate",
+              "cvss_score": 6.2,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21525"
+            },
+            "CVE-2026-21533": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21533"
             }
           },
           "ActivelyExploitedCVEs": [
@@ -287960,6 +288037,13 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-32156"
             },
+            "CVE-2026-32157": {
+              "severity": "Critical",
+              "cvss_score": 8.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-32157"
+            },
             "CVE-2026-32183": {
               "severity": "Important",
               "cvss_score": 7.8,
@@ -288062,7 +288146,7 @@
           "ActivelyExploitedCVEs": [
             "CVE-2026-32202"
           ],
-          "UniqueCVEsCount": 62,
+          "UniqueCVEsCount": 63,
           "DaysSincePreviousRelease": 126,
           "Supersedes": null,
           "PatchTuesdayRelease": true
@@ -288168,6 +288252,6 @@
       "NonSecurityReleases": []
     }
   ],
-  "UpdateHash": "ef42334b1d974595c3292f886ca492f273ab25015ff8ac1d7b9b1ca38bec8c38",
-  "LastCheck": "2026-11-30T08:47:03.476974+00:00"
+  "UpdateHash": "cbb2f1b3db10d0bfa46ba31337d5e355e94526b336237e8afeff621846e89f2f",
+  "LastCheck": "2026-12-01T02:47:39.785592+00:00"
 }
