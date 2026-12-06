@@ -4672,6 +4672,13 @@
           "ProductVersion": "10.0.26300.9711",
           "SecurityInfo": "https://support.microsoft.com/help/5127648",
           "CVEs": {
+            "CVE-2026-111497": {
+              "severity": "Critical",
+              "cvss_score": 9.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
+            },
             "ADV260001": {
               "severity": "None",
               "cvss_score": null,
@@ -5252,13 +5259,6 @@
               "actively_exploited": false,
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108468"
-            },
-            "CVE-2026-111497": {
-              "severity": "Critical",
-              "cvss_score": 8.1,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
             },
             "CVE-2026-21413": {
               "severity": "Critical",
@@ -16612,6 +16612,13 @@
           "ProductVersion": "10.0.28000.3231",
           "SecurityInfo": "https://support.microsoft.com/help/5127646",
           "CVEs": {
+            "CVE-2026-111497": {
+              "severity": null,
+              "cvss_score": 9.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
+            },
             "ADV260001": {
               "severity": "None",
               "cvss_score": null,
@@ -17220,13 +17227,6 @@
               "actively_exploited": false,
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109453"
-            },
-            "CVE-2026-111497": {
-              "severity": null,
-              "cvss_score": 8.1,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
             },
             "CVE-2026-49785": {
               "severity": "Important",
@@ -39890,6 +39890,13 @@
           "ProductVersion": "10.0.26200.9711",
           "SecurityInfo": "https://support.microsoft.com/help/5127648",
           "CVEs": {
+            "CVE-2026-111497": {
+              "severity": null,
+              "cvss_score": 9.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
+            },
             "ADV260001": {
               "severity": "None",
               "cvss_score": null,
@@ -40491,13 +40498,6 @@
               "actively_exploited": false,
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109453"
-            },
-            "CVE-2026-111497": {
-              "severity": null,
-              "cvss_score": 8.1,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
             },
             "CVE-2026-49785": {
               "severity": "Important",
@@ -64173,6 +64173,13 @@
           "ProductVersion": "10.0.26100.9711",
           "SecurityInfo": "https://support.microsoft.com/help/5127648",
           "CVEs": {
+            "CVE-2026-111497": {
+              "severity": null,
+              "cvss_score": 9.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
+            },
             "ADV260001": {
               "severity": "None",
               "cvss_score": null,
@@ -64774,13 +64781,6 @@
               "actively_exploited": false,
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109453"
-            },
-            "CVE-2026-111497": {
-              "severity": null,
-              "cvss_score": 8.1,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
             },
             "CVE-2026-49785": {
               "severity": "Important",
@@ -88409,6 +88409,13 @@
           "ProductVersion": "10.0.22631.7652",
           "SecurityInfo": "https://support.microsoft.com/help/5126653",
           "CVEs": {
+            "CVE-2026-111497": {
+              "severity": null,
+              "cvss_score": 9.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
+            },
             "ADV260001": {
               "severity": "None",
               "cvss_score": null,
@@ -89010,13 +89017,6 @@
               "actively_exploited": false,
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109453"
-            },
-            "CVE-2026-111497": {
-              "severity": null,
-              "cvss_score": 8.1,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
             },
             "CVE-2026-49785": {
               "severity": "Important",
@@ -108835,6 +108835,13 @@
           "ProductVersion": "10.0.17763.9376",
           "SecurityInfo": "https://support.microsoft.com/help/5126651",
           "CVEs": {
+            "CVE-2026-111497": {
+              "severity": null,
+              "cvss_score": 9.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
+            },
             "ADV260001": {
               "severity": "None",
               "cvss_score": null,
@@ -109373,13 +109380,6 @@
               "actively_exploited": false,
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109453"
-            },
-            "CVE-2026-111497": {
-              "severity": null,
-              "cvss_score": 8.1,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
             },
             "CVE-2026-21413": {
               "severity": "Critical",
@@ -124094,6 +124094,13 @@
           "ProductVersion": "10.0.17763.8644",
           "SecurityInfo": "https://support.microsoft.com/help/5082123",
           "CVEs": {
+            "CVE-2026-21413": {
+              "severity": "Critical",
+              "cvss_score": 9.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21413"
+            },
             "CVE-2026-0390": {
               "severity": "Important",
               "cvss_score": 6.7,
@@ -124813,7 +124820,7 @@
             "CVE-2026-32202",
             "CVE-2026-33824"
           ],
-          "UniqueCVEsCount": 102,
+          "UniqueCVEsCount": 103,
           "DaysSincePreviousRelease": 35,
           "Supersedes": "5078752",
           "PatchTuesdayRelease": true
@@ -143008,6 +143015,13 @@
           "ProductVersion": "10.0.14393.9060",
           "SecurityInfo": "https://support.microsoft.com/help/5082198",
           "CVEs": {
+            "CVE-2026-21413": {
+              "severity": "Critical",
+              "cvss_score": 9.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21413"
+            },
             "CVE-2026-0390": {
               "severity": "Important",
               "cvss_score": 6.7,
@@ -143587,7 +143601,7 @@
             "CVE-2026-32202",
             "CVE-2026-33824"
           ],
-          "UniqueCVEsCount": 82,
+          "UniqueCVEsCount": 83,
           "DaysSincePreviousRelease": 35,
           "Supersedes": "5078938",
           "PatchTuesdayRelease": true
@@ -149429,6 +149443,13 @@
           "ProductVersion": "10.0.19045.7807",
           "SecurityInfo": "https://support.microsoft.com/help/5126657",
           "CVEs": {
+            "CVE-2026-111497": {
+              "severity": null,
+              "cvss_score": 9.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
+            },
             "ADV260001": {
               "severity": "None",
               "cvss_score": null,
@@ -149981,13 +150002,6 @@
               "actively_exploited": false,
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109461"
-            },
-            "CVE-2026-111497": {
-              "severity": null,
-              "cvss_score": 8.1,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
             },
             "CVE-2026-49785": {
               "severity": "Important",
@@ -170874,6 +170888,13 @@
           "ProductVersion": "10.0.19044.7807",
           "SecurityInfo": "https://support.microsoft.com/help/5126657",
           "CVEs": {
+            "CVE-2026-111497": {
+              "severity": null,
+              "cvss_score": 9.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
+            },
             "ADV260001": {
               "severity": "None",
               "cvss_score": null,
@@ -171419,13 +171440,6 @@
               "actively_exploited": false,
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109453"
-            },
-            "CVE-2026-111497": {
-              "severity": null,
-              "cvss_score": 8.1,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
             },
             "CVE-2026-21413": {
               "severity": "Critical",
@@ -185979,6 +185993,13 @@
           "ProductVersion": "10.0.19044.7184",
           "SecurityInfo": "https://support.microsoft.com/help/5082200",
           "CVEs": {
+            "CVE-2026-21413": {
+              "severity": "Critical",
+              "cvss_score": 9.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21413"
+            },
             "CVE-2026-0390": {
               "severity": "Important",
               "cvss_score": 6.7,
@@ -186747,7 +186768,7 @@
             "CVE-2026-32202",
             "CVE-2026-33824"
           ],
-          "UniqueCVEsCount": 109,
+          "UniqueCVEsCount": 110,
           "DaysSincePreviousRelease": 35,
           "Supersedes": "5078885",
           "PatchTuesdayRelease": true
@@ -193119,6 +193140,13 @@
           "ProductVersion": "10.0.26100.33650",
           "SecurityInfo": "https://support.microsoft.com/help/5126646",
           "CVEs": {
+            "CVE-2026-111497": {
+              "severity": null,
+              "cvss_score": 9.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
+            },
             "ADV260001": {
               "severity": "None",
               "cvss_score": null,
@@ -193671,13 +193699,6 @@
               "actively_exploited": false,
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109453"
-            },
-            "CVE-2026-111497": {
-              "severity": null,
-              "cvss_score": 8.1,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
             },
             "CVE-2026-49785": {
               "severity": "Important",
@@ -217846,6 +217867,13 @@
           "ProductVersion": "10.0.20348.5761",
           "SecurityInfo": "https://support.microsoft.com/help/5126655",
           "CVEs": {
+            "CVE-2026-111497": {
+              "severity": null,
+              "cvss_score": 9.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
+            },
             "ADV260001": {
               "severity": "None",
               "cvss_score": null,
@@ -218398,13 +218426,6 @@
               "actively_exploited": false,
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109453"
-            },
-            "CVE-2026-111497": {
-              "severity": null,
-              "cvss_score": 8.1,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
             },
             "CVE-2026-49785": {
               "severity": "Important",
@@ -240991,6 +241012,13 @@
           "ProductVersion": "10.0.17763.9376",
           "SecurityInfo": "https://support.microsoft.com/help/5126651",
           "CVEs": {
+            "CVE-2026-111497": {
+              "severity": null,
+              "cvss_score": 9.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
+            },
             "ADV260001": {
               "severity": "None",
               "cvss_score": null,
@@ -241543,13 +241571,6 @@
               "actively_exploited": false,
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109453"
-            },
-            "CVE-2026-111497": {
-              "severity": null,
-              "cvss_score": 8.1,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
             },
             "CVE-2026-49785": {
               "severity": "Important",
@@ -288252,6 +288273,6 @@
       "NonSecurityReleases": []
     }
   ],
-  "UpdateHash": "cbb2f1b3db10d0bfa46ba31337d5e355e94526b336237e8afeff621846e89f2f",
-  "LastCheck": "2026-12-06T07:55:40.570207+00:00"
+  "UpdateHash": "c150a66ac17093ed4928139b315e52dd748e73a6daafc75b5af42acdd7e928f5",
+  "LastCheck": "2026-12-06T20:46:18.263103+00:00"
 }
