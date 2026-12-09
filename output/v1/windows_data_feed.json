@@ -16,7 +16,7 @@
         "ReleaseDate": "2026-12-08",
         "SecurityInfo": "https://support.microsoft.com/help/5135566",
         "ActivelyExploitedCVEs": [],
-        "UniqueCVEsCount": 732
+        "UniqueCVEsCount": 733
       },
       "SecurityReleases": [
         {
@@ -2089,6 +2089,13 @@
               "actively_exploited": false,
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125141"
+            },
+            "CVE-2026-125144": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125144"
             },
             "CVE-2026-125145": {
               "severity": "Important",
@@ -5151,7 +5158,7 @@
             }
           },
           "ActivelyExploitedCVEs": [],
-          "UniqueCVEsCount": 732,
+          "UniqueCVEsCount": 733,
           "DaysSincePreviousRelease": 28,
           "Supersedes": "5132061",
           "PatchTuesdayRelease": true
@@ -17060,7 +17067,7 @@
         "ReleaseDate": "2026-12-08",
         "SecurityInfo": "https://support.microsoft.com/help/5135564",
         "ActivelyExploitedCVEs": [],
-        "UniqueCVEsCount": 746
+        "UniqueCVEsCount": 747
       },
       "SecurityReleases": [
         {
@@ -19231,6 +19238,13 @@
               "actively_exploited": false,
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125141"
+            },
+            "CVE-2026-125144": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125144"
             },
             "CVE-2026-125145": {
               "severity": "Important",
@@ -22293,7 +22307,7 @@
             }
           },
           "ActivelyExploitedCVEs": [],
-          "UniqueCVEsCount": 746,
+          "UniqueCVEsCount": 747,
           "DaysSincePreviousRelease": 28,
           "Supersedes": "5132059",
           "PatchTuesdayRelease": true
@@ -45559,7 +45573,7 @@
         "ReleaseDate": "2026-12-08",
         "SecurityInfo": "https://support.microsoft.com/help/5135566",
         "ActivelyExploitedCVEs": [],
-        "UniqueCVEsCount": 747
+        "UniqueCVEsCount": 748
       },
       "SecurityReleases": [
         {
@@ -47730,6 +47744,13 @@
               "actively_exploited": false,
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125141"
+            },
+            "CVE-2026-125144": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125144"
             },
             "CVE-2026-125145": {
               "severity": "Important",
@@ -50799,7 +50820,7 @@
             }
           },
           "ActivelyExploitedCVEs": [],
-          "UniqueCVEsCount": 747,
+          "UniqueCVEsCount": 748,
           "DaysSincePreviousRelease": 28,
           "Supersedes": "5132061",
           "PatchTuesdayRelease": true
@@ -75084,7 +75105,7 @@
         "ReleaseDate": "2026-12-08",
         "SecurityInfo": "https://support.microsoft.com/help/5135566",
         "ActivelyExploitedCVEs": [],
-        "UniqueCVEsCount": 747
+        "UniqueCVEsCount": 748
       },
       "SecurityReleases": [
         {
@@ -77255,6 +77276,13 @@
               "actively_exploited": false,
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125141"
+            },
+            "CVE-2026-125144": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125144"
             },
             "CVE-2026-125145": {
               "severity": "Important",
@@ -80324,7 +80352,7 @@
             }
           },
           "ActivelyExploitedCVEs": [],
-          "UniqueCVEsCount": 747,
+          "UniqueCVEsCount": 748,
           "DaysSincePreviousRelease": 28,
           "Supersedes": "5132061",
           "PatchTuesdayRelease": true
@@ -104945,9 +104973,21 @@
           },
           "ActivelyExploitedCVEs": [],
           "UniqueCVEsCount": 25,
-          "DaysSincePreviousRelease": 28,
+          "DaysSincePreviousRelease": 25,
           "Supersedes": "5120240",
           "PatchTuesdayRelease": true
+        },
+        {
+          "UpdateName": "Windows 11 23H2 - November 2026 Out-of-Band (KB5136483)",
+          "ReleaseDate": "2026-11-13",
+          "ProductVersion": "10.0.22631.7714",
+          "SecurityInfo": "https://support.microsoft.com/help/5136483",
+          "CVEs": {},
+          "ActivelyExploitedCVEs": [],
+          "UniqueCVEsCount": 0,
+          "DaysSincePreviousRelease": 3,
+          "Supersedes": null,
+          "PatchTuesdayRelease": false
         },
         {
           "UpdateName": "Windows 11 23H2 - November 2026 Security Update (KB5131087)",
@@ -346653,6 +346693,6 @@
       "NonSecurityReleases": []
     }
   ],
-  "UpdateHash": "644478f5e290bd44ab6966f88ba411f6ce75e7e9523d1c12187eb278f427d8ea",
-  "LastCheck": "2026-12-08T18:53:32.841852+00:00"
+  "UpdateHash": "90d111924e84a3048dfec2a39c8d4ad891b75c0fbeb48ccd715975c6d204062a",
+  "LastCheck": "2026-12-09T00:54:59.420026+00:00"
 }
