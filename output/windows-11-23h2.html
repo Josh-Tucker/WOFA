@@ -242,7 +242,7 @@
             RSS
           </a>
         </div>
-        <span class="text-xs text-base-content/40 mr-3 hidden md:inline">Updated 11 Dec 2026 15:30 UTC</span>
+        <span class="text-xs text-base-content/40 mr-3 hidden md:inline">Updated 12 Dec 2026 09:49 UTC</span>
         <button class="btn btn-ghost btn-sm btn-square" @click="dark = !dark" :title="dark ? 'Switch to light mode' : 'Switch to dark mode'">
           <svg x-show="dark" class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
@@ -321,7 +321,7 @@
           <span class="text-xs text-base-content/50 uppercase tracking-wide">Age</span>
           <span class="text-sm text-base-content/50">
             
-              3 days ago
+              4 days ago
             
           </span>
         </div>
@@ -331,7 +331,7 @@
             <span class="badge badge-sm
               badge-info badge-outline
               ">
-              24
+              25
             </span>
           </span>
         </div>
@@ -452,7 +452,7 @@
         
         <span class="badge badge-info badge-outline">Patch Tuesday</span>
         
-        <span class="badge badge-info badge-outline">24 CVEs</span>
+        <span class="badge badge-info badge-outline">25 CVEs</span>
         
         
       </div>
@@ -467,7 +467,7 @@
     <!-- collapsed hint -->
     <div class="px-4 pb-3 pt-1 text-xs text-base-content/50" x-show="!open">
       25 days since previous release &nbsp;·&nbsp; 
-      Addresses 24 security issues
+      Addresses 25 security issues
     </div>
 
     <!-- expanded body -->
@@ -478,7 +478,7 @@
                   border-neutral">
         <div class="mb-1">
           ℹ️
-          Addresses 24 security issues
+          Addresses 25 security issues
         </div>
         <div class="text-xs text-base-content/50">
           <strong class="text-base-content/70">Recommendation:</strong> Update to stay secure — security fixes available
@@ -500,7 +500,7 @@
         
         <div>
           <div class="text-xs text-base-content/50 uppercase tracking-wide mb-0.5">Vulnerabilities</div>
-          24
+          25
         </div>
         
         
@@ -520,7 +520,7 @@
       <!-- CVE groups -->
       
       <div class="text-xs font-semibold text-base-content/50 uppercase tracking-wide mb-2.5">
-        CVEs (24)
+        CVEs (25)
       </div>
       <div class="flex flex-col gap-1.5">
         
@@ -582,10 +582,20 @@
           <div class="flex items-center gap-2 px-3 py-1.5 bg-base-300 border border-base-300 rounded-md cursor-pointer text-sm hover:bg-base-300/60"
                @click="gopen = !gopen">
             <code class="font-mono font-semibold text-sm">CVE-2026-12xx</code>
-            <span class="text-xs text-base-content/50">(16 CVEs)</span>
+            <span class="text-xs text-base-content/50">(17 CVEs)</span>
             <span class="ml-auto text-xs text-base-content/40 transition-transform inline-block" :class="{ 'rotate-180': gopen }">▼</span>
           </div>
           <div class="px-2 py-2 flex flex-wrap gap-1.5" x-show="gopen" x-transition>
+            
+            <a class="badge font-mono hover:no-underline
+                      badge-warning
+                      
+                      badge-outline"
+               href="https://nvd.nist.gov/vuln/detail/CVE-2026-122184"
+               target="_blank" rel="noopener"
+               title="Important · CVSS 7.8">
+              CVE-2026-122184
+            </a>
             
             <a class="badge font-mono hover:no-underline
                       badge-warning

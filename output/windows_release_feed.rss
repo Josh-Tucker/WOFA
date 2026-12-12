@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 15:30:07 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 09:49:25 +0000</lastBuildDate>
     <item>
       <title>Windows Server 2012 - December 2026 Security Update (KB5126835)</title>
       <link>https://support.microsoft.com/help/5126835</link>
@@ -25,21 +25,21 @@
     <item>
       <title>Windows Server 2019 - December 2026 Security Update (KB5134640)</title>
       <link>https://support.microsoft.com/help/5134640</link>
-      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2019 - December 2026 Security Update (KB5134640)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.9623&lt;/p&gt;&lt;p&gt;CVEs addressed: 678&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (2):&lt;/strong&gt; CVE-2026-105519, CVE-2026-142748&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5134640"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2019 - December 2026 Security Update (KB5134640)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.9623&lt;/p&gt;&lt;p&gt;CVEs addressed: 679&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (2):&lt;/strong&gt; CVE-2026-105519, CVE-2026-142748&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5134640"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://support.microsoft.com/help/5134640</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Windows Server 2022 - December 2026 Security Update (KB5133464)</title>
       <link>https://support.microsoft.com/help/5133464</link>
-      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - December 2026 Security Update (KB5133464)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.6016&lt;/p&gt;&lt;p&gt;CVEs addressed: 719&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (2):&lt;/strong&gt; CVE-2026-105519, CVE-2026-142748&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5133464"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - December 2026 Security Update (KB5133464)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.6016&lt;/p&gt;&lt;p&gt;CVEs addressed: 720&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (2):&lt;/strong&gt; CVE-2026-105519, CVE-2026-142748&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5133464"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://support.microsoft.com/help/5133464</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Windows Server 2025 - December 2026 Security Update (KB5134635)</title>
       <link>https://support.microsoft.com/help/5134635</link>
-      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2025 - December 2026 Security Update (KB5134635)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Build: 10.0.26100.34029&lt;/p&gt;&lt;p&gt;CVEs addressed: 774&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (2):&lt;/strong&gt; CVE-2026-105519, CVE-2026-142748&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5134635"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2025 - December 2026 Security Update (KB5134635)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Build: 10.0.26100.34029&lt;/p&gt;&lt;p&gt;CVEs addressed: 775&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (2):&lt;/strong&gt; CVE-2026-105519, CVE-2026-142748&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5134635"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://support.microsoft.com/help/5134635</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
@@ -53,7 +53,7 @@
     <item>
       <title>Windows 10 22H2 - December 2026 Security Update (KB5134642)</title>
       <link>https://support.microsoft.com/help/5134642</link>
-      <description>&lt;p&gt;&lt;strong&gt;Windows 10 22H2 - December 2026 Security Update (KB5134642)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Build: 10.0.19045.7940&lt;/p&gt;&lt;p&gt;CVEs addressed: 669&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (2):&lt;/strong&gt; CVE-2026-105519, CVE-2026-142748&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5134642"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 22H2 - December 2026 Security Update (KB5134642)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Build: 10.0.19045.7940&lt;/p&gt;&lt;p&gt;CVEs addressed: 670&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (2):&lt;/strong&gt; CVE-2026-105519, CVE-2026-142748&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5134642"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://support.microsoft.com/help/5134642</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
@@ -74,7 +74,7 @@
     <item>
       <title>Windows 11 23H2 - December 2026 Security Update (KB5122880)</title>
       <link>https://support.microsoft.com/help/5122880</link>
-      <description>&lt;p&gt;&lt;strong&gt;Windows 11 23H2 - December 2026 Security Update (KB5122880)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Build: 10.0.22631.7582&lt;/p&gt;&lt;p&gt;CVEs addressed: 24&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5122880"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 23H2 - December 2026 Security Update (KB5122880)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Build: 10.0.22631.7582&lt;/p&gt;&lt;p&gt;CVEs addressed: 25&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5122880"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://support.microsoft.com/help/5122880</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
@@ -102,7 +102,7 @@
     <item>
       <title>Windows 11 26H2 - December 2026 Security Update (KB5135566)</title>
       <link>https://support.microsoft.com/help/5135566</link>
-      <description>&lt;p&gt;&lt;strong&gt;Windows 11 26H2 - December 2026 Security Update (KB5135566)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Build: 10.0.26300.10248&lt;/p&gt;&lt;p&gt;CVEs addressed: 735&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (2):&lt;/strong&gt; CVE-2026-105519, CVE-2026-142748&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5135566"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 26H2 - December 2026 Security Update (KB5135566)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Build: 10.0.26300.10248&lt;/p&gt;&lt;p&gt;CVEs addressed: 736&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (2):&lt;/strong&gt; CVE-2026-105519, CVE-2026-142748&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5135566"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://support.microsoft.com/help/5135566</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>

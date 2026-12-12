@@ -19,7 +19,7 @@
           "CVE-2026-105519",
           "CVE-2026-142748"
         ],
-        "UniqueCVEsCount": 735
+        "UniqueCVEsCount": 736
       },
       "SecurityReleases": [
         {
@@ -132,6 +132,13 @@
               "actively_exploited": false,
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119973"
+            },
+            "CVE-2026-122184": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122184"
             },
             "CVE-2026-122199": {
               "severity": "Critical",
@@ -5178,7 +5185,7 @@
             "CVE-2026-105519",
             "CVE-2026-142748"
           ],
-          "UniqueCVEsCount": 735,
+          "UniqueCVEsCount": 736,
           "DaysSincePreviousRelease": 28,
           "Supersedes": "5132061",
           "PatchTuesdayRelease": true
@@ -17234,6 +17241,13 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119973"
             },
+            "CVE-2026-122184": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122184"
+            },
             "CVE-2026-122199": {
               "severity": "Critical",
               "cvss_score": 8.1,
@@ -22377,7 +22391,7 @@
             "CVE-2026-105519",
             "CVE-2026-142748"
           ],
-          "UniqueCVEsCount": 749,
+          "UniqueCVEsCount": 750,
           "DaysSincePreviousRelease": 28,
           "Supersedes": "5132059",
           "PatchTuesdayRelease": true
@@ -45776,6 +45790,13 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119973"
             },
+            "CVE-2026-122184": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122184"
+            },
             "CVE-2026-122199": {
               "severity": "Critical",
               "cvss_score": 8.1,
@@ -50926,7 +50947,7 @@
             "CVE-2026-105519",
             "CVE-2026-142748"
           ],
-          "UniqueCVEsCount": 750,
+          "UniqueCVEsCount": 751,
           "DaysSincePreviousRelease": 28,
           "Supersedes": "5132061",
           "PatchTuesdayRelease": true
@@ -75344,6 +75365,13 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119973"
             },
+            "CVE-2026-122184": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122184"
+            },
             "CVE-2026-122199": {
               "severity": "Critical",
               "cvss_score": 8.1,
@@ -80494,7 +80522,7 @@
             "CVE-2026-105519",
             "CVE-2026-142748"
           ],
-          "UniqueCVEsCount": 750,
+          "UniqueCVEsCount": 751,
           "DaysSincePreviousRelease": 28,
           "Supersedes": "5132061",
           "PatchTuesdayRelease": true
@@ -104935,7 +104963,7 @@
         "ReleaseDate": "2026-12-08",
         "SecurityInfo": "https://support.microsoft.com/help/5122880",
         "ActivelyExploitedCVEs": [],
-        "UniqueCVEsCount": 24
+        "UniqueCVEsCount": 25
       },
       "SecurityReleases": [
         {
@@ -104964,6 +104992,13 @@
               "actively_exploited": false,
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118281"
+            },
+            "CVE-2026-122184": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122184"
             },
             "CVE-2026-122769": {
               "severity": "Important",
@@ -105114,7 +105149,7 @@
             }
           },
           "ActivelyExploitedCVEs": [],
-          "UniqueCVEsCount": 24,
+          "UniqueCVEsCount": 25,
           "DaysSincePreviousRelease": 25,
           "Supersedes": "5120240",
           "PatchTuesdayRelease": true
@@ -126032,6 +126067,13 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119973"
             },
+            "CVE-2026-122184": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122184"
+            },
             "CVE-2026-122199": {
               "severity": "Critical",
               "cvss_score": 8.1,
@@ -130461,7 +130503,7 @@
             "CVE-2026-105519",
             "CVE-2026-142748"
           ],
-          "UniqueCVEsCount": 644,
+          "UniqueCVEsCount": 645,
           "DaysSincePreviousRelease": 25,
           "Supersedes": "5131085",
           "PatchTuesdayRelease": true
@@ -174962,7 +175004,7 @@
           "CVE-2026-105519",
           "CVE-2026-142748"
         ],
-        "UniqueCVEsCount": 669
+        "UniqueCVEsCount": 670
       },
       "SecurityReleases": [
         {
@@ -175054,6 +175096,13 @@
               "actively_exploited": false,
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119973"
+            },
+            "CVE-2026-122184": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122184"
             },
             "CVE-2026-122199": {
               "severity": "Critical",
@@ -179659,7 +179708,7 @@
             "CVE-2026-105519",
             "CVE-2026-142748"
           ],
-          "UniqueCVEsCount": 669,
+          "UniqueCVEsCount": 670,
           "DaysSincePreviousRelease": 28,
           "Supersedes": "5131096",
           "PatchTuesdayRelease": true
@@ -201194,6 +201243,13 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119973"
             },
+            "CVE-2026-122184": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122184"
+            },
             "CVE-2026-122199": {
               "severity": "Critical",
               "cvss_score": 8.1,
@@ -205798,7 +205854,7 @@
             "CVE-2026-105519",
             "CVE-2026-142748"
           ],
-          "UniqueCVEsCount": 669,
+          "UniqueCVEsCount": 670,
           "DaysSincePreviousRelease": 25,
           "Supersedes": "5131096",
           "PatchTuesdayRelease": true
@@ -227526,7 +227582,7 @@
           "CVE-2026-105519",
           "CVE-2026-142748"
         ],
-        "UniqueCVEsCount": 774
+        "UniqueCVEsCount": 775
       },
       "SecurityReleases": [
         {
@@ -227632,6 +227688,13 @@
               "actively_exploited": false,
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119973"
+            },
+            "CVE-2026-122184": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122184"
             },
             "CVE-2026-122199": {
               "severity": "Critical",
@@ -232958,7 +233021,7 @@
             "CVE-2026-105519",
             "CVE-2026-142748"
           ],
-          "UniqueCVEsCount": 774,
+          "UniqueCVEsCount": 775,
           "DaysSincePreviousRelease": 28,
           "Supersedes": "5131080",
           "PatchTuesdayRelease": true
@@ -257970,7 +258033,7 @@
           "CVE-2026-105519",
           "CVE-2026-142748"
         ],
-        "UniqueCVEsCount": 719
+        "UniqueCVEsCount": 720
       },
       "SecurityReleases": [
         {
@@ -258062,6 +258125,13 @@
               "actively_exploited": false,
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119973"
+            },
+            "CVE-2026-122184": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122184"
             },
             "CVE-2026-122199": {
               "severity": "Critical",
@@ -263017,7 +263087,7 @@
             "CVE-2026-105519",
             "CVE-2026-142748"
           ],
-          "UniqueCVEsCount": 719,
+          "UniqueCVEsCount": 720,
           "DaysSincePreviousRelease": 28,
           "Supersedes": "5131090",
           "PatchTuesdayRelease": true
@@ -286405,7 +286475,7 @@
           "CVE-2026-105519",
           "CVE-2026-142748"
         ],
-        "UniqueCVEsCount": 678
+        "UniqueCVEsCount": 679
       },
       "SecurityReleases": [
         {
@@ -286497,6 +286567,13 @@
               "actively_exploited": false,
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119973"
+            },
+            "CVE-2026-122184": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122184"
             },
             "CVE-2026-122199": {
               "severity": "Critical",
@@ -291165,7 +291242,7 @@
             "CVE-2026-105519",
             "CVE-2026-142748"
           ],
-          "UniqueCVEsCount": 678,
+          "UniqueCVEsCount": 679,
           "DaysSincePreviousRelease": 28,
           "Supersedes": "5131085",
           "PatchTuesdayRelease": true
@@ -347092,6 +347169,6 @@
       "NonSecurityReleases": []
     }
   ],
-  "UpdateHash": "eabfac6568e6de85baaa09106829c3e7afc80fcdd5b870e140afb18c5bac4fca",
-  "LastCheck": "2026-12-11T15:30:07.175207+00:00"
+  "UpdateHash": "54c774c4643e4d1a0e4ac7258aacef1f6dae9c40b24ed2d3df0c6b8992020697",
+  "LastCheck": "2026-12-12T09:49:24.963805+00:00"
 }
