@@ -17,7 +17,8 @@
         "SecurityInfo": "https://support.microsoft.com/help/5135566",
         "ActivelyExploitedCVEs": [
           "CVE-2026-105519",
-          "CVE-2026-142748"
+          "CVE-2026-142748",
+          "CVE-2026-145705"
         ],
         "UniqueCVEsCount": 736
       },
@@ -5078,8 +5079,8 @@
             "CVE-2026-145705": {
               "severity": "Important",
               "cvss_score": 7.5,
-              "actively_exploited": false,
-              "in_kev": false,
+              "actively_exploited": true,
+              "in_kev": true,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705"
             },
             "CVE-2026-145707": {
@@ -5183,7 +5184,8 @@
           },
           "ActivelyExploitedCVEs": [
             "CVE-2026-105519",
-            "CVE-2026-142748"
+            "CVE-2026-142748",
+            "CVE-2026-145705"
           ],
           "UniqueCVEsCount": 736,
           "DaysSincePreviousRelease": 28,
@@ -22289,8 +22291,8 @@
             "CVE-2026-145705": {
               "severity": "Important",
               "cvss_score": 7.5,
-              "actively_exploited": false,
-              "in_kev": false,
+              "actively_exploited": true,
+              "in_kev": true,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705"
             },
             "CVE-2026-145707": {
@@ -22401,7 +22403,8 @@
           },
           "ActivelyExploitedCVEs": [
             "CVE-2026-105519",
-            "CVE-2026-142748"
+            "CVE-2026-142748",
+            "CVE-2026-145705"
           ],
           "UniqueCVEsCount": 750,
           "DaysSincePreviousRelease": 28,
@@ -50864,8 +50867,8 @@
             "CVE-2026-145705": {
               "severity": "Important",
               "cvss_score": 7.5,
-              "actively_exploited": false,
-              "in_kev": false,
+              "actively_exploited": true,
+              "in_kev": true,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705"
             },
             "CVE-2026-145707": {
@@ -50969,7 +50972,8 @@
           },
           "ActivelyExploitedCVEs": [
             "CVE-2026-105519",
-            "CVE-2026-142748"
+            "CVE-2026-142748",
+            "CVE-2026-145705"
           ],
           "UniqueCVEsCount": 751,
           "DaysSincePreviousRelease": 28,
@@ -80184,8 +80188,8 @@
             "CVE-2026-145705": {
               "severity": "Important",
               "cvss_score": 7.5,
-              "actively_exploited": false,
-              "in_kev": false,
+              "actively_exploited": true,
+              "in_kev": true,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705"
             },
             "CVE-2026-145707": {
@@ -80289,7 +80293,8 @@
           },
           "ActivelyExploitedCVEs": [
             "CVE-2026-105519",
-            "CVE-2026-142748"
+            "CVE-2026-142748",
+            "CVE-2026-145705"
           ],
           "UniqueCVEsCount": 751,
           "DaysSincePreviousRelease": 28,
@@ -129659,8 +129664,8 @@
             "CVE-2026-145705": {
               "severity": "Important",
               "cvss_score": 7.5,
-              "actively_exploited": false,
-              "in_kev": false,
+              "actively_exploited": true,
+              "in_kev": true,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705"
             },
             "CVE-2026-145707": {
@@ -129757,7 +129762,8 @@
           },
           "ActivelyExploitedCVEs": [
             "CVE-2026-105519",
-            "CVE-2026-142748"
+            "CVE-2026-142748",
+            "CVE-2026-145705"
           ],
           "UniqueCVEsCount": 645,
           "DaysSincePreviousRelease": 25,
@@ -173901,7 +173907,8 @@
         "SecurityInfo": "https://support.microsoft.com/help/5134642",
         "ActivelyExploitedCVEs": [
           "CVE-2026-105519",
-          "CVE-2026-142748"
+          "CVE-2026-142748",
+          "CVE-2026-145705"
         ],
         "UniqueCVEsCount": 670
       },
@@ -178507,8 +178514,8 @@
             "CVE-2026-145705": {
               "severity": "Important",
               "cvss_score": 7.5,
-              "actively_exploited": false,
-              "in_kev": false,
+              "actively_exploited": true,
+              "in_kev": true,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705"
             },
             "CVE-2026-145707": {
@@ -178605,7 +178612,8 @@
           },
           "ActivelyExploitedCVEs": [
             "CVE-2026-105519",
-            "CVE-2026-142748"
+            "CVE-2026-142748",
+            "CVE-2026-145705"
           ],
           "UniqueCVEsCount": 670,
           "DaysSincePreviousRelease": 28,
@@ -204421,8 +204429,8 @@
             "CVE-2026-145705": {
               "severity": "Important",
               "cvss_score": 7.5,
-              "actively_exploited": false,
-              "in_kev": false,
+              "actively_exploited": true,
+              "in_kev": true,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705"
             },
             "CVE-2026-145707": {
@@ -204519,7 +204527,8 @@
           },
           "ActivelyExploitedCVEs": [
             "CVE-2026-105519",
-            "CVE-2026-142748"
+            "CVE-2026-142748",
+            "CVE-2026-145705"
           ],
           "UniqueCVEsCount": 670,
           "DaysSincePreviousRelease": 25,
@@ -226015,7 +226024,8 @@
         "SecurityInfo": "https://support.microsoft.com/help/5134635",
         "ActivelyExploitedCVEs": [
           "CVE-2026-105519",
-          "CVE-2026-142748"
+          "CVE-2026-142748",
+          "CVE-2026-145705"
         ],
         "UniqueCVEsCount": 775
       },
@@ -231328,8 +231338,8 @@
             "CVE-2026-145705": {
               "severity": "Important",
               "cvss_score": 7.5,
-              "actively_exploited": false,
-              "in_kev": false,
+              "actively_exploited": true,
+              "in_kev": true,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705"
             },
             "CVE-2026-145707": {
@@ -231454,7 +231464,8 @@
           },
           "ActivelyExploitedCVEs": [
             "CVE-2026-105519",
-            "CVE-2026-142748"
+            "CVE-2026-142748",
+            "CVE-2026-145705"
           ],
           "UniqueCVEsCount": 775,
           "DaysSincePreviousRelease": 28,
@@ -256199,7 +256210,8 @@
         "SecurityInfo": "https://support.microsoft.com/help/5133464",
         "ActivelyExploitedCVEs": [
           "CVE-2026-105519",
-          "CVE-2026-142748"
+          "CVE-2026-142748",
+          "CVE-2026-145705"
         ],
         "UniqueCVEsCount": 720
       },
@@ -261099,8 +261111,8 @@
             "CVE-2026-145705": {
               "severity": "Important",
               "cvss_score": 7.5,
-              "actively_exploited": false,
-              "in_kev": false,
+              "actively_exploited": true,
+              "in_kev": true,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705"
             },
             "CVE-2026-145707": {
@@ -261253,7 +261265,8 @@
           },
           "ActivelyExploitedCVEs": [
             "CVE-2026-105519",
-            "CVE-2026-142748"
+            "CVE-2026-142748",
+            "CVE-2026-145705"
           ],
           "UniqueCVEsCount": 720,
           "DaysSincePreviousRelease": 28,
@@ -284388,7 +284401,8 @@
         "SecurityInfo": "https://support.microsoft.com/help/5134640",
         "ActivelyExploitedCVEs": [
           "CVE-2026-105519",
-          "CVE-2026-142748"
+          "CVE-2026-142748",
+          "CVE-2026-145705"
         ],
         "UniqueCVEsCount": 679
       },
@@ -289036,8 +289050,8 @@
             "CVE-2026-145705": {
               "severity": "Important",
               "cvss_score": 7.5,
-              "actively_exploited": false,
-              "in_kev": false,
+              "actively_exploited": true,
+              "in_kev": true,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705"
             },
             "CVE-2026-145707": {
@@ -289155,7 +289169,8 @@
           },
           "ActivelyExploitedCVEs": [
             "CVE-2026-105519",
-            "CVE-2026-142748"
+            "CVE-2026-142748",
+            "CVE-2026-145705"
           ],
           "UniqueCVEsCount": 679,
           "DaysSincePreviousRelease": 28,
@@ -344630,6 +344645,6 @@
       "NonSecurityReleases": []
     }
   ],
-  "UpdateHash": "35d99e722b7a8b16bd0516e13fabf32ec156b952a2054d39b3586ecf579e0ae7",
-  "LastCheck": "2026-12-16T08:45:05.759260+00:00"
+  "UpdateHash": "1ef6d7679893b822391a4f2e86ae26ef343e671456fef71817cc58a21c062825",
+  "LastCheck": "2026-12-16T21:17:15.960090+00:00"
 }
