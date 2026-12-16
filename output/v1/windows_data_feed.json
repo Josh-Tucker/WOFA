@@ -28,19 +28,19 @@
           "ProductVersion": "10.0.26300.10248",
           "SecurityInfo": "https://support.microsoft.com/help/5135566",
           "CVEs": {
-            "CVE-2026-105519": {
-              "severity": "Critical",
-              "cvss_score": 8.1,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
-            },
             "CVE-2026-103566": {
               "severity": "Important",
               "cvss_score": 8.2,
               "actively_exploited": false,
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103566"
+            },
+            "CVE-2026-105519": {
+              "severity": "Critical",
+              "cvss_score": 8.1,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
             },
             "CVE-2026-105550": {
               "severity": "Important",
@@ -9843,13 +9843,6 @@
           "ProductVersion": "10.0.26300.9711",
           "SecurityInfo": "https://support.microsoft.com/help/5127648",
           "CVEs": {
-            "CVE-2026-111497": {
-              "severity": "Critical",
-              "cvss_score": 8.1,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
-            },
             "ADV260001": {
               "severity": "None",
               "cvss_score": null,
@@ -17060,6 +17053,13 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97844"
             },
+            "CVE-2026-111497": {
+              "severity": "Critical",
+              "cvss_score": 8.1,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
+            },
             "CVE-2026-21413": {
               "severity": "Critical",
               "cvss_score": 9.8,
@@ -17148,19 +17148,19 @@
           "ProductVersion": "10.0.28000.3779",
           "SecurityInfo": "https://support.microsoft.com/help/5135564",
           "CVEs": {
-            "CVE-2026-105519": {
-              "severity": "Critical",
-              "cvss_score": 8.1,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
-            },
             "CVE-2026-103566": {
               "severity": "Important",
               "cvss_score": 8.2,
               "actively_exploited": false,
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103566"
+            },
+            "CVE-2026-105519": {
+              "severity": "Critical",
+              "cvss_score": 8.1,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
             },
             "CVE-2026-105550": {
               "severity": "Important",
@@ -27094,13 +27094,6 @@
           "ProductVersion": "10.0.28000.3231",
           "SecurityInfo": "https://support.microsoft.com/help/5127646",
           "CVEs": {
-            "CVE-2026-111497": {
-              "severity": null,
-              "cvss_score": 8.1,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
-            },
             "ADV260001": {
               "severity": "None",
               "cvss_score": null,
@@ -34296,6 +34289,13 @@
               "actively_exploited": false,
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97844"
+            },
+            "CVE-2026-111497": {
+              "severity": null,
+              "cvss_score": 8.1,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
             }
           },
           "ActivelyExploitedCVEs": [
@@ -45709,19 +45709,19 @@
           "ProductVersion": "10.0.26200.10248",
           "SecurityInfo": "https://support.microsoft.com/help/5135566",
           "CVEs": {
-            "CVE-2026-105519": {
-              "severity": "Critical",
-              "cvss_score": 8.1,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
-            },
             "CVE-2026-103566": {
               "severity": "Important",
               "cvss_score": 8.2,
               "actively_exploited": false,
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103566"
+            },
+            "CVE-2026-105519": {
+              "severity": "Critical",
+              "cvss_score": 8.1,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
             },
             "CVE-2026-105550": {
               "severity": "Important",
@@ -55676,13 +55676,6 @@
           "ProductVersion": "10.0.26200.9711",
           "SecurityInfo": "https://support.microsoft.com/help/5127648",
           "CVEs": {
-            "CVE-2026-111497": {
-              "severity": null,
-              "cvss_score": 8.1,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
-            },
             "ADV260001": {
               "severity": "None",
               "cvss_score": null,
@@ -62962,6 +62955,13 @@
               "actively_exploited": false,
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97844"
+            },
+            "CVE-2026-111497": {
+              "severity": null,
+              "cvss_score": 8.1,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
             }
           },
           "ActivelyExploitedCVEs": [
@@ -74870,275 +74870,8 @@
             "CVE-2026-20805"
           ],
           "UniqueCVEsCount": 85,
-          "DaysSincePreviousRelease": 35,
+          "DaysSincePreviousRelease": 85,
           "Supersedes": "5072033",
-          "PatchTuesdayRelease": true
-        },
-        {
-          "UpdateName": "Windows 11 25H2 - December 2025 Security Update (KB5072033)",
-          "ReleaseDate": "2025-12-09",
-          "ProductVersion": "10.0.26200.7462",
-          "SecurityInfo": "https://support.microsoft.com/help/5072033",
-          "CVEs": {
-            "CVE-2025-62454": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62454"
-            },
-            "CVE-2025-62456": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62456"
-            },
-            "CVE-2025-62457": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62457"
-            },
-            "CVE-2025-62466": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62466"
-            },
-            "CVE-2025-62469": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62469"
-            },
-            "CVE-2025-62470": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62470"
-            },
-            "CVE-2025-62472": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62472"
-            },
-            "CVE-2025-62473": {
-              "severity": "Important",
-              "cvss_score": 6.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62473"
-            },
-            "CVE-2025-62549": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62549"
-            },
-            "CVE-2025-62571": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62571"
-            },
-            "CVE-2025-62572": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62572"
-            },
-            "CVE-2025-62573": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62573"
-            },
-            "CVE-2025-64658": {
-              "severity": "Important",
-              "cvss_score": 7.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64658"
-            },
-            "CVE-2025-64670": {
-              "severity": "Important",
-              "cvss_score": 6.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64670"
-            },
-            "CVE-2025-64673": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64673"
-            },
-            "CVE-2025-59516": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-59516"
-            },
-            "CVE-2025-59517": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-59517"
-            },
-            "CVE-2025-62461": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62461"
-            },
-            "CVE-2025-62462": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62462"
-            },
-            "CVE-2025-62463": {
-              "severity": "Important",
-              "cvss_score": 6.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62463"
-            },
-            "CVE-2025-62464": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62464"
-            },
-            "CVE-2025-62465": {
-              "severity": "Important",
-              "cvss_score": 6.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62465"
-            },
-            "CVE-2025-55233": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-55233"
-            },
-            "CVE-2025-62467": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62467"
-            },
-            "CVE-2025-62468": {
-              "severity": "Important",
-              "cvss_score": 5.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62468"
-            },
-            "CVE-2025-62474": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62474"
-            },
-            "CVE-2025-62567": {
-              "severity": "Important",
-              "cvss_score": 5.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62567"
-            },
-            "CVE-2025-62569": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62569"
-            },
-            "CVE-2025-62570": {
-              "severity": "Important",
-              "cvss_score": 7.1,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62570"
-            },
-            "CVE-2025-62565": {
-              "severity": "Important",
-              "cvss_score": 7.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62565"
-            },
-            "CVE-2025-64661": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64661"
-            },
-            "CVE-2025-64678": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64678"
-            },
-            "CVE-2025-64679": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64679"
-            },
-            "CVE-2025-64680": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64680"
-            },
-            "CVE-2025-54100": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54100"
-            },
-            "CVE-2025-62221": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62221"
-            }
-          },
-          "ActivelyExploitedCVEs": [
-            "CVE-2025-62221"
-          ],
-          "UniqueCVEsCount": 36,
-          "DaysSincePreviousRelease": 50,
-          "Supersedes": "5068861",
           "PatchTuesdayRelease": true
         },
         {
@@ -75296,19 +75029,19 @@
           "ProductVersion": "10.0.26100.10248",
           "SecurityInfo": "https://support.microsoft.com/help/5135566",
           "CVEs": {
-            "CVE-2026-105519": {
-              "severity": "Critical",
-              "cvss_score": 8.1,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
-            },
             "CVE-2026-103566": {
               "severity": "Important",
               "cvss_score": 8.2,
               "actively_exploited": false,
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103566"
+            },
+            "CVE-2026-105519": {
+              "severity": "Critical",
+              "cvss_score": 8.1,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
             },
             "CVE-2026-105550": {
               "severity": "Important",
@@ -85263,13 +84996,6 @@
           "ProductVersion": "10.0.26100.9711",
           "SecurityInfo": "https://support.microsoft.com/help/5127648",
           "CVEs": {
-            "CVE-2026-111497": {
-              "severity": null,
-              "cvss_score": 8.1,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
-            },
             "ADV260001": {
               "severity": "None",
               "cvss_score": null,
@@ -92549,6 +92275,13 @@
               "actively_exploited": false,
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97844"
+            },
+            "CVE-2026-111497": {
+              "severity": null,
+              "cvss_score": 8.1,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
             }
           },
           "ActivelyExploitedCVEs": [
@@ -104471,275 +104204,8 @@
             "CVE-2026-20805"
           ],
           "UniqueCVEsCount": 85,
-          "DaysSincePreviousRelease": 35,
+          "DaysSincePreviousRelease": 56,
           "Supersedes": "5072033",
-          "PatchTuesdayRelease": true
-        },
-        {
-          "UpdateName": "Windows 11 24H2 - December 2025 Security Update (KB5072033)",
-          "ReleaseDate": "2025-12-09",
-          "ProductVersion": "10.0.26100.7462",
-          "SecurityInfo": "https://support.microsoft.com/help/5072033",
-          "CVEs": {
-            "CVE-2025-62454": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62454"
-            },
-            "CVE-2025-62456": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62456"
-            },
-            "CVE-2025-62457": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62457"
-            },
-            "CVE-2025-62466": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62466"
-            },
-            "CVE-2025-62469": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62469"
-            },
-            "CVE-2025-62470": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62470"
-            },
-            "CVE-2025-62472": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62472"
-            },
-            "CVE-2025-62473": {
-              "severity": "Important",
-              "cvss_score": 6.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62473"
-            },
-            "CVE-2025-62549": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62549"
-            },
-            "CVE-2025-62571": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62571"
-            },
-            "CVE-2025-62572": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62572"
-            },
-            "CVE-2025-62573": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62573"
-            },
-            "CVE-2025-64658": {
-              "severity": "Important",
-              "cvss_score": 7.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64658"
-            },
-            "CVE-2025-64670": {
-              "severity": "Important",
-              "cvss_score": 6.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64670"
-            },
-            "CVE-2025-64673": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64673"
-            },
-            "CVE-2025-59516": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-59516"
-            },
-            "CVE-2025-59517": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-59517"
-            },
-            "CVE-2025-62461": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62461"
-            },
-            "CVE-2025-62462": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62462"
-            },
-            "CVE-2025-62463": {
-              "severity": "Important",
-              "cvss_score": 6.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62463"
-            },
-            "CVE-2025-62464": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62464"
-            },
-            "CVE-2025-62465": {
-              "severity": "Important",
-              "cvss_score": 6.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62465"
-            },
-            "CVE-2025-55233": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-55233"
-            },
-            "CVE-2025-62467": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62467"
-            },
-            "CVE-2025-62468": {
-              "severity": "Important",
-              "cvss_score": 5.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62468"
-            },
-            "CVE-2025-62474": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62474"
-            },
-            "CVE-2025-62567": {
-              "severity": "Important",
-              "cvss_score": 5.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62567"
-            },
-            "CVE-2025-62569": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62569"
-            },
-            "CVE-2025-62570": {
-              "severity": "Important",
-              "cvss_score": 7.1,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62570"
-            },
-            "CVE-2025-62565": {
-              "severity": "Important",
-              "cvss_score": 7.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62565"
-            },
-            "CVE-2025-64661": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64661"
-            },
-            "CVE-2025-64678": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64678"
-            },
-            "CVE-2025-64679": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64679"
-            },
-            "CVE-2025-64680": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64680"
-            },
-            "CVE-2025-54100": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54100"
-            },
-            "CVE-2025-62221": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62221"
-            }
-          },
-          "ActivelyExploitedCVEs": [
-            "CVE-2025-62221"
-          ],
-          "UniqueCVEsCount": 36,
-          "DaysSincePreviousRelease": 21,
-          "Supersedes": "5068861",
           "PatchTuesdayRelease": true
         },
         {
@@ -109706,13 +109172,6 @@
           "ProductVersion": "10.0.22631.7652",
           "SecurityInfo": "https://support.microsoft.com/help/5126653",
           "CVEs": {
-            "CVE-2026-111497": {
-              "severity": null,
-              "cvss_score": 8.1,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
-            },
             "ADV260001": {
               "severity": "None",
               "cvss_score": null,
@@ -116677,6 +116136,13 @@
               "actively_exploited": false,
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97844"
+            },
+            "CVE-2026-111497": {
+              "severity": null,
+              "cvss_score": 8.1,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
             }
           },
           "ActivelyExploitedCVEs": [
@@ -125518,254 +124984,8 @@
             "CVE-2026-20805"
           ],
           "UniqueCVEsCount": 79,
-          "DaysSincePreviousRelease": 35,
+          "DaysSincePreviousRelease": 147,
           "Supersedes": "5071417",
-          "PatchTuesdayRelease": true
-        },
-        {
-          "UpdateName": "Windows 11 23H2 - December 2025 Security Update (KB5071417)",
-          "ReleaseDate": "2025-12-09",
-          "ProductVersion": "10.0.22631.6345",
-          "SecurityInfo": "https://support.microsoft.com/help/5071417",
-          "CVEs": {
-            "CVE-2025-62454": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62454"
-            },
-            "CVE-2025-62456": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62456"
-            },
-            "CVE-2025-62457": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62457"
-            },
-            "CVE-2025-62458": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62458"
-            },
-            "CVE-2025-62466": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62466"
-            },
-            "CVE-2025-62470": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62470"
-            },
-            "CVE-2025-62472": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62472"
-            },
-            "CVE-2025-62473": {
-              "severity": "Important",
-              "cvss_score": 6.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62473"
-            },
-            "CVE-2025-62549": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62549"
-            },
-            "CVE-2025-62571": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62571"
-            },
-            "CVE-2025-62573": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62573"
-            },
-            "CVE-2025-64658": {
-              "severity": "Important",
-              "cvss_score": 7.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64658"
-            },
-            "CVE-2025-64670": {
-              "severity": "Important",
-              "cvss_score": 6.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64670"
-            },
-            "CVE-2025-64673": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64673"
-            },
-            "CVE-2025-59516": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-59516"
-            },
-            "CVE-2025-59517": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-59517"
-            },
-            "CVE-2025-62461": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62461"
-            },
-            "CVE-2025-62462": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62462"
-            },
-            "CVE-2025-62463": {
-              "severity": "Important",
-              "cvss_score": 6.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62463"
-            },
-            "CVE-2025-62464": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62464"
-            },
-            "CVE-2025-62465": {
-              "severity": "Important",
-              "cvss_score": 6.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62465"
-            },
-            "CVE-2025-55233": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-55233"
-            },
-            "CVE-2025-62467": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62467"
-            },
-            "CVE-2025-62468": {
-              "severity": "Important",
-              "cvss_score": 5.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62468"
-            },
-            "CVE-2025-62474": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62474"
-            },
-            "CVE-2025-62567": {
-              "severity": "Important",
-              "cvss_score": 5.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62567"
-            },
-            "CVE-2025-62565": {
-              "severity": "Important",
-              "cvss_score": 7.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62565"
-            },
-            "CVE-2025-64661": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64661"
-            },
-            "CVE-2025-64678": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64678"
-            },
-            "CVE-2025-64679": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64679"
-            },
-            "CVE-2025-64680": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64680"
-            },
-            "CVE-2025-54100": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54100"
-            },
-            "CVE-2025-62221": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62221"
-            }
-          },
-          "ActivelyExploitedCVEs": [
-            "CVE-2025-62221"
-          ],
-          "UniqueCVEsCount": 33,
-          "DaysSincePreviousRelease": 112,
-          "Supersedes": "5068865",
           "PatchTuesdayRelease": true
         },
         {
@@ -134682,13 +133902,6 @@
           "ProductVersion": "10.0.17763.9376",
           "SecurityInfo": "https://support.microsoft.com/help/5126651",
           "CVEs": {
-            "CVE-2026-111497": {
-              "severity": null,
-              "cvss_score": 8.1,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
-            },
             "ADV260001": {
               "severity": "None",
               "cvss_score": null,
@@ -141128,6 +140341,13 @@
               "actively_exploited": false,
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97844"
+            },
+            "CVE-2026-111497": {
+              "severity": null,
+              "cvss_score": 8.1,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
             },
             "CVE-2026-21413": {
               "severity": "Critical",
@@ -151675,227 +150895,9 @@
           "CVEs": {},
           "ActivelyExploitedCVEs": [],
           "UniqueCVEsCount": 0,
-          "DaysSincePreviousRelease": 9,
+          "DaysSincePreviousRelease": 56,
           "Supersedes": null,
           "PatchTuesdayRelease": false
-        },
-        {
-          "UpdateName": "Windows 10 1809 - December 2025 Security Update (KB5071544)",
-          "ReleaseDate": "2025-12-09",
-          "ProductVersion": "10.0.17763.8146",
-          "SecurityInfo": "https://support.microsoft.com/help/5071544",
-          "CVEs": {
-            "CVE-2025-62454": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62454"
-            },
-            "CVE-2025-62457": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62457"
-            },
-            "CVE-2025-62458": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62458"
-            },
-            "CVE-2025-62466": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62466"
-            },
-            "CVE-2025-62470": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62470"
-            },
-            "CVE-2025-62472": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62472"
-            },
-            "CVE-2025-62473": {
-              "severity": "Important",
-              "cvss_score": 6.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62473"
-            },
-            "CVE-2025-62549": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62549"
-            },
-            "CVE-2025-62571": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62571"
-            },
-            "CVE-2025-62573": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62573"
-            },
-            "CVE-2025-64658": {
-              "severity": "Important",
-              "cvss_score": 7.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64658"
-            },
-            "CVE-2025-64673": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64673"
-            },
-            "CVE-2025-59516": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-59516"
-            },
-            "CVE-2025-59517": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-59517"
-            },
-            "CVE-2025-62455": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62455"
-            },
-            "CVE-2025-62461": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62461"
-            },
-            "CVE-2025-62462": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62462"
-            },
-            "CVE-2025-62464": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62464"
-            },
-            "CVE-2025-55233": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-55233"
-            },
-            "CVE-2025-62467": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62467"
-            },
-            "CVE-2025-62474": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62474"
-            },
-            "CVE-2025-62567": {
-              "severity": "Important",
-              "cvss_score": 5.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62567"
-            },
-            "CVE-2025-62565": {
-              "severity": "Important",
-              "cvss_score": 7.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62565"
-            },
-            "CVE-2025-64661": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64661"
-            },
-            "CVE-2025-64678": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64678"
-            },
-            "CVE-2025-64679": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64679"
-            },
-            "CVE-2025-64680": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64680"
-            },
-            "CVE-2025-54100": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54100"
-            },
-            "CVE-2025-62221": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62221"
-            }
-          },
-          "ActivelyExploitedCVEs": [
-            "CVE-2025-62221"
-          ],
-          "UniqueCVEsCount": 29,
-          "DaysSincePreviousRelease": 47,
-          "Supersedes": "5068791",
-          "PatchTuesdayRelease": true
         },
         {
           "UpdateName": "Windows 10 1809 - October 2025 Out-of-Band (KB5070883)",
@@ -174282,148 +173284,9 @@
           "CVEs": {},
           "ActivelyExploitedCVEs": [],
           "UniqueCVEsCount": 0,
-          "DaysSincePreviousRelease": 9,
+          "DaysSincePreviousRelease": 56,
           "Supersedes": null,
           "PatchTuesdayRelease": false
-        },
-        {
-          "UpdateName": "Windows 10 1607 - December 2025 Security Update (KB5071543)",
-          "ReleaseDate": "2025-12-09",
-          "ProductVersion": "10.0.14393.8688",
-          "SecurityInfo": "https://support.microsoft.com/help/5071543",
-          "CVEs": {
-            "CVE-2025-62458": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62458"
-            },
-            "CVE-2025-62466": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62466"
-            },
-            "CVE-2025-62470": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62470"
-            },
-            "CVE-2025-62472": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62472"
-            },
-            "CVE-2025-62473": {
-              "severity": "Important",
-              "cvss_score": 6.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62473"
-            },
-            "CVE-2025-62549": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62549"
-            },
-            "CVE-2025-62571": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62571"
-            },
-            "CVE-2025-62573": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62573"
-            },
-            "CVE-2025-59517": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-59517"
-            },
-            "CVE-2025-62455": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62455"
-            },
-            "CVE-2025-62474": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62474"
-            },
-            "CVE-2025-62567": {
-              "severity": "Important",
-              "cvss_score": 5.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62567"
-            },
-            "CVE-2025-62565": {
-              "severity": "Important",
-              "cvss_score": 7.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62565"
-            },
-            "CVE-2025-64661": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64661"
-            },
-            "CVE-2025-64678": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64678"
-            },
-            "CVE-2025-64679": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64679"
-            },
-            "CVE-2025-64680": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64680"
-            },
-            "CVE-2025-54100": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54100"
-            }
-          },
-          "ActivelyExploitedCVEs": [],
-          "UniqueCVEsCount": 18,
-          "DaysSincePreviousRelease": 47,
-          "Supersedes": "5068864",
-          "PatchTuesdayRelease": true
         },
         {
           "UpdateName": "Windows 10 1607 - October 2025 Out-of-Band (KB5070882)",
@@ -184038,13 +182901,6 @@
           "ProductVersion": "10.0.19045.7807",
           "SecurityInfo": "https://support.microsoft.com/help/5126657",
           "CVEs": {
-            "CVE-2026-111497": {
-              "severity": null,
-              "cvss_score": 8.1,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
-            },
             "ADV260001": {
               "severity": "None",
               "cvss_score": null,
@@ -190540,6 +189396,13 @@
               "actively_exploited": false,
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97844"
+            },
+            "CVE-2026-111497": {
+              "severity": null,
+              "cvss_score": 8.1,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
             }
           },
           "ActivelyExploitedCVEs": [
@@ -200920,240 +199783,8 @@
             "CVE-2026-20805"
           ],
           "UniqueCVEsCount": 72,
-          "DaysSincePreviousRelease": 35,
-          "Supersedes": "5071546",
-          "PatchTuesdayRelease": true
-        },
-        {
-          "UpdateName": "Windows 10 22H2 - December 2025 Security Update (KB5071546)",
-          "ReleaseDate": "2025-12-09",
-          "ProductVersion": "10.0.19045.6691",
-          "SecurityInfo": "https://support.microsoft.com/help/5071546",
-          "CVEs": {
-            "CVE-2025-62454": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62454"
-            },
-            "CVE-2025-62457": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62457"
-            },
-            "CVE-2025-62458": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62458"
-            },
-            "CVE-2025-62466": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62466"
-            },
-            "CVE-2025-62470": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62470"
-            },
-            "CVE-2025-62472": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62472"
-            },
-            "CVE-2025-62473": {
-              "severity": "Important",
-              "cvss_score": 6.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62473"
-            },
-            "CVE-2025-62549": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62549"
-            },
-            "CVE-2025-62571": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62571"
-            },
-            "CVE-2025-62573": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62573"
-            },
-            "CVE-2025-64658": {
-              "severity": "Important",
-              "cvss_score": 7.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64658"
-            },
-            "CVE-2025-64670": {
-              "severity": "Important",
-              "cvss_score": 6.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64670"
-            },
-            "CVE-2025-64673": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64673"
-            },
-            "CVE-2025-59516": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-59516"
-            },
-            "CVE-2025-59517": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-59517"
-            },
-            "CVE-2025-62455": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62455"
-            },
-            "CVE-2025-62461": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62461"
-            },
-            "CVE-2025-62462": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62462"
-            },
-            "CVE-2025-62463": {
-              "severity": "Important",
-              "cvss_score": 6.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62463"
-            },
-            "CVE-2025-62464": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62464"
-            },
-            "CVE-2025-55233": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-55233"
-            },
-            "CVE-2025-62467": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62467"
-            },
-            "CVE-2025-62474": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62474"
-            },
-            "CVE-2025-62567": {
-              "severity": "Important",
-              "cvss_score": 5.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62567"
-            },
-            "CVE-2025-62565": {
-              "severity": "Important",
-              "cvss_score": 7.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62565"
-            },
-            "CVE-2025-64661": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64661"
-            },
-            "CVE-2025-64678": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64678"
-            },
-            "CVE-2025-64679": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64679"
-            },
-            "CVE-2025-64680": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64680"
-            },
-            "CVE-2025-54100": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54100"
-            },
-            "CVE-2025-62221": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62221"
-            }
-          },
-          "ActivelyExploitedCVEs": [
-            "CVE-2025-62221"
-          ],
-          "UniqueCVEsCount": 31,
           "DaysSincePreviousRelease": null,
-          "Supersedes": "5068781",
+          "Supersedes": "5071546",
           "PatchTuesdayRelease": true
         }
       ],
@@ -210208,13 +208839,6 @@
           "ProductVersion": "10.0.19044.7807",
           "SecurityInfo": "https://support.microsoft.com/help/5126657",
           "CVEs": {
-            "CVE-2026-111497": {
-              "severity": null,
-              "cvss_score": 8.1,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
-            },
             "ADV260001": {
               "severity": "None",
               "cvss_score": null,
@@ -216717,6 +215341,13 @@
               "actively_exploited": false,
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97844"
+            },
+            "CVE-2026-111497": {
+              "severity": null,
+              "cvss_score": 8.1,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
             },
             "CVE-2026-21413": {
               "severity": "Critical",
@@ -227152,241 +225783,9 @@
           "CVEs": {},
           "ActivelyExploitedCVEs": [],
           "UniqueCVEsCount": 0,
-          "DaysSincePreviousRelease": 9,
+          "DaysSincePreviousRelease": 121,
           "Supersedes": null,
           "PatchTuesdayRelease": false
-        },
-        {
-          "UpdateName": "Windows 10 21H2 - December 2025 Security Update (KB5071546)",
-          "ReleaseDate": "2025-12-09",
-          "ProductVersion": "10.0.19044.6691",
-          "SecurityInfo": "https://support.microsoft.com/help/5071546",
-          "CVEs": {
-            "CVE-2025-62454": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62454"
-            },
-            "CVE-2025-62457": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62457"
-            },
-            "CVE-2025-62458": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62458"
-            },
-            "CVE-2025-62466": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62466"
-            },
-            "CVE-2025-62470": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62470"
-            },
-            "CVE-2025-62472": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62472"
-            },
-            "CVE-2025-62473": {
-              "severity": "Important",
-              "cvss_score": 6.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62473"
-            },
-            "CVE-2025-62549": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62549"
-            },
-            "CVE-2025-62571": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62571"
-            },
-            "CVE-2025-62573": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62573"
-            },
-            "CVE-2025-64658": {
-              "severity": "Important",
-              "cvss_score": 7.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64658"
-            },
-            "CVE-2025-64670": {
-              "severity": "Important",
-              "cvss_score": 6.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64670"
-            },
-            "CVE-2025-64673": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64673"
-            },
-            "CVE-2025-59516": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-59516"
-            },
-            "CVE-2025-59517": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-59517"
-            },
-            "CVE-2025-62455": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62455"
-            },
-            "CVE-2025-62461": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62461"
-            },
-            "CVE-2025-62462": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62462"
-            },
-            "CVE-2025-62463": {
-              "severity": "Important",
-              "cvss_score": 6.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62463"
-            },
-            "CVE-2025-62464": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62464"
-            },
-            "CVE-2025-55233": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-55233"
-            },
-            "CVE-2025-62467": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62467"
-            },
-            "CVE-2025-62474": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62474"
-            },
-            "CVE-2025-62567": {
-              "severity": "Important",
-              "cvss_score": 5.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62567"
-            },
-            "CVE-2025-62565": {
-              "severity": "Important",
-              "cvss_score": 7.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62565"
-            },
-            "CVE-2025-64661": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64661"
-            },
-            "CVE-2025-64678": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64678"
-            },
-            "CVE-2025-64679": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64679"
-            },
-            "CVE-2025-64680": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64680"
-            },
-            "CVE-2025-54100": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54100"
-            },
-            "CVE-2025-62221": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62221"
-            }
-          },
-          "ActivelyExploitedCVEs": [
-            "CVE-2025-62221"
-          ],
-          "UniqueCVEsCount": 31,
-          "DaysSincePreviousRelease": 112,
-          "Supersedes": "5068781",
-          "PatchTuesdayRelease": true
         },
         {
           "UpdateName": "Windows 10 21H2 - August 2025 Out-of-Band (KB5066188)",
@@ -227627,19 +226026,19 @@
           "ProductVersion": "10.0.26100.34029",
           "SecurityInfo": "https://support.microsoft.com/help/5134635",
           "CVEs": {
-            "CVE-2026-105519": {
-              "severity": "Critical",
-              "cvss_score": 8.1,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
-            },
             "CVE-2026-103566": {
               "severity": "Important",
               "cvss_score": 8.2,
               "actively_exploited": false,
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103566"
+            },
+            "CVE-2026-105519": {
+              "severity": "Critical",
+              "cvss_score": 8.1,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
             },
             "CVE-2026-105550": {
               "severity": "Important",
@@ -237911,13 +236310,6 @@
           "ProductVersion": "10.0.26100.33650",
           "SecurityInfo": "https://support.microsoft.com/help/5126646",
           "CVEs": {
-            "CVE-2026-111497": {
-              "severity": null,
-              "cvss_score": 8.1,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
-            },
             "ADV260001": {
               "severity": "None",
               "cvss_score": null,
@@ -245400,6 +243792,13 @@
               "actively_exploited": false,
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97844"
+            },
+            "CVE-2026-111497": {
+              "severity": null,
+              "cvss_score": 8.1,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
             }
           },
           "ActivelyExploitedCVEs": [
@@ -257777,275 +256176,8 @@
             "CVE-2026-20805"
           ],
           "UniqueCVEsCount": 85,
-          "DaysSincePreviousRelease": 35,
-          "Supersedes": "5072033",
-          "PatchTuesdayRelease": true
-        },
-        {
-          "UpdateName": "Windows Server 2025 - December 2025 Security Update (KB5072033)",
-          "ReleaseDate": "2025-12-09",
-          "ProductVersion": "10.0.26100.7462",
-          "SecurityInfo": "https://support.microsoft.com/help/5072033",
-          "CVEs": {
-            "CVE-2025-62454": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62454"
-            },
-            "CVE-2025-62456": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62456"
-            },
-            "CVE-2025-62457": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62457"
-            },
-            "CVE-2025-62466": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62466"
-            },
-            "CVE-2025-62469": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62469"
-            },
-            "CVE-2025-62470": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62470"
-            },
-            "CVE-2025-62472": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62472"
-            },
-            "CVE-2025-62473": {
-              "severity": "Important",
-              "cvss_score": 6.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62473"
-            },
-            "CVE-2025-62549": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62549"
-            },
-            "CVE-2025-62571": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62571"
-            },
-            "CVE-2025-62572": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62572"
-            },
-            "CVE-2025-62573": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62573"
-            },
-            "CVE-2025-64658": {
-              "severity": "Important",
-              "cvss_score": 7.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64658"
-            },
-            "CVE-2025-64670": {
-              "severity": "Important",
-              "cvss_score": 6.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64670"
-            },
-            "CVE-2025-64673": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64673"
-            },
-            "CVE-2025-59516": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-59516"
-            },
-            "CVE-2025-59517": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-59517"
-            },
-            "CVE-2025-62461": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62461"
-            },
-            "CVE-2025-62462": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62462"
-            },
-            "CVE-2025-62463": {
-              "severity": "Important",
-              "cvss_score": 6.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62463"
-            },
-            "CVE-2025-62464": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62464"
-            },
-            "CVE-2025-62465": {
-              "severity": "Important",
-              "cvss_score": 6.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62465"
-            },
-            "CVE-2025-55233": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-55233"
-            },
-            "CVE-2025-62467": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62467"
-            },
-            "CVE-2025-62468": {
-              "severity": "Important",
-              "cvss_score": 5.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62468"
-            },
-            "CVE-2025-62474": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62474"
-            },
-            "CVE-2025-62567": {
-              "severity": "Important",
-              "cvss_score": 5.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62567"
-            },
-            "CVE-2025-62569": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62569"
-            },
-            "CVE-2025-62570": {
-              "severity": "Important",
-              "cvss_score": 7.1,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62570"
-            },
-            "CVE-2025-62565": {
-              "severity": "Important",
-              "cvss_score": 7.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62565"
-            },
-            "CVE-2025-64661": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64661"
-            },
-            "CVE-2025-64678": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64678"
-            },
-            "CVE-2025-64679": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64679"
-            },
-            "CVE-2025-64680": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64680"
-            },
-            "CVE-2025-54100": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54100"
-            },
-            "CVE-2025-62221": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62221"
-            }
-          },
-          "ActivelyExploitedCVEs": [
-            "CVE-2025-62221"
-          ],
-          "UniqueCVEsCount": 36,
           "DaysSincePreviousRelease": null,
-          "Supersedes": "5068861",
+          "Supersedes": "5072033",
           "PatchTuesdayRelease": true
         }
       ],
@@ -267704,13 +265836,6 @@
           "ProductVersion": "10.0.20348.5761",
           "SecurityInfo": "https://support.microsoft.com/help/5126655",
           "CVEs": {
-            "CVE-2026-111497": {
-              "severity": null,
-              "cvss_score": 8.1,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
-            },
             "ADV260001": {
               "severity": "None",
               "cvss_score": null,
@@ -274738,6 +272863,13 @@
               "actively_exploited": false,
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97844"
+            },
+            "CVE-2026-111497": {
+              "severity": null,
+              "cvss_score": 8.1,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
             }
           },
           "ActivelyExploitedCVEs": [
@@ -286233,261 +284365,8 @@
             "CVE-2026-20805"
           ],
           "UniqueCVEsCount": 80,
-          "DaysSincePreviousRelease": 35,
-          "Supersedes": "5071542",
-          "PatchTuesdayRelease": true
-        },
-        {
-          "UpdateName": "Windows Server 2022 - December 2025 Security Update (KB5071542)",
-          "ReleaseDate": "2025-12-09",
-          "ProductVersion": "10.0.25398.2025",
-          "SecurityInfo": "https://support.microsoft.com/help/5071542",
-          "CVEs": {
-            "CVE-2025-62454": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62454"
-            },
-            "CVE-2025-62456": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62456"
-            },
-            "CVE-2025-62457": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62457"
-            },
-            "CVE-2025-62458": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62458"
-            },
-            "CVE-2025-62466": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62466"
-            },
-            "CVE-2025-62470": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62470"
-            },
-            "CVE-2025-62472": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62472"
-            },
-            "CVE-2025-62473": {
-              "severity": "Important",
-              "cvss_score": 6.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62473"
-            },
-            "CVE-2025-62549": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62549"
-            },
-            "CVE-2025-62571": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62571"
-            },
-            "CVE-2025-62573": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62573"
-            },
-            "CVE-2025-64658": {
-              "severity": "Important",
-              "cvss_score": 7.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64658"
-            },
-            "CVE-2025-64670": {
-              "severity": "Important",
-              "cvss_score": 6.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64670"
-            },
-            "CVE-2025-64673": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64673"
-            },
-            "CVE-2025-59516": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-59516"
-            },
-            "CVE-2025-59517": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-59517"
-            },
-            "CVE-2025-62461": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62461"
-            },
-            "CVE-2025-62462": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62462"
-            },
-            "CVE-2025-62463": {
-              "severity": "Important",
-              "cvss_score": 6.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62463"
-            },
-            "CVE-2025-62464": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62464"
-            },
-            "CVE-2025-62465": {
-              "severity": "Important",
-              "cvss_score": 6.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62465"
-            },
-            "CVE-2025-55233": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-55233"
-            },
-            "CVE-2025-62467": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62467"
-            },
-            "CVE-2025-62468": {
-              "severity": "Important",
-              "cvss_score": 5.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62468"
-            },
-            "CVE-2025-62474": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62474"
-            },
-            "CVE-2025-62567": {
-              "severity": "Important",
-              "cvss_score": 5.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62567"
-            },
-            "CVE-2025-62569": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62569"
-            },
-            "CVE-2025-62565": {
-              "severity": "Important",
-              "cvss_score": 7.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62565"
-            },
-            "CVE-2025-64661": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64661"
-            },
-            "CVE-2025-64678": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64678"
-            },
-            "CVE-2025-64679": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64679"
-            },
-            "CVE-2025-64680": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64680"
-            },
-            "CVE-2025-54100": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54100"
-            },
-            "CVE-2025-62221": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62221"
-            }
-          },
-          "ActivelyExploitedCVEs": [
-            "CVE-2025-62221"
-          ],
-          "UniqueCVEsCount": 34,
           "DaysSincePreviousRelease": null,
-          "Supersedes": "5068779",
+          "Supersedes": "5071542",
           "PatchTuesdayRelease": true
         }
       ],
@@ -295628,13 +293507,6 @@
           "ProductVersion": "10.0.17763.9376",
           "SecurityInfo": "https://support.microsoft.com/help/5126651",
           "CVEs": {
-            "CVE-2026-111497": {
-              "severity": null,
-              "cvss_score": 8.1,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
-            },
             "ADV260001": {
               "severity": "None",
               "cvss_score": null,
@@ -302221,6 +300093,13 @@
               "actively_exploited": false,
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97844"
+            },
+            "CVE-2026-111497": {
+              "severity": null,
+              "cvss_score": 8.1,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
             }
           },
           "ActivelyExploitedCVEs": [
@@ -312946,226 +310825,8 @@
             "CVE-2026-20805"
           ],
           "UniqueCVEsCount": 71,
-          "DaysSincePreviousRelease": 35,
-          "Supersedes": "5071544",
-          "PatchTuesdayRelease": true
-        },
-        {
-          "UpdateName": "Windows Server 2019 - December 2025 Security Update (KB5071544)",
-          "ReleaseDate": "2025-12-09",
-          "ProductVersion": "10.0.17763.8146",
-          "SecurityInfo": "https://support.microsoft.com/help/5071544",
-          "CVEs": {
-            "CVE-2025-62454": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62454"
-            },
-            "CVE-2025-62457": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62457"
-            },
-            "CVE-2025-62458": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62458"
-            },
-            "CVE-2025-62466": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62466"
-            },
-            "CVE-2025-62470": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62470"
-            },
-            "CVE-2025-62472": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62472"
-            },
-            "CVE-2025-62473": {
-              "severity": "Important",
-              "cvss_score": 6.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62473"
-            },
-            "CVE-2025-62549": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62549"
-            },
-            "CVE-2025-62571": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62571"
-            },
-            "CVE-2025-62573": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62573"
-            },
-            "CVE-2025-64658": {
-              "severity": "Important",
-              "cvss_score": 7.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64658"
-            },
-            "CVE-2025-64673": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64673"
-            },
-            "CVE-2025-59516": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-59516"
-            },
-            "CVE-2025-59517": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-59517"
-            },
-            "CVE-2025-62455": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62455"
-            },
-            "CVE-2025-62461": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62461"
-            },
-            "CVE-2025-62462": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62462"
-            },
-            "CVE-2025-62464": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62464"
-            },
-            "CVE-2025-55233": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-55233"
-            },
-            "CVE-2025-62467": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62467"
-            },
-            "CVE-2025-62474": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62474"
-            },
-            "CVE-2025-62567": {
-              "severity": "Important",
-              "cvss_score": 5.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62567"
-            },
-            "CVE-2025-62565": {
-              "severity": "Important",
-              "cvss_score": 7.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62565"
-            },
-            "CVE-2025-64661": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64661"
-            },
-            "CVE-2025-64678": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64678"
-            },
-            "CVE-2025-64679": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64679"
-            },
-            "CVE-2025-64680": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64680"
-            },
-            "CVE-2025-54100": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54100"
-            },
-            "CVE-2025-62221": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": true,
-              "in_kev": true,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62221"
-            }
-          },
-          "ActivelyExploitedCVEs": [
-            "CVE-2025-62221"
-          ],
-          "UniqueCVEsCount": 29,
           "DaysSincePreviousRelease": null,
-          "Supersedes": "5068791",
+          "Supersedes": "5071544",
           "PatchTuesdayRelease": true
         }
       ],
@@ -335822,147 +333483,8 @@
             "CVE-2026-20805"
           ],
           "UniqueCVEsCount": 52,
-          "DaysSincePreviousRelease": 35,
-          "Supersedes": "5071543",
-          "PatchTuesdayRelease": true
-        },
-        {
-          "UpdateName": "Windows Server 2016 - December 2025 Security Update (KB5071543)",
-          "ReleaseDate": "2025-12-09",
-          "ProductVersion": "10.0.14393.8688",
-          "SecurityInfo": "https://support.microsoft.com/help/5071543",
-          "CVEs": {
-            "CVE-2025-62458": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62458"
-            },
-            "CVE-2025-62466": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62466"
-            },
-            "CVE-2025-62470": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62470"
-            },
-            "CVE-2025-62472": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62472"
-            },
-            "CVE-2025-62473": {
-              "severity": "Important",
-              "cvss_score": 6.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62473"
-            },
-            "CVE-2025-62549": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62549"
-            },
-            "CVE-2025-62571": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62571"
-            },
-            "CVE-2025-62573": {
-              "severity": "Important",
-              "cvss_score": 7.0,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62573"
-            },
-            "CVE-2025-59517": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-59517"
-            },
-            "CVE-2025-62455": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62455"
-            },
-            "CVE-2025-62474": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62474"
-            },
-            "CVE-2025-62567": {
-              "severity": "Important",
-              "cvss_score": 5.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62567"
-            },
-            "CVE-2025-62565": {
-              "severity": "Important",
-              "cvss_score": 7.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62565"
-            },
-            "CVE-2025-64661": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64661"
-            },
-            "CVE-2025-64678": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64678"
-            },
-            "CVE-2025-64679": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64679"
-            },
-            "CVE-2025-64680": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64680"
-            },
-            "CVE-2025-54100": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54100"
-            }
-          },
-          "ActivelyExploitedCVEs": [],
-          "UniqueCVEsCount": 18,
           "DaysSincePreviousRelease": null,
-          "Supersedes": "5068864",
+          "Supersedes": "5071543",
           "PatchTuesdayRelease": true
         }
       ],
@@ -347100,103 +344622,6 @@
             "CVE-2026-32202"
           ],
           "UniqueCVEsCount": 63,
-          "DaysSincePreviousRelease": 126,
-          "Supersedes": null,
-          "PatchTuesdayRelease": true
-        },
-        {
-          "UpdateName": "Windows Server 2012 - December 2025 Security Update (KB5071503)",
-          "ReleaseDate": "2025-12-09",
-          "ProductVersion": null,
-          "SecurityInfo": "https://support.microsoft.com/help/5071503",
-          "CVEs": {
-            "CVE-2025-62458": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62458"
-            },
-            "CVE-2025-62466": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62466"
-            },
-            "CVE-2025-62470": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62470"
-            },
-            "CVE-2025-62472": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62472"
-            },
-            "CVE-2025-62473": {
-              "severity": "Important",
-              "cvss_score": 6.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62473"
-            },
-            "CVE-2025-62549": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62549"
-            },
-            "CVE-2025-62571": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62571"
-            },
-            "CVE-2025-62455": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62455"
-            },
-            "CVE-2025-62474": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62474"
-            },
-            "CVE-2025-62567": {
-              "severity": "Important",
-              "cvss_score": 5.3,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62567"
-            },
-            "CVE-2025-64678": {
-              "severity": "Important",
-              "cvss_score": 8.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64678"
-            },
-            "CVE-2025-54100": {
-              "severity": "Important",
-              "cvss_score": 7.8,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54100"
-            }
-          },
-          "ActivelyExploitedCVEs": [],
-          "UniqueCVEsCount": 12,
           "DaysSincePreviousRelease": null,
           "Supersedes": null,
           "PatchTuesdayRelease": true
@@ -347205,6 +344630,6 @@
       "NonSecurityReleases": []
     }
   ],
-  "UpdateHash": "e82580558ec00f7227b8caf9f6ba6ee735260b55304f163743720a687cb61f4a",
-  "LastCheck": "2026-12-15T14:15:01.082476+00:00"
+  "UpdateHash": "35d99e722b7a8b16bd0516e13fabf32ec156b952a2054d39b3586ecf579e0ae7",
+  "LastCheck": "2026-12-16T07:07:08.895457+00:00"
 }
