@@ -125,7 +125,7 @@ def _summary(exploited: list, cve_count: int) -> str:
         return f"Contains {n} actively exploited {'vulnerability' if n == 1 else 'vulnerabilities'}"
     if cve_count:
         return f"Addresses {cve_count} security {'issue' if cve_count == 1 else 'issues'}"
-    return "Maintenance update with no published CVE entries"
+    return "No MSRC CVEs matched this OS and KB"
 
 
 def _support_status(os_entry: dict, today: date) -> dict:

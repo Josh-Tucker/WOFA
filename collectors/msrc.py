@@ -9,7 +9,7 @@ CVRF field reference:
   Vulnerability[].CVE            — CVE identifier
   Vulnerability[].Threats[]      — Type 0 = exploitability, Type 3 = severity
   Vulnerability[].CVSSScoreSets[]— BaseScore per ProductID
-  Vulnerability[].Remediations[] — Type 1 = Vendor Fix (the patch KB)
+  Vulnerability[].Remediations[] — Type 2 or 6 = update or rollup (the patch KB)
     .Description.Value           — KB article number (e.g. "5050009")
     .FixedBuild                  — OS build string (e.g. "10.0.26100.3775")
     .URL                         — support.microsoft.com link
@@ -19,8 +19,8 @@ CVRF field reference:
 
 import json
 import logging
+import re
 import time
-from collections import Counter
 from datetime import datetime
 from pathlib import Path
 
@@ -145,172 +145,83 @@ def _product_map(cvrf_doc: dict) -> dict[str, str]:
 
 
 def _matching_pids(product_map: dict, patterns: list[str]) -> set[str]:
-    """Return ProductIDs whose names match any of the given substrings (case-insensitive)."""
-    lowered = [p.lower() for p in patterns]
-    return {pid for pid, name in product_map.items() if any(pat in name.lower() for pat in lowered)}
+    """Match OS editions and architectures, excluding components and Server R2."""
+    return {
+        pid
+        for pid, name in product_map.items()
+        if any(
+            re.fullmatch(
+                re.escape(pattern) + r"(?: for .+ Systems| \(Server Core installation\))?",
+                name,
+                re.I,
+            )
+            for pattern in patterns
+        )
+    }
 
 
-def _find_main_kb(cvrf_doc: dict, target_pids: set[str]) -> tuple[str | None, dict]:
-    """
-    Find the primary security update KB for the given product IDs.
+def _cve_data(vuln: dict, pids: set[str]) -> dict:
+    threats = vuln.get("Threats", [])
+    severity = next(
+        (
+            t.get("Description", {}).get("Value")
+            for t in threats
+            if t.get("Type") == _THREAT_SEVERITY
+            and (not t.get("ProductID") or pids.intersection(t["ProductID"]))
+        ),
+        None,
+    )
+    exploited = any(
+        t.get("Type") == _THREAT_EXPLOITABILITY
+        and (not t.get("ProductID") or pids.intersection(t["ProductID"]))
+        and t.get("Description", {}).get("Value") in _EXPLOITED_PHRASES
+        for t in threats
+    )
+    score = next(
+        (
+            entry.get("BaseScore")
+            for entry in vuln.get("CVSSScoreSets", [])
+            if not entry.get("ProductID") or pids.intersection(entry["ProductID"])
+        ),
+        None,
+    )
+    return {
+        "severity": severity,
+        "cvss_score": score,
+        "actively_exploited": exploited,
+        "in_kev": False,
+        "nist_url": f"https://nvd.nist.gov/vuln/detail/{vuln['CVE']}",
+    }
 
-    Returns (kb_number, {fixed_build, url, supersedes}) or (None, {}).
 
-    Microsoft CVRF uses:
-      Type 2, SubType "Security Update" — monthly security patch (has FixedBuild)
-      Type 6                            — cumulative rollup (no FixedBuild in CVRF)
-
-    Strategy: prefer Type 2 "Security Update" KBs (they carry FixedBuild and
-    Supercedence). Fall back to Type 6 rollups if none found.
-    The KB referenced by the most CVEs is selected as the primary update.
-    """
-    sec_counter: Counter = Counter()
-    sec_details: dict[str, dict] = {}
-    rollup_counter: Counter = Counter()
-    rollup_details: dict[str, dict] = {}
-
+def extract_os_fixes(cvrf_doc: dict, os_version_configs: list[dict]) -> dict:
+    """Index explicit fixes by (OS, KB). Bulletin dates do not date the patches."""
+    products = _product_map(cvrf_doc)
+    targets = {
+        pid: cfg["short_name"]
+        for cfg in os_version_configs
+        for pid in _matching_pids(products, cfg["product_patterns"])
+    }
+    fixes = {}
     for vuln in cvrf_doc.get("Vulnerability", []):
+        cve = vuln.get("CVE")
+        if not cve:
+            continue
+        affected = {}
         for rem in vuln.get("Remediations", []):
-            rem_type = rem.get("Type")
-            if rem_type not in (_REM_SECURITY_UPDATE, _REM_ROLLUP):
-                continue
-            rem_pids = set(rem.get("ProductID", []))
-            if not (rem_pids & target_pids):
+            if rem.get("Type") not in (_REM_SECURITY_UPDATE, _REM_ROLLUP):
                 continue
             kb = rem.get("Description", {}).get("Value", "")
-            if not (kb and kb.isdigit() and 6 <= len(kb) <= 8):
+            if not kb or not kb.isdigit():
                 continue
-
-            details = {
-                "fixed_build": rem.get("FixedBuild"),
-                "url": f"https://support.microsoft.com/help/{kb}",
-                "supersedes": rem.get("Supercedence"),
-            }
-
-            if rem_type == _REM_SECURITY_UPDATE and rem.get("SubType") == "Security Update":
-                sec_counter[kb] += 1
-                if kb not in sec_details:
-                    sec_details[kb] = details
-            elif rem_type == _REM_ROLLUP:
-                rollup_counter[kb] += 1
-                if kb not in rollup_details:
-                    rollup_details[kb] = details
-
-    if sec_counter:
-        main_kb, _ = sec_counter.most_common(1)[0]
-        return main_kb, sec_details[main_kb]
-
-    if rollup_counter:
-        main_kb, _ = rollup_counter.most_common(1)[0]
-        return main_kb, rollup_details[main_kb]
-
-    return None, {}
-
-
-def extract_os_releases(cvrf_doc: dict, os_version_configs: list[dict]) -> dict[str, dict]:
-    """
-    Extract security release data per OS version from a CVRF document.
-
-    Returns {short_name: release_data} where release_data is:
-      {
-        doc_title:    str,
-        release_date: str (ISO),
-        kb_article:   str,
-        fixed_build:  str | None,
-        support_url:  str,
-        supersedes:   str | None,
-        cves:         {cve_id: {severity, cvss_score, actively_exploited, in_kev, nist_url}},
-      }
-
-    OS versions with no matching KB in this document are omitted.
-    """
-    pmap = _product_map(cvrf_doc)
-
-    date_raw = cvrf_doc.get("DocumentTracking", {}).get("InitialReleaseDate", "")
-    try:
-        release_date = datetime.fromisoformat(date_raw.replace("Z", "+00:00"))
-        release_date_iso = release_date.date().isoformat()
-    except (ValueError, AttributeError):
-        release_date_iso = None
-
-    doc_title = cvrf_doc.get("DocumentTitle", {}).get("Value", "")
-
-    results = {}
-
-    for os_cfg in os_version_configs:
-        sname = os_cfg["short_name"]
-        target_pids = _matching_pids(pmap, os_cfg["product_patterns"])
-        if not target_pids:
-            continue
-
-        kb, kb_detail = _find_main_kb(cvrf_doc, target_pids)
-        if not kb:
-            continue
-
-        cves: dict[str, dict] = {}
-
-        for vuln in cvrf_doc.get("Vulnerability", []):
-            cve_id = vuln.get("CVE")
-            if not cve_id:
-                continue
-
-            # Determine whether this CVE touches our target products
-            affected: set[str] = set()
-            for rem in vuln.get("Remediations", []):
-                affected.update(rem.get("ProductID", []))
-            for threat in vuln.get("Threats", []):
-                affected.update(threat.get("ProductID", []))
-
-            if not (affected & target_pids):
-                continue
-
-            # Severity — Threat type 3; prefer a product-specific match
-            severity = None
-            for threat in vuln.get("Threats", []):
-                if threat.get("Type") != _THREAT_SEVERITY:
+            for pid in rem.get("ProductID", []):
+                if pid not in targets:
                     continue
-                pids = set(threat.get("ProductID", []))
-                if not pids or (pids & target_pids):
-                    val = threat.get("Description", {}).get("Value")
-                    if val:
-                        severity = val
-                        break
-
-            # Exploitation — Threat type 0
-            actively_exploited = False
-            for threat in vuln.get("Threats", []):
-                if threat.get("Type") != _THREAT_EXPLOITABILITY:
-                    continue
-                desc = threat.get("Description", {}).get("Value", "")
-                if desc in _EXPLOITED_PHRASES:
-                    actively_exploited = True
-                    break
-
-            # CVSS base score — prefer a product-specific entry
-            cvss_score = None
-            for ss in vuln.get("CVSSScoreSets", []):
-                pids = set(ss.get("ProductID", []))
-                if not pids or (pids & target_pids):
-                    cvss_score = ss.get("BaseScore")
-                    if cvss_score is not None:
-                        break
-
-            cves[cve_id] = {
-                "severity": severity,
-                "cvss_score": cvss_score,
-                "actively_exploited": actively_exploited,
-                "in_kev": False,  # Filled by merge processor
-                "nist_url": f"https://nvd.nist.gov/vuln/detail/{cve_id}",
-            }
-
-        results[sname] = {
-            "doc_title": doc_title,
-            "release_date": release_date_iso,
-            "kb_article": kb,
-            "fixed_build": kb_detail.get("fixed_build"),
-            "support_url": kb_detail.get("url"),
-            "supersedes": kb_detail.get("supersedes"),
-            "cves": cves,
-        }
-
-    return results
+                key = (targets[pid], kb)
+                affected.setdefault(key, set()).add(pid)
+                fix = fixes.setdefault(key, {"cves": {}, "supersedes": None})
+                if rem.get("Supercedence"):
+                    fix["supersedes"] = rem["Supercedence"]
+        for key, pids in affected.items():
+            fixes[key]["cves"][cve] = _cve_data(vuln, pids)
+    return fixes

@@ -26,14 +26,14 @@ logger = logging.getLogger(__name__)
 _HEADERS = {"User-Agent": config.USER_AGENT}
 
 # Matches "Version 26H1 (OS build 28000)" in section headings
-_RE_VERSION_HEADER = re.compile(r"Version\s+(\w+)\s*\(OS build", re.IGNORECASE)
+_RE_VERSION_HEADER = re.compile(r"(?:Version|Windows Server)\s+(\w+)\s*\(OS build", re.IGNORECASE)
 # Extracts week letter from update type, e.g. "2026-03 D" → "D"
 _RE_WEEK = re.compile(r"\s+([A-Z]+)$")
 
 
 def _cache_path(os_group: str) -> Path:
     slug = os_group.lower().replace(" ", "_")
-    return Path(config.CACHE_DIR) / "release_health" / f"{slug}.json"
+    return Path(config.CACHE_DIR) / "release_health_v2" / f"{slug}.json"
 
 
 def _read_cache(path: Path) -> dict | None:
@@ -201,7 +201,17 @@ def _parse_all_from_soup(soup: BeautifulSoup) -> dict:
 
         # Fallback: walk up to the nearest block element and search next siblings.
         block = text_node.parent
-        while block and block.name not in ("p", "h2", "h3", "h4", "h5", "div", "section", "li"):
+        while block and block.name not in (
+            "strong",
+            "p",
+            "h2",
+            "h3",
+            "h4",
+            "h5",
+            "div",
+            "section",
+            "li",
+        ):
             block = block.parent
         if block is None:
             continue
@@ -248,6 +258,10 @@ def _get_page_data(os_group: str) -> dict:
             return json.loads(cache.read_text())
         return {"ga_versions": [], "release_history": {}}
 
+    if not data["release_history"]:
+        if cache.exists():
+            return json.loads(cache.read_text())
+        raise RuntimeError(f"No release history parsed for {os_group}")
     _write_cache(cache, data)
     logger.info("GA versions for %s: %s", os_group, data["ga_versions"])
     return data
@@ -266,7 +280,39 @@ def get_release_history(os_group: str) -> dict[str, list[dict]]:
     Each release dict has: update_type, availability_date, build, kb_number, kb_url, week.
     """
     history = _get_page_data(os_group).get("release_history", {})
+    if os_group == "Windows Server":
+        history.setdefault("2012", _server_2012_history())
     # Ensure sorted newest-first within each version
     for _label, releases in history.items():
         releases.sort(key=lambda r: r["availability_date"], reverse=True)
     return history
+
+
+def _server_2012_history() -> list[dict]:
+    # Release Health omits 2012. Frozen 2026 archive from support.microsoft.com/help/{kb}.
+    # Earlier articles omit release-version, so use the exact rollup's CVRF FixedBuild.
+    archive = [
+        ("2026-01-13", "5073698", "25868", "B"),
+        ("2026-02-10", "5075971", "25923", "B"),
+        ("2026-03-10", "5078775", "25973", "B"),
+        ("2026-04-14", "5082127", "26026", "B"),
+        ("2026-05-12", "5087470", "26079", "B"),
+        ("2026-06-09", "5094042", "26132", "B"),
+        ("2026-07-14", "5099445", "26226", "B"),
+        ("2026-08-11", "5120386", "26280", "B"),
+        ("2026-09-08", "5123065", "26349", "B"),
+        ("2026-09-14", "5129244", "26351", "OOB"),
+        ("2026-10-13", "5126835", "26434", "B"),
+        ("2026-11-06", "5135580", "26439", "OOB"),
+    ]
+    return [
+        {
+            "update_type": f"{day[:7]} {week}",
+            "availability_date": day,
+            "build": f"6.2.9200.{revision}",
+            "kb_number": kb,
+            "kb_url": f"https://support.microsoft.com/help/{kb}",
+            "week": week,
+        }
+        for day, kb, revision, week in archive
+    ]

@@ -42,6 +42,7 @@ CACHE_TTL_RELEASE_HEALTH_HOURS = 24
 
 # Release health page URLs, keyed by OS group name
 RELEASE_HEALTH_URLS: dict[str, str] = {
+    "Windows Server": "https://learn.microsoft.com/en-us/windows/release-health/windows-server-release-info",
     "Windows 11": "https://learn.microsoft.com/en-us/windows/release-health/windows11-release-information",
     "Windows 10": "https://learn.microsoft.com/en-us/windows/release-health/release-information",
 }

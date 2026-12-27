@@ -2,7 +2,7 @@
 Dynamic Windows OS version discovery.
 
 Derives the list of currently-tracked Windows versions by parsing product names
-from the latest MSRC CVRF document. Any version Microsoft is actively patching
+across the configured MSRC CVRF history. Any version Microsoft is actively patching
 appears automatically — no manual config required.
 """
 
