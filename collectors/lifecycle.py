@@ -6,7 +6,7 @@ Windows version. Results are cached to avoid repeated HTTP requests.
 
 Page structure (learn.microsoft.com/en-us/lifecycle/products/...):
   - table.table with thead/tbody
-  - Dates are in <local-time datetime="YYYY-MM-DDT..."> elements
+  - Dates are in <local-time datetime="..."> elements
   - Client OS pages (Win10/11): first <th> is "Version", rows are per release
   - Server pages: first <th> is "Listing", one row per product with
     Mainstream End Date and Extended End Date columns
@@ -16,7 +16,9 @@ import json
 import logging
 import re
 import time
+from datetime import datetime, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 import requests
 from bs4 import BeautifulSoup
@@ -45,7 +47,7 @@ def _server_lifecycle_url(year: str) -> str:
 
 
 def _cache_path(slug: str) -> Path:
-    return Path(config.CACHE_DIR) / "lifecycle" / f"{slug}.json"
+    return Path(config.CACHE_DIR) / "lifecycle-v2" / f"{slug}.json"
 
 
 def _read_cache(path: Path) -> dict | None:
@@ -64,9 +66,24 @@ def _write_cache(path: Path, data: dict) -> None:
 def _parse_date(cell) -> str | None:
     """Extract YYYY-MM-DD from a <local-time datetime="..."> element in a table cell."""
     lt = cell.find("local-time")
-    if lt and lt.get("datetime"):
-        return lt["datetime"][:10]
-    return None
+    if not lt or not lt.get("datetime"):
+        return None
+
+    raw = lt["datetime"].strip()
+    try:
+        try:
+            stamp = datetime.fromisoformat(raw.replace("Z", "+00:00"))
+        except ValueError:
+            if " " not in raw:
+                return datetime.strptime(raw, "%m/%d/%Y").date().isoformat()
+            # Learn supplies UTC timestamps with a separate display timezone.
+            stamp = datetime.strptime(raw, "%m/%d/%Y %I:%M:%S %p").replace(tzinfo=timezone.utc)
+        if stamp.tzinfo and lt.get("timezone"):
+            stamp = stamp.astimezone(ZoneInfo(lt["timezone"]))
+        return stamp.date().isoformat()
+    except (ValueError, ZoneInfoNotFoundError):
+        logger.warning("Invalid lifecycle timestamp: %r", raw)
+        return None
 
 
 def _scrape_lifecycle_page(url: str) -> dict[str, str]:
@@ -98,7 +115,7 @@ def _scrape_lifecycle_page(url: str) -> dict[str, str]:
                 if len(cells) < 2:
                     continue
                 version_text = cells[0].get_text(strip=True)
-                m = re.search(r"\b(\d+H\d+)\b", version_text, re.IGNORECASE)
+                m = re.search(r"\b(\d+H\d+|\d{4})\b", version_text, re.IGNORECASE)
                 if not m:
                     continue
                 label = m.group(1).upper()

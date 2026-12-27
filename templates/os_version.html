@@ -23,14 +23,20 @@
   </div>
 </div>
 {% endif %}
-{% if os.out_of_support %}
-<div role="alert" class="alert alert-error mb-6">
+{% if os.out_of_support or os.expired_edition %}
+<div role="alert" class="alert {{ 'alert-error' if os.out_of_support else 'alert-warning' }} mb-6">
   <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/>
   </svg>
   <div>
-    <div class="font-semibold">This version of Windows is no longer supported</div>
-    <div class="text-sm opacity-80">Microsoft no longer issues security updates for {{ os.OSVersion }}. Devices running this version are exposed to unpatched vulnerabilities.</div>
+    {% if os.expired_edition %}
+    <div class="font-semibold">{{ os.expired_edition }} support has ended</div>
+    {% for edition, end in os.active_editions %}
+    <div class="text-sm opacity-80">{{ edition }} support continues through {{ end }}.</div>
+    {% endfor %}
+    {% else %}
+    <div class="font-semibold">{{ 'Extended support' if os.Group == 'Windows Server' else 'Home/Pro and Enterprise/Education support' }} has ended for {{ os.OSVersion }}.</div>
+    {% endif %}
   </div>
 </div>
 {% endif %}
@@ -45,11 +51,13 @@
     {% endif %}
     {% if os.out_of_support %}
     <span class="indicator-item badge badge-error {% if os.is_insider %}indicator-middle{% endif %}">End of Life</span>
+    {% elif os.expired_edition %}
+    <span class="indicator-item badge badge-warning">{{ os.expired_edition }} EOL</span>
     {% endif %}
     {% if latest_rel and latest_rel.kev_count %}
-    <span class="indicator-item badge badge-error {% if os.out_of_support or os.is_insider %}indicator-middle{% endif %}">{{ latest_rel.kev_count }} KEV</span>
+    <span class="indicator-item badge badge-error {% if os.out_of_support or os.expired_edition or os.is_insider %}indicator-middle{% endif %}">{{ latest_rel.kev_count }} KEV</span>
     {% elif latest.ActivelyExploitedCVEs %}
-    <span class="indicator-item badge badge-warning {% if os.out_of_support or os.is_insider %}indicator-middle{% endif %}">Exploited</span>
+    <span class="indicator-item badge badge-warning {% if os.out_of_support or os.expired_edition or os.is_insider %}indicator-middle{% endif %}">Exploited</span>
     {% endif %}
   <div class="card bg-base-200 border border-base-300 w-full">
     <div class="card-body p-5 gap-0">
@@ -123,7 +131,7 @@
           <span class="font-semibold">{{ os.SupportEndDate.HomePro or '—' }}</span>
         </div>
         <div class="flex flex-col gap-0.5">
-          <span class="text-xs text-base-content/50 uppercase tracking-wide">End of Support (Ent/Edu)</span>
+          <span class="text-xs text-base-content/50 uppercase tracking-wide">End of Support (Enterprise/Education)</span>
           <span class="font-semibold">{{ os.SupportEndDate.EnterpriseEducation or '—' }}</span>
         </div>
         {% else %}

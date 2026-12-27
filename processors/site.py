@@ -9,6 +9,7 @@ import re
 from collections import defaultdict
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
@@ -126,13 +127,35 @@ def _summary(exploited: list, cve_count: int) -> str:
     return "Maintenance update with no published CVE entries"
 
 
-def _out_of_support(os_entry: dict) -> bool:
-    """True if the most relevant support end date has already passed."""
+def _support_status(os_entry: dict, today: date) -> dict:
+    """Only mark the whole release EOL when all applicable dates have passed."""
     support = os_entry.get("SupportEndDate") or {}
-    today = date.today().isoformat()
-    # HomePro is the earlier (consumer) date; Server OS only has EnterpriseEducation
-    relevant = support.get("HomePro") or support.get("EnterpriseEducation")
-    return bool(relevant and relevant < today)
+    editions = {"HomePro": "Home/Pro", "EnterpriseEducation": "Enterprise/Education"}
+    if os_entry.get("Group") == "Windows Server":
+        editions = {"EnterpriseEducation": "Extended support"}
+
+    dates = {}
+    expired = []
+    active = []
+    for key, label in editions.items():
+        try:
+            end = date.fromisoformat(support.get(key) or "")
+        except (TypeError, ValueError):
+            dates[key] = None
+            continue
+        dates[key] = end.isoformat()
+        if end < today:
+            expired.append(label)
+        else:
+            active.append((label, dates[key]))
+
+    full = len(expired) == len(editions)
+    return {
+        "SupportEndDate": dates,
+        "out_of_support": full,
+        "expired_edition": expired[0] if expired and not full else None,
+        "active_editions": active,
+    }
 
 
 def _risk_level(exploited: list, kev_count: int) -> str:
@@ -308,6 +331,7 @@ def generate(feed: dict) -> None:
 
     last_check = _format_timestamp(feed.get("LastCheck", ""))
 
+    today = datetime.now(ZoneInfo("America/Los_Angeles")).date()
     os_versions = []
     for os_entry in feed.get("OSVersions", []):
         enriched = _enrich_os(os_entry)
@@ -324,7 +348,7 @@ def generate(feed: dict) -> None:
                 "slug": _slug(os_entry["OSVersion"]),
                 "group": display_group,
                 "version_label": os_entry.get("VersionLabel", os_entry["OSVersion"]),
-                "out_of_support": _out_of_support(enriched),
+                **_support_status(enriched, today),
                 "is_insider": is_insider,
                 "non_security_releases": non_security_releases,
             }
