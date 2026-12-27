@@ -56,16 +56,10 @@
                x-text="cve.id"></a>
             <span x-show="cve.in_kev" class="badge badge-warning badge-sm">CISA KEV</span>
             <span x-show="cve.actively_exploited && !cve.in_kev" class="badge badge-error badge-outline badge-sm">Actively Exploited</span>
-            <span class="badge badge-outline badge-sm"
-                  :class="{
-                    'badge-error':   cve.severity === 'Critical',
-                    'badge-warning': cve.severity === 'Important',
-                    'badge-ghost':   cve.severity === 'Moderate' || cve.severity === 'Low' || !cve.severity
-                  }"
+            <span class="text-sm font-medium"
+                  :class="{ 'text-error': cve.severity === 'Critical', 'text-warning': cve.severity === 'Important' }"
                   x-text="cve.severity || 'Unknown'"></span>
-            <span x-show="cve.cvss_score"
-                  class="badge badge-sm badge-outline"
-                  :class="cvssClass(cve.cvss_score)"
+            <span x-show="cve.cvss_score != null" class="text-sm text-base-content/70 tabular-nums"
                   x-text="'CVSS ' + cve.cvss_score"></span>
           </div>
 
@@ -129,14 +123,6 @@ document.addEventListener('alpine:init', () => {
     loading: true,
     index: {},
     results: [],
-
-    cvssClass(score) {
-      if (!score) return 'badge-ghost';
-      if (score >= 9.0) return 'badge-error';
-      if (score >= 7.0) return 'badge-warning';
-      if (score >= 4.0) return 'badge-info';
-      return 'badge-success';
-    },
 
     async init() {
       const resp = await fetch('v1/cve_index.json');

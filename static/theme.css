@@ -1,0 +1,67 @@
+/* DaisyUI 4 uses OKLCH channels for surfaces, text and alert colours. */
+html[data-theme="business"] {
+  --b1: 19% 0 0;
+  --b2: 25% 0 0;
+  --b3: 32% 0 0;
+  --bc: 96% 0 0;
+  --er: 75% .15 24;
+  --erc: 17% .03 24;
+  --wa: 83% .14 80;
+  --wac: 20% .03 80;
+  --in: 78% .11 245;
+  --inc: 18% .03 245;
+  --muted: #b2b2b2;
+  --secondary-text: #d0d0d0;
+  --rule: #454545;
+  --focus: #99ceff;
+}
+
+html[data-theme="cupcake"] {
+  --muted: #635669;
+  --secondary-text: #514456;
+  --rule: #cfc6c4;
+  --focus: #165c94;
+  --wa: 81% .14 80;
+  --wac: 20% .03 80;
+  --er: 52% .19 24;
+  --erc: 100% 0 0;
+  --in: 84% .08 245;
+  --inc: 18% .03 245;
+}
+
+/* Keep metadata legible on both the page and raised surfaces. */
+html[data-theme] :is(.text-base-content\/30, .text-base-content\/40, .text-base-content\/50),
+html[data-theme] :is(.table thead, .table tfoot),
+html[data-theme] .input::placeholder {
+  color: var(--muted);
+}
+
+html[data-theme] .input::placeholder {
+  opacity: 1;
+}
+
+html[data-theme] :is(.text-base-content\/60, .text-base-content\/70) {
+  color: var(--secondary-text);
+}
+
+html[data-theme] :is(.border-base-300, .table tr) {
+  border-color: var(--rule);
+}
+
+html[data-theme] .input-bordered {
+  border-color: var(--muted);
+}
+
+html[data-theme] :is(.link, .btn-ghost):hover {
+  color: var(--focus);
+}
+
+html[data-theme] :focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+html[data-theme="cupcake"] .text-info { color: #145587; }
+html[data-theme="cupcake"] .text-success { color: #14623f; }
+html[data-theme="cupcake"] .text-warning,
+html[data-theme="cupcake"] .btn-warning.btn-outline:not(:hover) { color: #794400; }

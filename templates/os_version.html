@@ -9,7 +9,16 @@
   <div class="text-sm text-base-content/50 mb-1">
     <a href="index.html" class="link link-hover">← All versions</a>
   </div>
-  <h1 class="text-2xl font-bold">{{ os.OSVersion }}</h1>
+  <div class="flex items-center gap-3 flex-wrap">
+    <h1 class="text-2xl font-bold">{{ os.OSVersion }}</h1>
+    {% if os.is_insider %}
+    <span class="text-sm text-info">Preview</span>
+    {% elif os.out_of_support %}
+    <span class="badge badge-error">End of Life</span>
+    {% elif os.support_badge %}
+    <span class="text-sm text-base-content/70">{{ os.support_badge }}</span>
+    {% endif %}
+  </div>
 </div>
 
 {% if os.is_insider %}
@@ -47,20 +56,6 @@
 <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-9">
 
   <!-- Latest release card -->
-  <div class="indicator w-full">
-    {% if os.is_insider %}
-    <span class="indicator-item badge badge-info">Preview</span>
-    {% endif %}
-    {% if os.out_of_support %}
-    <span class="indicator-item badge badge-error {% if os.is_insider %}indicator-middle{% endif %}">End of Life</span>
-    {% elif os.support_badge %}
-    <span class="indicator-item badge badge-warning">{{ os.support_badge }}</span>
-    {% endif %}
-    {% if latest_rel and latest_rel.kev_count %}
-    <span class="indicator-item badge badge-error {% if os.out_of_support or os.support_badge or os.is_insider %}indicator-middle{% endif %}">{{ latest_rel.kev_count }} KEV</span>
-    {% elif latest.ActivelyExploitedCVEs %}
-    <span class="indicator-item badge badge-warning {% if os.out_of_support or os.support_badge or os.is_insider %}indicator-middle{% endif %}">Exploited</span>
-    {% endif %}
   <div class="card bg-base-200 border border-base-300 w-full">
     <div class="card-body p-5 gap-0">
       <h2 class="text-xs font-semibold text-base-content/50 uppercase tracking-widest flex items-center gap-2 mb-4">
@@ -97,15 +92,7 @@
         </div>
         <div class="flex flex-col gap-0.5">
           <span class="text-xs text-base-content/50 uppercase tracking-wide">CVEs Fixed</span>
-          <span class="font-semibold">
-            <span class="badge badge-sm
-              {% if latest_rel and latest_rel.kev_count %}badge-error
-              {% elif latest.ActivelyExploitedCVEs %}badge-warning badge-outline
-              {% elif latest.UniqueCVEsCount %}badge-info badge-outline
-              {% else %}badge-ghost{% endif %}">
-              {{ latest.UniqueCVEsCount }}
-            </span>
-          </span>
+          <span class="font-semibold tabular-nums">{{ latest.UniqueCVEsCount }}</span>
         </div>
         <div class="flex flex-col gap-0.5">
           <span class="text-xs text-base-content/50 uppercase tracking-wide">Exploited</span>
@@ -113,6 +100,8 @@
             {{ latest.ActivelyExploitedCVEs | length }}
             {% if latest_rel and latest_rel.kev_count %}
             <span class="badge badge-warning ml-1">{{ latest_rel.kev_count }} KEV</span>
+            {% elif latest.ActivelyExploitedCVEs %}
+            <span class="badge badge-error ml-1">Active Exploitation</span>
             {% endif %}
           </span>
         </div>
@@ -120,9 +109,9 @@
         <div class="flex flex-col gap-0.5 col-span-2">
           <span class="text-xs text-base-content/50 uppercase tracking-wide">Release Type</span>
           {% if latest_rel.PatchTuesdayRelease %}
-          <span class="badge badge-info badge-outline w-fit">Patch Tuesday</span>
+          <span class="font-medium text-sm">Patch Tuesday</span>
           {% else %}
-          <span class="badge badge-warning badge-outline w-fit">Out of Band</span>
+          <span class="font-medium text-sm">Out of Band</span>
           {% endif %}
         </div>
         {% endif %}
@@ -165,8 +154,6 @@
       </div>
     </div>
   </div>
-
-  </div><!-- /indicator -->
 
   <!-- Resources card -->
   <div class="card bg-base-200 border border-base-300">
@@ -234,23 +221,12 @@
       <code class="font-mono text-xs text-base-content/50">{{ rel.ProductVersion }}</code>
       {% endif %}
       <span class="text-base-content/30 text-xs">•</span>
-      <div class="flex gap-1.5 items-center flex-wrap">
-        {% if os.out_of_support %}
-        <span class="badge badge-error badge-outline">Out of Support</span>
-        {% endif %}
-        {% if rel.PatchTuesdayRelease %}
-        <span class="badge badge-info badge-outline">Patch Tuesday</span>
-        {% else %}
-        <span class="badge badge-warning badge-outline">Out of Band</span>
-        {% endif %}
-        <span class="badge {% if rel.UniqueCVEsCount %}badge-info badge-outline{% else %}badge-ghost{% endif %}">{{ rel.UniqueCVEsCount }} CVEs</span>
+      <div class="flex gap-2 items-center flex-wrap text-xs tabular-nums">
+        <span class="text-base-content/70">{{ rel.UniqueCVEsCount }} CVE{{ 's' if rel.UniqueCVEsCount != 1 else '' }}</span>
         {% if rel.kev_count %}
-        <span class="badge badge-warning">{{ rel.kev_count }} KEV</span>
-        {% endif %}
-        {% if rel.risk_level == 'critical' %}
-        <span class="badge badge-error">Critical Risk</span>
-        {% elif rel.risk_level == 'high' %}
-        <span class="badge badge-warning">Active Exploitation</span>
+        <span class="badge badge-warning badge-sm">{{ rel.kev_count }} KEV</span>
+        {% elif rel.ActivelyExploitedCVEs %}
+        <span class="badge badge-error badge-sm">Active Exploitation</span>
         {% endif %}
       </div>
       <div class="flex-1"></div>
@@ -335,15 +311,10 @@
             <span class="text-xs text-base-content/50">({{ group.cves | length }} CVE{{ 's' if group.cves | length != 1 else '' }})</span>
             <span class="ml-auto text-xs text-base-content/40 transition-transform inline-block" :class="{ 'rotate-180': gopen }">▼</span>
           </div>
-          <div class="px-2 py-2 flex flex-wrap gap-1.5" x-show="gopen" x-transition>
+          <div class="px-2 py-2 grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-4 gap-x-3 gap-y-1" x-show="gopen" x-transition>
             {% for cve in group.cves %}
-            <a class="badge font-mono hover:no-underline
-                      {% if cve.cvss_score and cve.cvss_score >= 9.0 %}badge-error
-                      {% elif cve.cvss_score and cve.cvss_score >= 7.0 %}badge-warning
-                      {% elif cve.cvss_score and cve.cvss_score >= 4.0 %}badge-info
-                      {% elif cve.cvss_score %}badge-success
-                      {% else %}badge-ghost{% endif %}
-                      {% if not cve.in_kev %}badge-outline{% endif %}"
+            <a class="font-mono text-sm py-1 link underline-offset-2
+                      {% if cve.in_kev or cve.actively_exploited %}text-error font-semibold{% endif %}"
                href="https://nvd.nist.gov/vuln/detail/{{ cve.id }}"
                target="_blank" rel="noopener"
                title="{{ cve.severity or 'Unknown' }}{% if cve.cvss_score %} · CVSS {{ cve.cvss_score }}{% endif %}{% if cve.in_kev %} · CISA KEV{% elif cve.actively_exploited %} · Actively Exploited{% endif %}">
@@ -397,11 +368,7 @@
         </td>
         <td>
           {% if rel.UpdateType %}
-            {% if 'OOB' in rel.UpdateType %}
-          <span class="badge badge-warning badge-sm font-mono">{{ rel.UpdateType }}</span>
-            {% else %}
-          <span class="badge badge-ghost badge-sm font-mono">{{ rel.UpdateType }}</span>
-            {% endif %}
+          <span class="text-xs text-base-content/70 font-mono">{{ rel.UpdateType }}</span>
           {% else %}
           <span class="text-base-content/30">—</span>
           {% endif %}

@@ -41,7 +41,7 @@
 <div class="card bg-base-200 border border-base-300 mb-8">
   <div class="card-body p-4 gap-1.5">
     <div class="flex items-center gap-2 flex-wrap">
-      <span class="badge badge-success badge-sm font-mono">GET</span>
+      <span class="font-mono text-xs text-base-content/60">GET</span>
       <code class="font-mono text-sm text-base-content/80">{{ site_url }}/v1/windows_data_feed.json</code>
       <a href="v1/windows_data_feed.json" target="_blank" rel="noopener" class="btn btn-xs btn-ghost ml-auto hover:no-underline">Open ↗</a>
     </div>
@@ -68,7 +68,8 @@
   <div class="bg-base-200 border border-base-300 rounded-lg px-4 py-3 flex flex-col gap-0.5">
     <span class="text-xs text-base-content/50 uppercase tracking-wide">Build Status</span>
     <span class="flex items-center gap-1.5 mt-0.5">
-      <span class="badge badge-success badge-sm">Success</span>
+      <span class="w-2 h-2 rounded-full bg-success" aria-hidden="true"></span>
+      <span class="text-sm font-medium">Success</span>
     </span>
   </div>
 
@@ -124,23 +125,22 @@
     {% for os in group.versions %}
     {% set latest = os.Latest %}
     {% set latest_rel = os.SecurityReleases[0] if os.SecurityReleases else none %}
-    <div class="indicator shrink-0 w-72 snap-start">
-      {% if os.is_insider %}
-      <span class="indicator-item badge badge-info">Preview</span>
-      {% elif os.out_of_support %}
-      <span class="indicator-item badge badge-error">End of Life</span>
-      {% elif os.support_badge %}
-      <span class="indicator-item badge badge-warning">{{ os.support_badge }}</span>
-      {% elif latest_rel and latest_rel.kev_count %}
-      <span class="indicator-item badge badge-error">{{ latest_rel.kev_count }} KEV</span>
-      {% elif latest.ActivelyExploitedCVEs %}
-      <span class="indicator-item badge badge-warning">Exploited</span>
-      {% endif %}
-    <div class="card bg-base-200 w-full {% if os.is_insider %}border border-info/40{% elif os.out_of_support %}border border-error/40{% elif os.support_badge %}border border-warning/40{% else %}border border-base-300{% endif %}">
-      <div class="card-body p-5 gap-3">
-
-        <h3 class="font-semibold text-sm leading-tight">
-          <a href="{{ os.slug }}.html" class="link link-hover">{{ os.version_label }}</a>
+    <div class="card shrink-0 w-72 snap-start bg-base-200 border border-base-300">
+      <div class="card-body p-5 gap-3 tabular-nums">
+        <h3 class="flex items-center flex-wrap gap-2 text-sm leading-tight">
+          <a href="{{ os.slug }}.html" class="font-semibold link link-hover">{{ os.version_label }}</a>
+          {% if os.is_insider %}
+          <span class="text-xs text-info">Preview</span>
+          {% elif os.out_of_support %}
+          <span class="badge badge-error badge-sm">End of Life</span>
+          {% elif os.support_badge %}
+          <span class="text-xs text-base-content/70">{{ os.support_badge }}</span>
+          {% endif %}
+          {% if latest_rel and latest_rel.kev_count %}
+          <span class="ml-auto badge badge-warning badge-sm">{{ latest_rel.kev_count }} KEV</span>
+          {% elif latest.ActivelyExploitedCVEs %}
+          <span class="ml-auto badge badge-error badge-sm">Exploited</span>
+          {% endif %}
         </h3>
 
         {% if os.is_insider %}
@@ -203,19 +203,18 @@
         </div>
 
         {% if latest.ActivelyExploitedCVEs %}
-        <div class="flex flex-wrap gap-1 pt-1 border-t border-base-300">
+        <div class="flex flex-wrap gap-x-3 gap-y-1 pt-2 border-t border-base-300">
           {% for cve in latest.ActivelyExploitedCVEs[:4] %}
-          <span class="badge badge-error badge-sm">{{ cve }}</span>
+          <a href="cve-search.html?q={{ cve }}" class="font-mono text-xs link underline-offset-2">{{ cve }}</a>
           {% endfor %}
           {% if latest.ActivelyExploitedCVEs | length > 4 %}
-          <span class="badge badge-ghost badge-sm">+{{ latest.ActivelyExploitedCVEs | length - 4 }} more</span>
+          <span class="text-xs text-base-content/60">+{{ latest.ActivelyExploitedCVEs | length - 4 }} more</span>
           {% endif %}
         </div>
         {% endif %}
         {% endif %}
 
       </div>
-    </div>
     </div>
     {% endfor %}
 
@@ -284,7 +283,7 @@
             <td>{{ row.UniqueCVEsCount }}</td>
             <td>
               {% if row.ActivelyExploitedCVEs %}
-              <span class="badge badge-error badge-sm">{{ row.ActivelyExploitedCVEs | length }}</span>
+              <span class="font-semibold tabular-nums text-error">{{ row.ActivelyExploitedCVEs | length }}</span>
               {% else %}
               <span class="text-base-content/30">—</span>
               {% endif %}
@@ -306,10 +305,10 @@
     {% if patch_tuesday.exploited_cves %}
     <div class="border-t border-base-300 pt-4">
       <div class="text-xs text-base-content/50 uppercase tracking-wide mb-2.5">Actively Exploited This Month</div>
-      <div class="flex flex-wrap gap-1.5">
+      <div class="flex flex-wrap gap-x-4 gap-y-2">
         {% for cve in patch_tuesday.exploited_cves %}
         <a href="cve-search.html?q={{ cve }}"
-           class="badge badge-error badge-outline badge-sm font-mono hover:no-underline">{{ cve }}</a>
+           class="font-mono text-sm link underline-offset-2">{{ cve }}</a>
         {% endfor %}
       </div>
     </div>
