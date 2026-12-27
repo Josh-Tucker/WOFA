@@ -7,7 +7,7 @@ Renders Jinja2 templates against feed data and writes HTML files to the output d
 import logging
 import re
 from collections import defaultdict
-from datetime import date, datetime, timedelta, timezone
+from datetime import date, datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -46,26 +46,6 @@ def _format_timestamp(iso: str) -> str:
         return dt.strftime("%d %b %Y %H:%M UTC")
     except (ValueError, TypeError):
         return iso or ""
-
-
-def _next_check(last_check_iso: str) -> str:
-    """Return the next scheduled pipeline run time after last_check."""
-    try:
-        last = datetime.fromisoformat(last_check_iso)
-        if last.tzinfo is None:
-            last = last.replace(tzinfo=timezone.utc)
-        # Schedule: 0:30, 6:30, 12:30, 18:30 UTC daily
-        for delta_days in range(3):
-            base = (last + timedelta(days=delta_days)).replace(
-                hour=0, minute=0, second=0, microsecond=0
-            )
-            for h in (0, 6, 12, 18):
-                candidate = base.replace(hour=h, minute=30)
-                if candidate > last:
-                    return candidate.strftime("%d %b %Y %H:%M UTC")
-    except (ValueError, TypeError):
-        pass
-    return "Unknown"
 
 
 def _age_days(date_str: str | None) -> int | None:
@@ -218,76 +198,108 @@ def _enrich_os(os_entry: dict) -> dict:
     return {**os_entry, "SecurityReleases": enriched}
 
 
-def _patch_tuesday_summary(os_versions: list[dict]) -> dict | None:
-    """
-    Build a summary of the most recent Patch Tuesday across all OS versions.
-    Uses the latest release date that appears in any OS version's releases.
-    Insider builds are excluded from the summary.
-    """
-    latest_date = None
-    for os_entry in [o for o in os_versions if not o.get("is_insider")]:
-        releases = os_entry.get("SecurityReleases", [])
-        if releases:
-            d = releases[0].get("ReleaseDate")  # sorted newest first
-            if d and (latest_date is None or d > latest_date):
-                latest_date = d
-
-    if not latest_date:
-        return None
-
-    rows = []
-    all_exploited: set[str] = set()
-    total_cves = 0
-    total_kev = 0
-
-    for os_entry in [o for o in os_versions if not o.get("is_insider")]:
-        for rel in os_entry.get("SecurityReleases", []):
-            if rel.get("ReleaseDate") == latest_date:
-                rows.append(
-                    {
-                        "os_name": os_entry["OSVersion"],
-                        "slug": os_entry["slug"],
-                        **rel,
-                    }
-                )
-                total_cves += rel.get("UniqueCVEsCount", 0)
-                all_exploited.update(rel.get("ActivelyExploitedCVEs", []))
-                total_kev += rel.get("kev_count", 0)
-                break
-
-    if not rows:
-        return None
-
-    try:
-        month_label = date.fromisoformat(latest_date).strftime("%B %Y")
-    except ValueError:
-        month_label = latest_date
-
-    return {
-        "date": latest_date,
-        "month_label": month_label,
-        "rows": rows,
-        "total_cves": total_cves,
-        "exploited_cves": sorted(all_exploited),
-        "total_exploited": len(all_exploited),
-        "total_kev": total_kev,
-        "versions_updated": len(rows),
-    }
+def _patch_cycles(os_versions: list[dict]) -> list[dict]:
+    """Group updates by the most recent scheduled release on or before their date."""
+    releases = [
+        (os, rel)
+        for os in os_versions
+        if not os.get("is_insider")
+        for rel in os.get("SecurityReleases", [])
+        if rel.get("ReleaseDate")
+    ]
+    dates = sorted({r["ReleaseDate"] for _, r in releases if r.get("PatchTuesdayRelease")})
+    cycles = []
+    for i, start in enumerate(dates):
+        stop = dates[i + 1] if i + 1 < len(dates) else None
+        monthly = [
+            (os, r)
+            for os, r in releases
+            if r["ReleaseDate"] == start and r.get("PatchTuesdayRelease")
+        ]
+        later = [
+            (os, r)
+            for os, r in releases
+            if not r.get("PatchTuesdayRelease")
+            and r["ReleaseDate"] >= start
+            and (not stop or r["ReleaseDate"] < stop)
+        ]
+        cycles.append(_briefing(start, monthly, later))
+    return cycles[::-1]
 
 
-def _recent_releases(os_versions: list[dict], limit: int = 30) -> list[dict]:
-    rows = []
-    for os_entry in os_versions:
-        for rel in os_entry.get("SecurityReleases", []):
-            rows.append(
+def _briefing(start: str, monthly: list, later: list) -> dict:
+    """Count distinct monthly CVEs and retain the exact release for each exposure."""
+    day = date.fromisoformat(start)
+    groups = defaultdict(list)
+    all_cves, critical, exploited = set(), set(), set()
+    exposures = {}
+    updates = {}
+    for os, rel in monthly + later:
+        cves = rel.get("CVEs", {})
+        severe = {c for c, data in cves.items() if data.get("severity") == "Critical"}
+        active = {
+            c for c, data in cves.items() if data.get("actively_exploited") or data.get("in_kev")
+        }
+        label = os["version_label"]
+        group = os["group"]
+        version = {"label": label, "slug": os["slug"], "group": group}
+        if rel.get("PatchTuesdayRelease"):
+            all_cves.update(cves)
+            critical.update(severe)
+            exploited.update(active)
+            status = _support_status(os, day)
+            groups[group].append(
                 {
-                    "os_name": os_entry["OSVersion"],
-                    "kb": _kb_from_update_name(rel.get("UpdateName", "")),
-                    **rel,
+                    **version,
+                    "release": rel,
+                    "critical": len(severe),
+                    "support": status["support_badge"],
+                    "eol": status["out_of_support"],
                 }
             )
-    rows.sort(key=lambda r: r.get("ReleaseDate") or "", reverse=True)
-    return rows[:limit]
+        else:
+            key = (rel["ReleaseDate"], rel["kb"] or os["slug"])
+            update = updates.setdefault(key, {"release": rel, "versions": [], "active": set()})
+            update["versions"].append({**version, "build": rel["ProductVersion"]})
+            update["active"].update(active)
+
+        for cve in sorted(active):
+            data = cves[cve]
+            key = (rel["ReleaseDate"], cve, rel["PatchTuesdayRelease"])
+            entry = exposures.setdefault(
+                key,
+                {
+                    "id": cve,
+                    "date": rel["ReleaseDate"],
+                    "severity": data.get("severity"),
+                    "kev": False,
+                    "versions": defaultdict(list),
+                },
+            )
+            entry["kev"] |= bool(data.get("in_kev"))
+            if cve in severe:
+                entry["severity"] = "Critical"
+            if label not in entry["versions"][group]:
+                entry["versions"][group].append(label)
+
+    for rows in groups.values():
+        rows.sort(key=lambda row: row["label"], reverse=True)
+    later_active = {cve for u in updates.values() for cve in u["active"]}
+    return {
+        "date": start,
+        "month": day.strftime("%B %Y"),
+        "groups": groups,
+        "total": len(all_cves),
+        "critical": len(critical),
+        "exploited": len(exploited),
+        "versions": len({os["slug"] for os, _ in monthly}),
+        "exposures": sorted(exposures.values(), key=lambda e: e["date"], reverse=True),
+        "updates": sorted(
+            updates.values(), key=lambda u: u["release"]["ReleaseDate"], reverse=True
+        ),
+        "later_active": sorted(later_active),
+        "new_active": len(later_active - exploited),
+    }
 
 
 def build_cve_index(os_versions: list[dict]) -> dict:
@@ -368,25 +380,10 @@ def generate(feed: dict) -> None:
 
     nav_groups = _nav_groups(os_versions)
 
-    total_cves = sum(
-        r.get("UniqueCVEsCount", 0) for os in os_versions for r in os.get("SecurityReleases", [])
-    )
-    total_exploited = sum(
-        len(r.get("ActivelyExploitedCVEs", []))
-        for os in os_versions
-        for r in os.get("SecurityReleases", [])
-    )
-    total_releases = sum(len(os.get("SecurityReleases", [])) for os in os_versions)
-
     base_ctx = {
         "os_versions": os_versions,
         "nav_groups": nav_groups,
         "last_check": last_check,
-        "next_check": _next_check(feed.get("LastCheck", "")),
-        "update_hash": (feed.get("UpdateHash") or "")[:12],
-        "total_cves": total_cves,
-        "total_exploited": total_exploited,
-        "total_releases": total_releases,
         "site_url": config.SITE_URL,
     }
 
@@ -396,8 +393,7 @@ def generate(feed: dict) -> None:
     html = tmpl.render(
         **base_ctx,
         current_slug=None,
-        recent_releases=_recent_releases(os_versions),
-        patch_tuesday=_patch_tuesday_summary(os_versions),
+        cycles=_patch_cycles(os_versions),
     )
     (OUTPUT_DIR / "index.html").write_text(html)
     logger.info("Written output/index.html")

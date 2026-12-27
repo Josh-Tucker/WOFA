@@ -1,320 +1,249 @@
 {% extends "base.html" %}
-{% block title %}WOFA — Windows Organized Feed for Admins{% endblock %}
+{% block title %}WOFA | Windows Organized Feed for Admins{% endblock %}
+
+{% macro kb(rel) %}
+  {% if rel.SecurityInfo %}
+  <a class="link underline-offset-2 font-mono" href="{{ rel.SecurityInfo }}">KB{{ rel.kb }}</a>
+  {% else %}
+  <span class="font-mono">{{ 'KB' ~ rel.kb if rel.kb else '—' }}</span>
+  {% endif %}
+{% endmacro %}
+
+{% macro cve_link(id) %}
+  <a href="cve-search.html?q={{ id }}" class="link underline-offset-2 font-mono">{{ id }}</a>
+{% endmacro %}
+
+{% macro feed_link(name, path, description) %}
+  <div class="grid grid-cols-[1fr_auto] items-center py-2">
+    <a href="{{ path }}" class="link underline-offset-4 font-semibold w-fit">{{ name }} feed</a>
+    <button type="button" class="btn btn-sm btn-ghost w-28 px-1 flex-nowrap whitespace-nowrap text-base-content/70"
+            data-feed-url="{{ site_url.rstrip('/') }}/{{ path }}" aria-label="Copy {{ name }} feed URL" hidden>
+      <svg aria-hidden="true" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+        <rect x="8" y="8" width="13" height="13" rx="2"/>
+        <path d="M16 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h1"/>
+      </svg>
+      <span aria-live="polite">Copy URL</span>
+    </button>
+    <p class="col-span-2 text-sm text-base-content/60">{{ description }}</p>
+  </div>
+{% endmacro %}
+
+{% block head %}
+<link rel="alternate" type="application/rss+xml" title="WOFA Windows security updates" href="windows_release_feed.rss">
+<style>
+  .briefing table { width: 100%; font-size: .875rem; }
+  .briefing th, .briefing td { padding: .65rem .75rem; text-align: left; }
+  .briefing thead th { font-size: .75rem; font-weight: 500; color: var(--muted); }
+  .briefing tr { border-bottom: 1px solid var(--rule); }
+  .briefing tbody tr:hover { background: oklch(var(--bc) / .035); }
+  .briefing .numeric { text-align: right; }
+  .briefing .family { background: oklch(var(--b2)); font-weight: 600; }
+  .briefing .family th { padding-block: .5rem; }
+  .briefing .family ~ tr th { font-weight: 500; }
+  .briefing .follow-up { border-left: 3px solid oklch(var(--wa)); }
+  @media (max-width: 700px) {
+    .briefing table, .briefing tbody, .briefing tr { display: block; }
+    .briefing thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    .briefing tr:not(.family) { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem 1rem; padding: .85rem 0; }
+    .briefing tr:not(.family) > * { padding: 0; font-size: .8125rem; }
+    .briefing .affected { width: 100%; }
+    .briefing .versions tr:not(.family) { display: grid; grid-template-columns: repeat(3, 1fr); gap: .45rem; }
+    .briefing .versions th[scope=row] { grid-column: 1 / -1; }
+    .briefing .versions .build { grid-column: span 2; }
+    .briefing .versions .numeric { text-align: left; }
+    .briefing .versions .numeric::before { content: attr(data-label) " "; color: var(--muted); }
+    .briefing .follow-up table td:last-child { width: 100%; }
+  }
+</style>
+{% endblock %}
 
 {% block content %}
-<div class="mb-8">
-  <h1 class="text-2xl font-bold mb-2">Windows Organized Feed for Admins</h1>
-  <p class="text-base-content/60 max-w-2xl text-sm">Machine-readable Windows security update data — CVEs, exploitation status, and build versions per OS release. Sourced from MSRC and CISA KEV.</p>
-  <div class="flex flex-wrap items-center gap-2 mt-4">
-    <a href="https://github.com/Josh-Tucker/WOFA" target="_blank" rel="noopener"
-       class="btn btn-sm bg-base-200 border border-base-300 hover:bg-base-300 gap-2 font-normal text-base-content/70 hover:text-base-content hover:no-underline">
-      <svg class="w-3.5 h-3.5" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
-        <path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.75.75 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/>
-      </svg>
-      Star
-      <span class="font-mono text-base-content/40" id="gh-star-count"></span>
-    </a>
-    <a href="https://buymeacoffee.com/joshtucker" target="_blank" rel="noopener"
-       class="btn btn-sm bg-base-200 border border-base-300 hover:bg-base-300 gap-2 font-normal text-base-content/70 hover:text-base-content hover:no-underline">
-      <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <path d="M17 8h1a4 4 0 1 1 0 8h-1"/>
-        <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/>
-        <line x1="6" x2="6" y1="2" y2="4"/><line x1="10" x2="10" y1="2" y2="4"/><line x1="14" x2="14" y1="2" y2="4"/>
-      </svg>
-      Buy me a coffee
-    </a>
-  </div>
-  <script>
-    fetch('https://api.github.com/repos/Josh-Tucker/WOFA')
-      .then(function(r) { return r.json(); })
-      .then(function(d) {
-        var el = document.getElementById('gh-star-count');
-        if (el && typeof d.stargazers_count === 'number') {
-          el.textContent = d.stargazers_count.toLocaleString();
-        }
-      })
-      .catch(function() {});
-  </script>
-</div>
-
-<!-- Primary feed endpoint -->
-<div class="card bg-base-200 border border-base-300 mb-8">
-  <div class="card-body p-4 gap-1.5">
-    <div class="flex items-center gap-2 flex-wrap">
-      <span class="font-mono text-xs text-base-content/60">GET</span>
-      <code class="font-mono text-sm text-base-content/80">{{ site_url }}/v1/windows_data_feed.json</code>
-      <a href="v1/windows_data_feed.json" target="_blank" rel="noopener" class="btn btn-xs btn-ghost ml-auto hover:no-underline">Open ↗</a>
-    </div>
-    <p class="text-xs text-base-content/50">
-      Full security feed — all OS versions, per-release CVE data, exploitation status, and build versions.
-      <a href="resources.html" class="link link-hover">Full API reference →</a>
+<section aria-labelledby="feed-title" class="grid lg:grid-cols-[1.35fr_1fr] gap-3 lg:gap-10 items-center border-b border-base-300 pb-3 mb-4 sm:pb-5 sm:mb-6">
+  <div>
+    <h1 id="feed-title" class="text-2xl sm:text-3xl font-bold tracking-tight text-balance">Windows Organized Feed for Admins</h1>
+    <p class="mt-2 text-sm sm:text-base text-base-content/70 leading-relaxed max-w-xl">
+      Machine-readable Windows patch and CVE data for system administrators and MDM tools, aggregated from Microsoft and CISA.
     </p>
+    <a class="inline-block mt-3 text-sm link underline-offset-4" href="resources.html">API reference and usage examples →</a>
   </div>
-</div>
-
-<!-- Feed metadata widgets -->
-<div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-10">
-
-  <div class="bg-base-200 border border-base-300 rounded-lg px-4 py-3 flex flex-col gap-0.5">
-    <span class="text-xs text-base-content/50 uppercase tracking-wide">Last Updated</span>
-    <span class="font-semibold text-sm">{{ last_check }}</span>
-  </div>
-
-  <div class="bg-base-200 border border-base-300 rounded-lg px-4 py-3 flex flex-col gap-0.5">
-    <span class="text-xs text-base-content/50 uppercase tracking-wide">Next Check</span>
-    <span class="font-semibold text-sm">{{ next_check }}</span>
-  </div>
-
-  <div class="bg-base-200 border border-base-300 rounded-lg px-4 py-3 flex flex-col gap-0.5">
-    <span class="text-xs text-base-content/50 uppercase tracking-wide">Build Status</span>
-    <span class="flex items-center gap-1.5 mt-0.5">
-      <span class="w-2 h-2 rounded-full bg-success" aria-hidden="true"></span>
-      <span class="text-sm font-medium">Success</span>
-    </span>
-  </div>
-
-  <div class="bg-base-200 border border-base-300 rounded-lg px-4 py-3 flex flex-col gap-0.5">
-    <span class="text-xs text-base-content/50 uppercase tracking-wide">Feed Hash</span>
-    <code class="font-mono text-sm text-base-content/70">{{ update_hash }}</code>
-  </div>
-
-  <div class="bg-base-200 border border-base-300 rounded-lg px-4 py-3 flex flex-col gap-0.5">
-    <span class="text-xs text-base-content/50 uppercase tracking-wide">OS Versions</span>
-    <span class="font-semibold text-sm">{{ os_versions | length }}</span>
-  </div>
-
-  <div class="bg-base-200 border border-base-300 rounded-lg px-4 py-3 flex flex-col gap-0.5">
-    <span class="text-xs text-base-content/50 uppercase tracking-wide">Security Releases</span>
-    <span class="font-semibold text-sm">{{ total_releases }}</span>
-  </div>
-
-  <div class="bg-base-200 border border-base-300 rounded-lg px-4 py-3 flex flex-col gap-0.5">
-    <span class="text-xs text-base-content/50 uppercase tracking-wide">CVEs Tracked</span>
-    <span class="font-semibold text-sm">{{ total_cves }}</span>
-  </div>
-
-  <div class="bg-base-200 border border-base-300 rounded-lg px-4 py-3 flex flex-col gap-0.5">
-    <span class="text-xs text-base-content/50 uppercase tracking-wide">Actively Exploited</span>
-    <span class="font-semibold text-sm {% if total_exploited %}text-error{% endif %}">{{ total_exploited }}</span>
-  </div>
-
-</div>
-
-{% for group in nav_groups %}
-<section class="mb-10"
-         x-data="{ canLeft: false, canRight: false, update(el) { this.canLeft = el.scrollLeft > 4; this.canRight = el.scrollLeft + el.clientWidth < el.scrollWidth - 4; } }"
-         x-init="$nextTick(() => update($refs.carousel)); $refs.carousel.addEventListener('scroll', () => update($refs.carousel))">
-
-  <div class="flex items-center gap-3 mb-3">
-    <h2 class="text-base font-semibold">{{ group.name }}</h2>
-    <span class="text-xs text-base-content/40">{{ group.versions | length }} version{{ 's' if group.versions | length != 1 else '' }}</span>
-    <div class="flex gap-1 ml-auto">
-      <button class="btn btn-ghost btn-xs btn-square transition-opacity"
-              :class="canLeft ? 'opacity-100' : 'opacity-25 cursor-default'"
-              @click="$refs.carousel.scrollBy({ left: -320, behavior: 'smooth' })">&#8592;</button>
-      <button class="btn btn-ghost btn-xs btn-square transition-opacity"
-              :class="canRight ? 'opacity-100' : 'opacity-25 cursor-default'"
-              @click="$refs.carousel.scrollBy({ left: 320, behavior: 'smooth' })">&#8594;</button>
-    </div>
-  </div>
-
-  <div x-ref="carousel"
-       class="flex gap-4 overflow-x-auto pt-3 pb-2 snap-x snap-mandatory scroll-smooth"
-       style="scrollbar-width: none;">
-
-    {% for os in group.versions %}
-    {% set latest = os.Latest %}
-    {% set latest_rel = os.SecurityReleases[0] if os.SecurityReleases else none %}
-    <div class="card shrink-0 w-72 snap-start bg-base-200 border border-base-300">
-      <div class="card-body p-5 gap-3 tabular-nums">
-        <h3 class="flex items-center flex-wrap gap-2 text-sm leading-tight">
-          <a href="{{ os.slug }}.html" class="font-semibold link link-hover">{{ os.version_label }}</a>
-          {% if os.is_insider %}
-          <span class="text-xs text-info">Preview</span>
-          {% elif os.out_of_support %}
-          <span class="badge badge-error badge-sm">End of Life</span>
-          {% elif os.support_badge %}
-          <span class="text-xs text-base-content/70">{{ os.support_badge }}</span>
-          {% endif %}
-          {% if latest_rel and latest_rel.kev_count %}
-          <span class="ml-auto badge badge-warning badge-sm">{{ latest_rel.kev_count }} KEV</span>
-          {% elif latest.ActivelyExploitedCVEs %}
-          <span class="ml-auto badge badge-error badge-sm">Exploited</span>
-          {% endif %}
-        </h3>
-
-        {% if os.is_insider %}
-        {# Insider card: show build history counts instead of CVE data #}
-        {% set latest_ns = os.non_security_releases[0] if os.non_security_releases else none %}
-        <div class="flex gap-4">
-          <div class="text-center">
-            <div class="text-2xl font-bold">{{ os.non_security_releases | length }}</div>
-            <div class="text-xs text-base-content/50">Builds</div>
-          </div>
-          <div class="text-center">
-            <div class="text-2xl font-bold">{{ os.SecurityReleases | length }}</div>
-            <div class="text-xs text-base-content/50">Security</div>
-          </div>
-        </div>
-        <div class="text-xs text-base-content/60 leading-relaxed">
-          {% if latest_ns %}
-          Latest: <code class="font-mono">{{ latest_ns.ProductVersion }}</code>
-          {% elif latest.ProductVersion %}
-          Latest: <code class="font-mono">{{ latest.ProductVersion }}</code>
-          {% else %}
-          No builds tracked yet
-          {% endif %}
-        </div>
-        <div class="text-xs text-base-content/40">
-          {% if latest_ns %}{{ latest_ns.ReleaseDate }}{% elif latest.ReleaseDate %}{{ latest.ReleaseDate }}{% endif %}
-        </div>
-        {% else %}
-        {# Stable/EOL card: existing CVE data #}
-        <div class="flex gap-4">
-          <div class="text-center">
-            <div class="text-2xl font-bold">{{ latest.UniqueCVEsCount }}</div>
-            <div class="text-xs text-base-content/50">CVEs</div>
-          </div>
-          <div class="text-center">
-            <div class="text-2xl font-bold {% if latest.ActivelyExploitedCVEs %}text-error{% endif %}">
-              {{ latest.ActivelyExploitedCVEs | length }}
-            </div>
-            <div class="text-xs text-base-content/50">Exploited</div>
-          </div>
-          <div class="text-center">
-            <div class="text-2xl font-bold">{{ os.SecurityReleases | length }}</div>
-            <div class="text-xs text-base-content/50">Releases</div>
-          </div>
-        </div>
-
-        <div class="text-xs text-base-content/60 leading-relaxed">
-          {% if latest.SecurityInfo %}
-          <a href="{{ latest.SecurityInfo }}" class="link link-hover">{{ latest.UpdateName }}</a>
-          {% else %}
-          {{ latest.UpdateName }}
-          {% endif %}
-        </div>
-
-        <div class="text-xs text-base-content/40">
-          {{ latest.ReleaseDate }}
-          {% if latest.ProductVersion %}
-            &nbsp;·&nbsp; <code class="font-mono">{{ latest.ProductVersion }}</code>
-          {% endif %}
-        </div>
-
-        {% if latest.ActivelyExploitedCVEs %}
-        <div class="flex flex-wrap gap-x-3 gap-y-1 pt-2 border-t border-base-300">
-          {% for cve in latest.ActivelyExploitedCVEs[:4] %}
-          <a href="cve-search.html?q={{ cve }}" class="font-mono text-xs link underline-offset-2">{{ cve }}</a>
-          {% endfor %}
-          {% if latest.ActivelyExploitedCVEs | length > 4 %}
-          <span class="text-xs text-base-content/60">+{{ latest.ActivelyExploitedCVEs | length - 4 }} more</span>
-          {% endif %}
-        </div>
-        {% endif %}
-        {% endif %}
-
-      </div>
-    </div>
-    {% endfor %}
-
+  <div class="lg:border-l border-base-300 lg:pl-8">
+    {{ feed_link('JSON', 'v1/windows_data_feed.json', 'Patches, builds and CVEs by OS version') }}
+    <hr class="border-base-300">
+    {{ feed_link('RSS', 'windows_release_feed.rss', 'Latest security release per OS version') }}
   </div>
 </section>
-{% endfor %}
+<script>
+  document.querySelectorAll('[data-feed-url]').forEach(button => {
+    button.hidden = false;
+    const label = button.querySelector('span');
+    let reset;
+    button.addEventListener('click', async () => {
+      const url = button.dataset.feedUrl;
+      try {
+        await navigator.clipboard.writeText(url);
+        label.textContent = 'Copied';
+        clearTimeout(reset);
+        reset = setTimeout(() => { label.textContent = 'Copy URL'; }, 2000);
+      } catch {
+        window.prompt('Copy feed URL', url);
+      }
+    });
+  });
+</script>
 
-{% if patch_tuesday %}
-<div class="flex items-baseline gap-3 mb-4 pb-2 border-b border-base-300">
-  <h2 class="text-base font-semibold">Latest Patch Tuesday</h2>
-  <span class="text-sm text-base-content/50">{{ patch_tuesday.month_label }} &nbsp;·&nbsp; {{ patch_tuesday.date }}</span>
-</div>
+<div class="briefing tabular-nums">
+  {% if cycles %}
+  <div class="md:float-right mb-3">
+    <label class="text-sm flex flex-wrap gap-2 items-center" hidden id="cycle-picker">
+      <span class="text-base-content/60">Reporting month</span>
+      <select class="select select-sm select-bordered bg-base-200 font-medium" id="cycle-select">
+        {% for cycle in cycles %}
+        <option value="{{ cycle.date }}">{{ cycle.month }}</option>
+        {% endfor %}
+      </select>
+    </label>
+  </div>
+  {% for cycle in cycles %}
+  <article data-cycle="{{ cycle.date }}" {% if not loop.first %}hidden{% endif %}>
+    <h2 class="text-xl sm:text-2xl tracking-tight font-semibold">{{ cycle.month }} Patch&nbsp;Tuesday</h2>
+    <p class="mt-2 text-sm text-base-content/60"><span class="block sm:inline">Released <time>{{ cycle.date }}</time></span> <span class="hidden sm:inline">·</span> Feed updated {{ last_check }}</p>
 
-<div class="card bg-base-200 border border-base-300">
-  <div class="card-body p-5 gap-5">
+    <dl class="grid grid-cols-2 sm:grid-cols-4 gap-y-3 border-y border-base-300 py-4 my-4 sm:py-5 sm:my-6">
+      {% for name, value in [('Unique CVEs', cycle.total), ('Critical', cycle.critical), ('Actively exploited', cycle.exploited), ('OS versions', cycle.versions)] %}
+      <div class="flex flex-col-reverse gap-1">
+        <dt class="text-sm text-base-content/60">{{ name }}</dt>
+        <dd class="text-3xl font-semibold tracking-tight {% if name == 'Actively exploited' and value %}text-error{% endif %}">{{ '{:,}'.format(value) }}
+          {% if name == 'Actively exploited' and cycle.new_active %}
+          <span class="text-sm font-medium text-warning whitespace-nowrap">+{{ cycle.new_active }} since</span>
+          {% endif %}
+        </dd>
+      </div>
+      {% endfor %}
+    </dl>
 
-    <!-- Aggregate stats -->
-    <div class="flex flex-wrap gap-8">
-      <div>
-        <div class="text-3xl font-bold">{{ patch_tuesday.total_cves }}</div>
-        <div class="text-xs text-base-content/50 mt-0.5">Total CVEs</div>
+    {% if cycle.updates %}
+    <section class="follow-up bg-base-200 px-4 py-4 mb-8">
+      <h3 class="font-semibold">Since Patch Tuesday</h3>
+      <div class="text-sm mt-1 text-base-content/70">
+        {{ cycle.updates | length }} out-of-band update{{ 's' if cycle.updates | length != 1 else '' }} · Latest {{ cycle.updates[0].release.ReleaseDate }}
+        {% if cycle.later_active %}
+        <span class="block mt-1">Active exploitation ·
+          {% for id in cycle.later_active %}{{ cve_link(id) }}{% if not loop.last %}, {% endif %}{% endfor %}
+        </span>
+        {% endif %}
       </div>
-      <div>
-        <div class="text-3xl font-bold {% if patch_tuesday.total_exploited %}text-error{% endif %}">
-          {{ patch_tuesday.total_exploited }}
-        </div>
-        <div class="text-xs text-base-content/50 mt-0.5">Actively Exploited</div>
-      </div>
-      {% if patch_tuesday.total_kev %}
-      <div>
-        <div class="text-3xl font-bold text-warning">{{ patch_tuesday.total_kev }}</div>
-        <div class="text-xs text-base-content/50 mt-0.5">CISA KEV</div>
-      </div>
-      {% endif %}
-      <div>
-        <div class="text-3xl font-bold">{{ patch_tuesday.versions_updated }}</div>
-        <div class="text-xs text-base-content/50 mt-0.5">Versions Updated</div>
-      </div>
-    </div>
-
-    <!-- Per-version breakdown -->
-    <div class="overflow-auto">
-      <table class="table table-sm">
-        <thead>
+      <details class="mt-2">
+        <summary class="text-sm font-medium cursor-pointer w-fit">Out-of-band KBs and builds</summary>
+        <table class="mt-3">
+          <thead><tr><th>Date</th><th>KB</th><th>OS versions and builds</th></tr></thead>
+          <tbody>
+          {% for update in cycle.updates %}
           <tr>
-            <th>OS Version</th>
-            <th>KB Article</th>
-            <th>Build</th>
-            <th>CVEs</th>
-            <th>Exploited</th>
-            <th>KEV</th>
+            <td class="whitespace-nowrap align-top">{{ update.release.ReleaseDate }}</td>
+            <td class="align-top">{{ kb(update.release) }}</td>
+            <td>
+              {% for version in update.versions %}
+              <div class="flex flex-wrap gap-x-3">
+                <a class="link link-hover" href="{{ version.slug }}.html">{{ version.group }} {{ version.label }}</a>
+                <code class="text-base-content/60">{{ version.build }}</code>
+              </div>
+              {% endfor %}
+              {% for id in update.active | sort %}{{ cve_link(id) }} {% endfor %}
+            </td>
           </tr>
-        </thead>
+          {% endfor %}
+          </tbody>
+        </table>
+      </details>
+    </section>
+    {% endif %}
+
+    <section class="mb-8">
+      <h3 class="text-lg font-semibold mb-1">Actively exploited vulnerabilities</h3>
+      {% if cycle.exposures %}
+      <p class="text-sm text-base-content/60 mb-2">Patch Tuesday and subsequent out-of-band fixes</p>
+      <table aria-label="Actively exploited vulnerabilities">
+        <thead><tr><th>CVE</th><th>Fix date</th><th>Severity</th><th>Affected versions</th><th>Status</th></tr></thead>
         <tbody>
-          {% for row in patch_tuesday.rows %}
+          {% for item in cycle.exposures %}
           <tr>
-            <td><a href="{{ row.slug }}.html" class="link link-hover">{{ row.os_name }}</a></td>
-            <td>
-              {% if row.SecurityInfo %}
-              <a href="{{ row.SecurityInfo }}" class="link link-hover font-mono text-sm" target="_blank" rel="noopener">KB{{ row.kb }}</a>
-              {% else %}
-              <span class="font-mono text-sm">KB{{ row.kb }}</span>
-              {% endif %}
+            <th scope="row" class="font-medium whitespace-nowrap">{{ cve_link(item.id) }}</th>
+            <td class="whitespace-nowrap">{{ item.date }}</td>
+            <td>{{ item.severity or 'Unknown' }}</td>
+            <td class="affected">
+              {% for family, labels in item.versions.items() %}
+              <div><span class="text-base-content/60">{{ family }}</span> {{ labels | sort(reverse=true) | join(', ') }}</div>
+              {% endfor %}
             </td>
-            <td><code class="font-mono text-xs text-base-content/60">{{ row.ProductVersion or '—' }}</code></td>
-            <td>{{ row.UniqueCVEsCount }}</td>
-            <td>
-              {% if row.ActivelyExploitedCVEs %}
-              <span class="font-semibold tabular-nums text-error">{{ row.ActivelyExploitedCVEs | length }}</span>
-              {% else %}
-              <span class="text-base-content/30">—</span>
-              {% endif %}
-            </td>
-            <td>
-              {% if row.kev_count %}
-              <span class="badge badge-warning badge-sm">{{ row.kev_count }}</span>
-              {% else %}
-              <span class="text-base-content/30">—</span>
-              {% endif %}
-            </td>
+            <td>{% if item.kev %}<span class="badge badge-sm badge-warning whitespace-nowrap">CISA KEV</span>{% else %}<span class="badge badge-sm badge-error">Exploited</span>{% endif %}</td>
           </tr>
           {% endfor %}
         </tbody>
       </table>
-    </div>
+      {% else %}
+      <p class="text-sm text-base-content/60">No active exploitation flagged in the feed for this cycle.</p>
+      {% endif %}
+    </section>
 
-    <!-- Exploited CVEs -->
-    {% if patch_tuesday.exploited_cves %}
-    <div class="border-t border-base-300 pt-4">
-      <div class="text-xs text-base-content/50 uppercase tracking-wide mb-2.5">Actively Exploited This Month</div>
-      <div class="flex flex-wrap gap-x-4 gap-y-2">
-        {% for cve in patch_tuesday.exploited_cves %}
-        <a href="cve-search.html?q={{ cve }}"
-           class="font-mono text-sm link underline-offset-2">{{ cve }}</a>
+    <section>
+      <h3 class="text-lg font-semibold mb-1">Patch Tuesday security updates</h3>
+      <p class="text-sm text-base-content/60 mb-2">Builds and servicing options on {{ cycle.date }}. Select a version for its full update history.</p>
+      <table class="versions" aria-label="Security updates by OS version">
+        <thead><tr><th>Version</th><th>KB</th><th>Build</th><th class="numeric">CVEs</th><th class="numeric">Critical</th><th class="numeric">KEV</th></tr></thead>
+        {% for group, rows in cycle.groups.items() %}
+        <tbody>
+          <tr class="family"><th colspan="6" scope="rowgroup">{{ group }}</th></tr>
+          {% for row in rows %}
+          <tr>
+            <th scope="row">
+              <a class="link underline-offset-2" href="{{ row.slug }}.html">{{ row.label }}</a>
+              {% if row.support %}<span class="text-xs text-base-content/60 ml-1">{{ row.support }}</span>{% endif %}
+              {% if row.eol %}<span class="badge badge-sm badge-error">End of Life</span>{% endif %}
+            </th>
+            <td>{{ kb(row.release) }}</td>
+            <td class="build"><code class="text-base-content/70">{{ row.release.ProductVersion }}</code></td>
+            {% if row.release.CVEs %}
+            <td class="numeric" data-label="CVEs">{{ row.release.UniqueCVEsCount }}</td>
+            <td class="numeric" data-label="Critical">{{ row.critical }}</td>
+            <td class="numeric" data-label="KEV">
+              {% if row.release.kev_count %}<span class="font-semibold text-warning">{{ row.release.kev_count }}</span>{% else %}0{% endif %}
+            </td>
+            {% else %}
+            <td colspan="3" class="col-span-3 text-base-content/60">No MSRC match</td>
+            {% endif %}
+          </tr>
+          {% endfor %}
+        </tbody>
         {% endfor %}
-      </div>
-    </div>
-    {% endif %}
-
-  </div>
+      </table>
+      <p class="mt-3 text-xs text-base-content/60">The summary counts each CVE once across versions. Critical uses MSRC severity. Exploitation status includes CISA KEV.</p>
+    </section>
+  </article>
+  {% endfor %}
+  <script>
+    const picker = document.getElementById('cycle-select');
+    const reports = document.querySelectorAll('[data-cycle]');
+    function showReport() {
+      const date = new URLSearchParams(location.search).get('cycle');
+      picker.value = [...picker.options].some(o => o.value === date) ? date : picker.options[0].value;
+      reports.forEach(report => report.hidden = report.dataset.cycle !== picker.value);
+    }
+    picker.addEventListener('change', () => {
+      const url = new URL(location.href);
+      if (picker.selectedIndex) url.searchParams.set('cycle', picker.value);
+      else url.searchParams.delete('cycle');
+      history.pushState(null, '', url);
+      showReport();
+    });
+    window.addEventListener('popstate', showReport);
+    showReport();
+    document.getElementById('cycle-picker').hidden = false;
+  </script>
+  {% else %}
+  <p class="mt-3">No Patch Tuesday releases are available in the current feed.</p>
+  {% endif %}
+  <nav class="mt-8 flex flex-wrap gap-x-5 gap-y-2 text-sm text-base-content/70" aria-label="Feed and project links">
+    <a class="link" href="https://buymeacoffee.com/joshtucker">Buy me a coffee</a>
+  </nav>
 </div>
-{% endif %}
 {% endblock %}
