@@ -1,0 +1,102 @@
+/* WOFA wordmark and page accents */
+:root {
+  --wofa-w: #f25022;
+  --wofa-o: #7fba00;
+  --wofa-f: #00a4ef;
+  --wofa-a: #ffb900;
+}
+
+.brand-w { --brand: var(--wofa-w); }
+.brand-o { --brand: var(--wofa-o); }
+.brand-f { --brand: var(--wofa-f); }
+.brand-a { --brand: var(--wofa-a); }
+:is(.brand-w, .brand-o, .brand-f, .brand-a) { color: var(--brand); }
+
+#feed-title span {
+  color: color-mix(in srgb, var(--brand) 78%, white);
+}
+
+html[data-theme="cupcake"] #feed-title span {
+  color: color-mix(in srgb, var(--brand) 57%, black);
+}
+
+/* Keep the glow near the header, independent of the length of the page. */
+.drawer-content {
+  background-image:
+    radial-gradient(ellipse min(66vw, 60rem) 32rem at 7% 0,
+      color-mix(in srgb, var(--wofa-w) 17%, transparent), transparent 85%),
+    radial-gradient(ellipse min(54vw, 50rem) 23rem at 37% 0,
+      color-mix(in srgb, var(--wofa-o) 9%, transparent), transparent 85%),
+    radial-gradient(ellipse min(65vw, 64rem) 38rem at 88% 0,
+      color-mix(in srgb, var(--wofa-f) 20%, transparent), transparent 85%),
+    radial-gradient(ellipse min(44vw, 36rem) 29rem at 105% 26rem,
+      color-mix(in srgb, var(--wofa-a) 9%, transparent), transparent 80%);
+}
+
+/* DaisyUI 4 uses OKLCH channels for surfaces, text and alert colours. */
+html[data-theme="business"] {
+  --b1: 19% 0 0;
+  --b2: 25% 0 0;
+  --b3: 32% 0 0;
+  --bc: 96% 0 0;
+  --er: 75% .15 24;
+  --erc: 17% .03 24;
+  --wa: 83% .14 80;
+  --wac: 20% .03 80;
+  --in: 78% .11 245;
+  --inc: 18% .03 245;
+  --muted: #b2b2b2;
+  --secondary-text: #d0d0d0;
+  --rule: #454545;
+  --focus: #99ceff;
+}
+
+html[data-theme="cupcake"] {
+  --muted: #635669;
+  --secondary-text: #514456;
+  --rule: #cfc6c4;
+  --focus: #165c94;
+  --wa: 81% .14 80;
+  --wac: 20% .03 80;
+  --er: 52% .19 24;
+  --erc: 100% 0 0;
+  --in: 84% .08 245;
+  --inc: 18% .03 245;
+}
+
+/* Keep metadata legible on both the page and raised surfaces. */
+html[data-theme] :is(.text-base-content\/30, .text-base-content\/40, .text-base-content\/50),
+html[data-theme] :is(.table thead, .table tfoot),
+html[data-theme] .input::placeholder {
+  color: var(--muted);
+}
+
+html[data-theme] .input::placeholder {
+  opacity: 1;
+}
+
+html[data-theme] :is(.text-base-content\/60, .text-base-content\/70) {
+  color: var(--secondary-text);
+}
+
+html[data-theme] :is(.border-base-300, .table tr) {
+  border-color: var(--rule);
+}
+
+html[data-theme] .input-bordered {
+  border-color: var(--muted);
+}
+
+html[data-theme] :is(.link, .btn-ghost):hover {
+  color: var(--focus);
+}
+
+html[data-theme] :focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+html[data-theme="cupcake"] .text-info { color: #145587; }
+html[data-theme="cupcake"] .text-success { color: #14623f; }
+html[data-theme="cupcake"] .text-warning,
+html[data-theme="cupcake"] .btn-warning.btn-outline:not(:hover) { color: #794400; }
