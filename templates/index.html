@@ -60,7 +60,10 @@
 {% block content %}
 <section aria-labelledby="feed-title" class="grid lg:grid-cols-[1.35fr_1fr] gap-3 lg:gap-10 items-center border-b border-base-300 pb-3 mb-4 sm:pb-5 sm:mb-6">
   <div>
-    <h1 id="feed-title" class="text-2xl sm:text-3xl font-bold tracking-tight text-balance">Windows Organized Feed for Admins</h1>
+    <h1 id="feed-title" class="text-2xl sm:text-3xl font-bold tracking-tight text-balance">
+      <span class="brand-w">Windows</span> <span class="brand-o">Organized</span>
+      <span class="brand-f">Feed</span> for <span class="brand-a">Admins</span>
+    </h1>
     <p class="mt-2 text-sm sm:text-base text-base-content/70 leading-relaxed max-w-xl">
       Machine-readable Windows patch and CVE data for system administrators and MDM tools, aggregated from Microsoft and CISA.
     </p>
@@ -106,7 +109,7 @@
   {% for cycle in cycles %}
   <article data-cycle="{{ cycle.date }}" {% if not loop.first %}hidden{% endif %}>
     <h2 class="text-xl sm:text-2xl tracking-tight font-semibold">{{ cycle.month }} Patch&nbsp;Tuesday</h2>
-    <p class="mt-2 text-sm text-base-content/60"><span class="block sm:inline">Released <time>{{ cycle.date }}</time></span> <span class="hidden sm:inline">·</span> Feed updated {{ last_check }}</p>
+    <p class="mt-2 text-sm text-base-content/60"><span class="block sm:inline">Released <time datetime="{{ cycle.date }}">{{ cycle.date | long_date }}</time></span> <span class="hidden sm:inline">·</span> Feed updated {{ last_check }}</p>
 
     <dl class="grid grid-cols-2 sm:grid-cols-4 gap-y-3 border-y border-base-300 py-4 my-4 sm:py-5 sm:my-6">
       {% for name, value in [('Unique CVEs', cycle.total), ('Critical', cycle.critical), ('Actively exploited', cycle.exploited), ('OS versions', cycle.versions)] %}
@@ -125,7 +128,7 @@
     <section class="follow-up bg-base-200 px-4 py-4 mb-8">
       <h3 class="font-semibold">Since Patch Tuesday</h3>
       <div class="text-sm mt-1 text-base-content/70">
-        {{ cycle.updates | length }} out-of-band update{{ 's' if cycle.updates | length != 1 else '' }} · Latest {{ cycle.updates[0].release.ReleaseDate }}
+        {{ cycle.updates | length }} out-of-band update{{ 's' if cycle.updates | length != 1 else '' }} · Latest {{ cycle.updates[0].release.ReleaseDate | long_date }}
         {% if cycle.later_active %}
         <span class="block mt-1">Active exploitation ·
           {% for id in cycle.later_active %}{{ cve_link(id) }}{% if not loop.last %}, {% endif %}{% endfor %}
@@ -187,7 +190,7 @@
 
     <section>
       <h3 class="text-lg font-semibold mb-1">Patch Tuesday security updates</h3>
-      <p class="text-sm text-base-content/60 mb-2">Builds and servicing options on {{ cycle.date }}. Select a version for its full update history.</p>
+      <p class="text-sm text-base-content/60 mb-2">Builds and servicing options on {{ cycle.date | long_date }}. Select a version for its full update history.</p>
       <table class="versions" aria-label="Security updates by OS version">
         <thead><tr><th>Version</th><th>KB</th><th>Build</th><th class="numeric">CVEs</th><th class="numeric">Critical</th><th class="numeric">KEV</th></tr></thead>
         {% for group, rows in cycle.groups.items() %}

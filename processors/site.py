@@ -7,7 +7,7 @@ Renders Jinja2 templates against feed data and writes HTML files to the output d
 import logging
 import re
 from collections import defaultdict
-from datetime import date, datetime
+from datetime import date, datetime, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -40,40 +40,29 @@ def _nav_groups(os_versions: list[dict]) -> list[dict]:
     return [{"name": name, "versions": versions} for name, versions in groups.items()]
 
 
-def _format_timestamp(iso: str) -> str:
+def _long_date(iso: str) -> str:
+    """Format a calendar date without shifting it into the viewer's time zone."""
     try:
-        dt = datetime.fromisoformat(iso)
-        return dt.strftime("%d %b %Y %H:%M UTC")
+        day = date.fromisoformat(iso)
     except (ValueError, TypeError):
         return iso or ""
+    suffix = "th" if 11 <= day.day <= 13 else {1: "st", 2: "nd", 3: "rd"}.get(day.day % 10, "th")
+    return f"{day.day}{suffix} {day:%B %Y}"
 
 
-def _age_days(date_str: str | None) -> int | None:
-    """Days since a YYYY-MM-DD date string."""
-    if not date_str:
-        return None
+def _format_timestamp(iso: str) -> str:
     try:
-        return (date.today() - date.fromisoformat(date_str)).days
-    except ValueError:
-        return None
+        dt = datetime.fromisoformat((iso or "").replace("Z", "+00:00"))
+        if dt.tzinfo:
+            dt = dt.astimezone(timezone.utc)
+        return f"{_long_date(dt.date().isoformat())}, {dt:%H:%M} UTC"
+    except (ValueError, TypeError):
+        return iso or ""
 
 
 def _kb_from_update_name(update_name: str) -> str:
     match = re.search(r"KB(\d+)", update_name or "")
     return match.group(1) if match else ""
-
-
-def _release_label(update_name: str) -> str:
-    """
-    Extract the month/year portion from a full UpdateName.
-    "Windows 11 24H2 - March 2026 Security Update (KB5079473)"
-    → "March 2026 Security Update"
-    """
-    # Strip OS prefix (everything up to and including " - ")
-    if " - " in update_name:
-        update_name = update_name.split(" - ", 1)[1]
-    # Strip trailing KB reference
-    return re.sub(r"\s*\(KB\d+\)\s*$", "", update_name).strip()
 
 
 def _group_cves(cves: dict) -> list[dict]:
@@ -87,16 +76,6 @@ def _group_cves(cves: dict) -> list[dict]:
         key = f"{m.group(1)}xx" if m else "other"
         groups[key].append({"id": cve_id, **data})
     return [{"name": k, "cves": v} for k, v in sorted(groups.items())]
-
-
-def _recommendation(exploited: list, kev_count: int, cve_count: int) -> str:
-    if kev_count:
-        return "Update immediately — contains known-exploited vulnerabilities (CISA KEV)"
-    if exploited:
-        return "Update immediately — actively exploited vulnerabilities present"
-    if cve_count:
-        return "Update to stay secure — security fixes available"
-    return "Update recommended — may include unpublished security improvements"
 
 
 def _summary(exploited: list, cve_count: int) -> str:
@@ -150,15 +129,6 @@ def _support_status(os_entry: dict, today: date) -> dict:
     }
 
 
-def _risk_level(exploited: list, kev_count: int) -> str:
-    """'critical', 'high', or ''"""
-    if kev_count:
-        return "critical"
-    if exploited:
-        return "high"
-    return ""
-
-
 def _msrc_release_url(release_date: str) -> str:
     """Link to the MSRC monthly release note for this update."""
     try:
@@ -168,7 +138,47 @@ def _msrc_release_url(release_date: str) -> str:
         return "https://msrc.microsoft.com/update-guide"
 
 
-def _enrich_release(rel: dict, is_latest: bool) -> dict:
+# Microsoft Support identifies these OOB releases as non-security in the linked
+# KB articles. Missing CVE mappings alone cannot establish this classification.
+_NON_SECURITY_OOB = {"5143899", "5143901", "5135580", "5136483"}
+
+
+def _version_context(os: dict, today: date) -> dict:
+    releases = os["SecurityReleases"]
+    patch = next((r for r in releases if r["PatchTuesdayRelease"]), None)
+    updates = [
+        rel
+        for rel in releases
+        if not rel["PatchTuesdayRelease"]
+        and (not patch or rel["ReleaseDate"] >= patch["ReleaseDate"])
+    ]
+
+    editions = {"HomePro": "Home/Pro", "EnterpriseEducation": "Enterprise/Education"}
+    if os["Group"] == "Windows Server":
+        editions = {"EnterpriseEducation": "Extended support"}
+    lifecycle = []
+    for key, name in editions.items():
+        end = os["SupportEndDate"].get(key)
+        status = "Unknown" if not end else "Ended" if end < today.isoformat() else "Supported"
+        lifecycle.append({"edition": name, "end": end, "status": status})
+    for window in os["support_windows"]:
+        lifecycle.append(
+            {
+                "edition": window.edition,
+                "end": window.end,
+                "source": window.source,
+                "status": "Eligible devices" if "ESU" in window.program else "Supported",
+            }
+        )
+    return {
+        "patch": patch,
+        "oob": updates,
+        "lifecycle": lifecycle,
+        "release_health": config.RELEASE_HEALTH_URLS.get(os["Group"]),
+    }
+
+
+def _enrich_release(rel: dict) -> dict:
     """Add computed display fields to a release dict."""
     cves = rel.get("CVEs", {})
     exploited = rel.get("ActivelyExploitedCVEs", [])
@@ -179,22 +189,19 @@ def _enrich_release(rel: dict, is_latest: bool) -> dict:
     return {
         **rel,
         "kb": kb,
-        "release_label": _release_label(rel.get("UpdateName", "")),
-        "age_days": _age_days(rel.get("ReleaseDate")),
         "kev_count": kev_count,
         "cve_groups": _group_cves(cves),
-        "recommendation": _recommendation(exploited, kev_count, cve_count),
+        "non_security": not rel.get("PatchTuesdayRelease") and kb in _NON_SECURITY_OOB,
+        "critical_count": sum(d.get("severity") == "Critical" for d in cves.values()),
         "summary": _summary(exploited, cve_count),
-        "risk_level": _risk_level(exploited, kev_count),
         "msrc_url": _msrc_release_url(rel.get("ReleaseDate", "")),
-        "is_latest": is_latest,
     }
 
 
 def _enrich_os(os_entry: dict) -> dict:
     """Enrich all releases in an OS entry with computed display fields."""
     releases = os_entry.get("SecurityReleases", [])
-    enriched = [_enrich_release(r, i == 0) for i, r in enumerate(releases)]
+    enriched = [_enrich_release(r) for r in releases]
     return {**os_entry, "SecurityReleases": enriched}
 
 
@@ -352,6 +359,7 @@ def generate(feed: dict) -> None:
         autoescape=select_autoescape(["html"]),
     )
     env.filters["urlencode"] = quote_plus
+    env.filters["long_date"] = _long_date
 
     last_check = _format_timestamp(feed.get("LastCheck", ""))
 
@@ -400,7 +408,12 @@ def generate(feed: dict) -> None:
 
     tmpl = env.get_template("os_version.html")
     for os_entry in os_versions:
-        html = tmpl.render(**base_ctx, os=os_entry, current_slug=os_entry["slug"])
+        html = tmpl.render(
+            **base_ctx,
+            os=os_entry,
+            current_slug=os_entry["slug"],
+            **_version_context(os_entry, today),
+        )
         page_path = OUTPUT_DIR / f"{os_entry['slug']}.html"
         page_path.write_text(html)
         logger.info("Written output/%s.html", os_entry["slug"])

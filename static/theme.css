@@ -1,3 +1,38 @@
+/* WOFA wordmark and page accents */
+:root {
+  --wofa-w: #f25022;
+  --wofa-o: #7fba00;
+  --wofa-f: #00a4ef;
+  --wofa-a: #ffb900;
+}
+
+.brand-w { --brand: var(--wofa-w); }
+.brand-o { --brand: var(--wofa-o); }
+.brand-f { --brand: var(--wofa-f); }
+.brand-a { --brand: var(--wofa-a); }
+:is(.brand-w, .brand-o, .brand-f, .brand-a) { color: var(--brand); }
+
+#feed-title span {
+  color: color-mix(in srgb, var(--brand) 78%, white);
+}
+
+html[data-theme="cupcake"] #feed-title span {
+  color: color-mix(in srgb, var(--brand) 57%, black);
+}
+
+/* Keep the glow near the header, independent of the length of the page. */
+.drawer-content {
+  background-image:
+    radial-gradient(ellipse min(66vw, 60rem) 32rem at 7% 0,
+      color-mix(in srgb, var(--wofa-w) 17%, transparent), transparent 85%),
+    radial-gradient(ellipse min(54vw, 50rem) 23rem at 37% 0,
+      color-mix(in srgb, var(--wofa-o) 9%, transparent), transparent 85%),
+    radial-gradient(ellipse min(65vw, 64rem) 38rem at 88% 0,
+      color-mix(in srgb, var(--wofa-f) 20%, transparent), transparent 85%),
+    radial-gradient(ellipse min(44vw, 36rem) 29rem at 105% 26rem,
+      color-mix(in srgb, var(--wofa-a) 9%, transparent), transparent 80%);
+}
+
 /* DaisyUI 4 uses OKLCH channels for surfaces, text and alert colours. */
 html[data-theme="business"] {
   --b1: 19% 0 0;
