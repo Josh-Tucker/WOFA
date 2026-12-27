@@ -59,3 +59,39 @@ class LifecycleTests(TestCase):
                 status = _support_status(entry, date.fromisoformat(today))
                 self.assertEqual(status["out_of_support"], full)
                 self.assertEqual(status["expired_edition"], partial)
+
+    def test_additional_support(self):
+        for name, day, badge in [
+            ("Windows 10 1607", "2026-10-13", "LTSB"),
+            ("Windows 10 1607", "2026-10-14", "LTSB ESU"),
+            ("Windows 10 1809", "2029-01-09", "LTSC"),
+            ("Windows 10 1809", "2029-01-10", None),
+            ("Windows 10 21H2", "2027-01-12", "LTSC"),
+            ("Windows 10 21H2", "2027-01-13", "IoT LTSC + LTSC ESU"),
+            ("Windows 10 21H2", "2030-01-09", "IoT LTSC"),
+            ("Windows 10 22H2", "2028-10-10", "ESU available"),
+            ("Windows 10 22H2", "2028-10-11", None),
+            ("Windows 11 24H2", "2027-10-13", "LTSC"),
+            ("Windows 11 24H2", "2029-10-10", "IoT LTSC"),
+            ("Windows Server 2012", "2026-10-14", None),
+            ("Windows Server 2016", "2027-01-13", "ESU available"),
+        ]:
+            with self.subTest(name=name, day=day):
+                entry = {
+                    "OSVersion": name,
+                    "Group": name.rsplit(" ", 1)[0],
+                    "SupportEndDate": {
+                        "HomePro": "2020-01-01",
+                        "EnterpriseEducation": "2021-01-01",
+                    },
+                }
+                status = _support_status(entry, date.fromisoformat(day))
+                self.assertEqual(status["support_badge"], badge)
+                self.assertEqual(status["out_of_support"], badge is None)
+
+    def test_consumer_esu_ends_before_commercial(self):
+        entry = {"OSVersion": "Windows 10 22H2"}
+        status = _support_status(entry, date(2027, 10, 13))
+        self.assertEqual(
+            [w.edition for w in status["support_windows"]], ["Commercial and education ESU"]
+        )

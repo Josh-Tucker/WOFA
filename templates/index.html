@@ -129,14 +129,14 @@
       <span class="indicator-item badge badge-info">Preview</span>
       {% elif os.out_of_support %}
       <span class="indicator-item badge badge-error">End of Life</span>
-      {% elif os.expired_edition %}
-      <span class="indicator-item badge badge-warning">{{ os.expired_edition }} EOL</span>
+      {% elif os.support_badge %}
+      <span class="indicator-item badge badge-warning">{{ os.support_badge }}</span>
       {% elif latest_rel and latest_rel.kev_count %}
       <span class="indicator-item badge badge-error">{{ latest_rel.kev_count }} KEV</span>
       {% elif latest.ActivelyExploitedCVEs %}
       <span class="indicator-item badge badge-warning">Exploited</span>
       {% endif %}
-    <div class="card bg-base-200 w-full {% if os.is_insider %}border border-info/40{% elif os.out_of_support %}border border-error/40{% elif os.expired_edition %}border border-warning/40{% else %}border border-base-300{% endif %}">
+    <div class="card bg-base-200 w-full {% if os.is_insider %}border border-info/40{% elif os.out_of_support %}border border-error/40{% elif os.support_badge %}border border-warning/40{% else %}border border-base-300{% endif %}">
       <div class="card-body p-5 gap-3">
 
         <h3 class="font-semibold text-sm leading-tight">

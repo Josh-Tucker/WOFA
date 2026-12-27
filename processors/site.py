@@ -14,6 +14,7 @@ from zoneinfo import ZoneInfo
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 import config
+from processors.support import additional_support, program_badge
 
 logger = logging.getLogger(__name__)
 
@@ -150,10 +151,21 @@ def _support_status(os_entry: dict, today: date) -> dict:
             active.append((label, dates[key]))
 
     full = len(expired) == len(editions)
+    windows = additional_support(os_entry.get("OSVersion", ""), today)
+    partial = expired[0] if expired and not full else None
+    badge = None
+    if partial and active and windows:
+        badge = "Ent/Edu + LTSC" if partial == "Home/Pro" else "Home/Pro + LTSC"
+    elif partial:
+        badge = f"{partial} ended"
+    elif windows and not active:
+        badge = program_badge(windows)
     return {
         "SupportEndDate": dates,
-        "out_of_support": full,
-        "expired_edition": expired[0] if expired and not full else None,
+        "out_of_support": full and not windows,
+        "support_badge": badge,
+        "support_windows": windows,
+        "expired_edition": partial,
         "active_editions": active,
     }
 
