@@ -24,6 +24,14 @@ STATIC_DIR = Path("static")
 OUTPUT_DIR = Path(config.OUTPUT_DIR)
 
 
+DOC_SECTIONS = {
+    "Documentation": {"start": "Getting started"},
+    "Reference": {"api": "JSON API", "rss": "RSS"},
+    "Usage examples": {"curl": "curl + jq", "python": "Python", "powershell": "PowerShell"},
+    "About the data": {"sources": "Data sources", "resources": "External resources"},
+}
+
+
 def _nav_groups(os_versions: list[dict]) -> list[dict]:
     """
     Build grouped nav structure from the flat OS versions list.
@@ -425,12 +433,21 @@ def generate(feed: dict) -> None:
     (OUTPUT_DIR / "cve-search.html").write_text(html)
     logger.info("Written output/cve-search.html")
 
-    tmpl = env.get_template("resources.html")
-    html = tmpl.render(
-        **base_ctx, current_slug="resources", feed_groups=feed_groups(os_versions), slug=slug
-    )
-    (OUTPUT_DIR / "resources.html").write_text(html)
-    logger.info("Written output/resources.html")
+    for name in ("feeds", "resources"):
+        tmpl = env.get_template(f"{name}.html")
+        html = tmpl.render(
+            **base_ctx, current_slug=name, feed_groups=feed_groups(os_versions), slug=slug
+        )
+        (OUTPUT_DIR / f"{name}.html").write_text(html)
+
+    for pages in DOC_SECTIONS.values():
+        for page, title in pages.items():
+            tmpl = env.get_template(f"docs/{page}.html")
+            html = tmpl.render(
+                **base_ctx, current_slug="docs", page=page, title=title, sections=DOC_SECTIONS
+            )
+            name = "docs" if page == "start" else f"docs-{page}"
+            (OUTPUT_DIR / f"{name}.html").write_text(html)
 
     # Copy static assets
     for static_file in STATIC_DIR.iterdir():

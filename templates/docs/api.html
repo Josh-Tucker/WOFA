@@ -1,0 +1,218 @@
+{% extends "docs/layout.html" %}
+{% block article %}
+<section class="mb-12">
+  <h2 class="text-lg font-semibold mb-4 pb-2 border-b border-base-300">Feed Endpoints</h2>
+  <p class="mb-4 text-sm text-base-content/70">
+    <a class="link" href="feeds.html">Feeds by OS and version</a> use the same schema as the full feed.
+    Each selection has its own <code>UpdateHash</code>. For
+    <a class="link" href="feeds.html#kev">CISA KEV</a> and
+    <a class="link" href="feeds.html#oob">out-of-band updates</a>,
+    <code>Latest</code> is the newest match. Versions without matches are omitted.
+  </p>
+  <div class="flex flex-col gap-3">
+    <div class="card bg-base-200 border border-base-300">
+      <div class="card-body p-5 gap-1">
+        <div class="flex items-center gap-2 flex-wrap">
+          <span class="font-mono text-xs text-base-content/60">GET</span>
+          <code class="font-mono text-sm">{{ site_url.rstrip('/') }}/v1/windows_data_feed.json</code>
+          <a href="windows_data_feed.schema.json" class="link text-xs ml-auto">JSON Schema</a>
+          <a href="v1/windows_data_feed.json" target="_blank" class="btn btn-xs btn-ghost">Open ↗</a>
+        </div>
+        <p class="text-sm text-base-content/60 mt-1">
+          Full security feed — all tracked OS versions with per-release CVE data, exploitation status, and build versions.
+          Updated every 6 hours.
+        </p>
+      </div>
+    </div>
+
+    <div class="card bg-base-200 border border-base-300">
+      <div class="card-body p-5 gap-1">
+        <div class="flex items-center gap-2 flex-wrap">
+          <span class="font-mono text-xs text-base-content/60">GET</span>
+          <code class="font-mono text-sm">{{ site_url.rstrip('/') }}/v1/cve_index.json</code>
+          <a href="cve_index.schema.json" class="link text-xs ml-auto">JSON Schema</a>
+          <a href="v1/cve_index.json" target="_blank" class="btn btn-xs btn-ghost">Open ↗</a>
+        </div>
+        <p class="text-sm text-base-content/60 mt-1">
+          Flat CVE index keyed by CVE ID. Each entry lists severity, CVSS score, exploitation flags, and all
+          affected Windows versions with KB article links. Optimised for client-side search.
+        </p>
+      </div>
+    </div>
+
+    <div class="card bg-base-200 border border-base-300">
+      <div class="card-body p-5 gap-1">
+        <div class="flex items-center gap-2 flex-wrap">
+          <span class="font-mono text-xs text-base-content/60">GET</span>
+          <code class="font-mono text-sm">{{ site_url.rstrip('/') }}/metadata.json</code>
+          <a href="metadata.schema.json" class="link text-xs ml-auto">JSON Schema</a>
+          <a href="metadata.json" target="_blank" class="btn btn-xs btn-ghost">Open ↗</a>
+        </div>
+        <p class="text-sm text-base-content/60 mt-1">
+          Lightweight summary — update hash, last check timestamp, and aggregate counts.
+          Poll this to detect feed changes without downloading the full feed.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="mb-12">
+  <h2 class="text-lg font-semibold mb-4 pb-2 border-b border-base-300">Checking for changes</h2>
+  <div class="text-sm space-y-2 max-w-3xl">
+    <p>For the full feed, poll <code>metadata.json</code> and compare <code>UpdateHash</code> with the hash of your last successful feed download.
+      Fetch the full feed only when the hash changes. Save the hash from the downloaded feed after processing it.</p>
+    <p><code>LastCheck</code> advances on each run, so the metadata and full feed can have new ETags even when the patch data is unchanged.
+      For RSS and the CVE index, save each URL’s <code>ETag</code> and send it back as <code>If-None-Match</code>.
+      On <code>304 Not Modified</code>, reuse your cached copy.</p>
+  </div>
+</section>
+
+<!-- ── Feed Schema ── -->
+<section class="mb-12">
+  <h2 id="schema" class="text-lg font-semibold mb-4 pb-2 border-b border-base-300">Feed Schema</h2>
+
+  <div class="flex flex-col gap-4">
+
+    <!-- Root -->
+    <div>
+      <h3 class="text-sm font-semibold text-base-content/70 uppercase tracking-wide mb-2">Root</h3>
+      <div class="card bg-base-200 border border-base-300 overflow-auto">
+        <table class="table table-sm font-mono text-sm">
+          <thead><tr><th>Field</th><th>Type</th><th class="font-sans font-normal text-base-content/60">Description</th></tr></thead>
+          <tbody>
+            <tr><td>Version</td><td class="text-info">string</td><td class="font-sans text-base-content/70">Feed schema version</td></tr>
+            <tr><td>UpdateHash</td><td class="text-info">string</td><td class="font-sans text-base-content/70">SHA-256 of the feed excluding UpdateHash and LastCheck, encoded as UTF-8 with sorted keys</td></tr>
+            <tr><td>LastCheck</td><td class="text-info">string</td><td class="font-sans text-base-content/70">ISO 8601 UTC timestamp of last pipeline run</td></tr>
+            <tr><td>OSVersions</td><td class="text-warning">array</td><td class="font-sans text-base-content/70">One entry per tracked Windows version</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- OSVersions entry -->
+    <div>
+      <h3 class="text-sm font-semibold text-base-content/70 uppercase tracking-wide mb-2">OSVersions[ ]</h3>
+      <div class="card bg-base-200 border border-base-300 overflow-auto">
+        <table class="table table-sm font-mono text-sm">
+          <thead><tr><th>Field</th><th>Type</th><th class="font-sans font-normal text-base-content/60">Description</th></tr></thead>
+          <tbody>
+            <tr><td>OSVersion</td><td class="text-info">string</td><td class="font-sans text-base-content/70">Human-readable OS name, e.g. <code>Windows 11 24H2</code></td></tr>
+            <tr><td>Group</td><td class="text-info">string</td><td class="font-sans text-base-content/70">OS family, e.g. Windows 11</td></tr>
+            <tr><td>VersionLabel</td><td class="text-info">string</td><td class="font-sans text-base-content/70">Version within the family, e.g. 24H2</td></tr>
+            <tr><td>IsInsider</td><td class="text-success">boolean</td><td class="font-sans text-base-content/70">Insider Preview build</td></tr>
+            <tr><td>SupportEndDate</td><td class="text-warning">object</td><td class="font-sans text-base-content/70">End-of-servicing dates by edition. Either date can be <code>null</code>.</td></tr>
+            <tr><td>SupportEndDate.HomePro</td><td class="text-info">string | null</td><td class="font-sans text-base-content/70">End date for Home/Pro editions (<code>YYYY-MM-DD</code>). <code>null</code> for Server.</td></tr>
+            <tr><td>SupportEndDate.EnterpriseEducation</td><td class="text-info">string | null</td><td class="font-sans text-base-content/70">End date for Enterprise/Education editions, or Extended End Date for Server.</td></tr>
+            <tr><td>Latest</td><td class="text-warning">object</td><td class="font-sans text-base-content/70">First security release’s UpdateName, ProductVersion, ReleaseDate and SecurityInfo (null if absent), ActivelyExploitedCVEs and UniqueCVEsCount (empty array and zero if absent)</td></tr>
+            <tr><td>SecurityReleases</td><td class="text-warning">array</td><td class="font-sans text-base-content/70">Monthly and out-of-band releases, newest first</td></tr>
+            <tr><td>NonSecurityReleases</td><td class="text-warning">array</td><td class="font-sans text-base-content/70">Preview builds or Insider history. Each entry has UpdateType, ReleaseDate, ProductVersion, KB and SecurityInfo (strings, SecurityInfo can be null).</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- SecurityRelease entry -->
+    <div>
+      <h3 class="text-sm font-semibold text-base-content/70 uppercase tracking-wide mb-2">SecurityReleases[ ]</h3>
+      <div class="card bg-base-200 border border-base-300 overflow-auto">
+        <table class="table table-sm font-mono text-sm">
+          <thead><tr><th>Field</th><th>Type</th><th class="font-sans font-normal text-base-content/60">Description</th></tr></thead>
+          <tbody>
+            <tr><td>UpdateName</td><td class="text-info">string</td><td class="font-sans text-base-content/70">WOFA release name, e.g. <code>Windows 11 24H2 - March 2025 Security Update (KB5053598)</code></td></tr>
+            <tr><td>ReleaseDate</td><td class="text-info">string</td><td class="font-sans text-base-content/70">Release date in <code>YYYY-MM-DD</code> format</td></tr>
+            <tr><td>ProductVersion</td><td class="text-info">string</td><td class="font-sans text-base-content/70">Full OS build string, e.g. <code>10.0.26100.3476</code></td></tr>
+            <tr><td>SecurityInfo</td><td class="text-info">string</td><td class="font-sans text-base-content/70">URL to the Microsoft KB support article</td></tr>
+            <tr><td>CVEs</td><td class="text-warning">object</td><td class="font-sans text-base-content/70">Map of CVE or advisory ID to details. An empty map can mean no MSRC match.</td></tr>
+            <tr><td>ActivelyExploitedCVEs</td><td class="text-warning">array</td><td class="font-sans text-base-content/70">CVE IDs that are actively exploited in the wild</td></tr>
+            <tr><td>UniqueCVEsCount</td><td class="text-success">number</td><td class="font-sans text-base-content/70">Total distinct CVEs patched in this release</td></tr>
+            <tr><td>DaysSincePreviousRelease</td><td class="text-success">number | null</td><td class="font-sans text-base-content/70">Days elapsed since the previous release for this OS version</td></tr>
+            <tr><td>Supersedes</td><td class="text-info">string | null</td><td class="font-sans text-base-content/70">KB number of the update this release supersedes</td></tr>
+            <tr><td>PatchTuesdayRelease</td><td class="text-success">boolean</td><td class="font-sans text-base-content/70"><code>true</code> for regular monthly Patch Tuesday releases; <code>false</code> for out-of-band updates</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- CVE entry -->
+    <div>
+      <h3 class="text-sm font-semibold text-base-content/70 uppercase tracking-wide mb-2">CVEs{ "CVE-YYYY-NNNNN": … }</h3>
+      <div class="card bg-base-200 border border-base-300 overflow-auto">
+        <table class="table table-sm font-mono text-sm">
+          <thead><tr><th>Field</th><th>Type</th><th class="font-sans font-normal text-base-content/60">Description</th></tr></thead>
+          <tbody>
+            <tr><td>severity</td><td class="text-info">string | null</td><td class="font-sans text-base-content/70"><code>Critical</code>, <code>Important</code>, <code>Moderate</code>, or <code>Low</code></td></tr>
+            <tr><td>cvss_score</td><td class="text-success">number | null</td><td class="font-sans text-base-content/70">CVSS v3 base score (0.0–10.0)</td></tr>
+            <tr><td>actively_exploited</td><td class="text-success">boolean</td><td class="font-sans text-base-content/70"><code>true</code> if exploitation in the wild is confirmed</td></tr>
+            <tr><td>in_kev</td><td class="text-success">boolean</td><td class="font-sans text-base-content/70"><code>true</code> if listed in the CISA Known Exploited Vulnerabilities catalog</td></tr>
+            <tr><td>nist_url</td><td class="text-info">string</td><td class="font-sans text-base-content/70">Direct link to the NVD entry at <code>nvd.nist.gov</code></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="text-sm space-y-2 max-w-3xl">
+      <h3 class="font-semibold">metadata.json</h3>
+      <p>UpdateHash and LastCheck match the full feed. OSVersionsTracked and TotalSecurityReleases count versions and releases.
+        TotalCVEsTracked and TotalActivelyExploited sum counts across releases. The same ID can count more than once.</p>
+      <h3 class="font-semibold">v1/cve_index.json</h3>
+      <p>Each CVE or advisory ID maps to severity, cvss_score, actively_exploited, in_kev and an affected array.
+        Each affected entry contains os, slug, kb, release_date, security_info and product_version (strings).</p>
+    </div>
+
+    <!-- Example snippet -->
+    <div>
+      <h3 class="text-sm font-semibold text-base-content/70 uppercase tracking-wide mb-2">Example Response (abbreviated)</h3>
+      <pre><code class="language-json">{
+  "Version": "1.0",
+  "UpdateHash": "a3f9c2...",
+  "LastCheck": "2025-03-12T06:00:00+00:00",
+  "OSVersions": [
+    {
+      "OSVersion": "Windows 11 24H2",
+      "Group": "Windows 11",
+      "VersionLabel": "24H2",
+      "IsInsider": false,
+      "NonSecurityReleases": [],
+      "SupportEndDate": {
+        "HomePro": "2026-10-13",
+        "EnterpriseEducation": "2027-10-12"
+      },
+      "Latest": {
+        "UpdateName": "Windows 11 24H2 - March 2025 Security Update (KB5053598)",
+        "ReleaseDate": "2025-03-11",
+        "ProductVersion": "10.0.26100.3476",
+        "SecurityInfo": "https://support.microsoft.com/help/5053598",
+        "UniqueCVEsCount": 41,
+        "ActivelyExploitedCVEs": ["CVE-2025-24985", "CVE-2025-24993"]
+      },
+      "SecurityReleases": [
+        {
+          "UpdateName": "Windows 11 24H2 - March 2025 Security Update (KB5053598)",
+          "ReleaseDate": "2025-03-11",
+          "ProductVersion": "10.0.26100.3476",
+          "SecurityInfo": "https://support.microsoft.com/help/5053598",
+          "UniqueCVEsCount": 41,
+          "ActivelyExploitedCVEs": ["CVE-2025-24985", "CVE-2025-24993"],
+          "CVEs": {
+            "CVE-2025-24985": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-24985"
+            }
+          },
+          "DaysSincePreviousRelease": 28,
+          "Supersedes": "5051987",
+          "PatchTuesdayRelease": true
+        }
+      ]
+    }
+  ]
+}</code></pre>
+    </div>
+
+  </div>
+</section>
+{% endblock %}

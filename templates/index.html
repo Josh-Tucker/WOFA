@@ -67,7 +67,8 @@
     <p class="mt-2 text-sm sm:text-base text-base-content/70 leading-relaxed max-w-xl">
       Machine-readable Windows patch and CVE data for system administrators and MDM tools, aggregated from Microsoft and CISA.
     </p>
-    <a class="inline-block mt-3 text-sm link underline-offset-4" href="resources.html">API reference and usage examples →</a>
+    <a class="inline-block mt-3 text-sm link underline-offset-4" href="feeds.html">Feed directory →</a>
+    <a class="inline-block mt-3 ml-4 text-sm link underline-offset-4" href="docs.html">Documentation →</a>
   </div>
   <div class="lg:border-l border-base-300 lg:pl-8">
     {{ feed_link('JSON', 'v1/windows_data_feed.json', 'Patches, builds and CVEs by OS version') }}
@@ -75,24 +76,7 @@
     {{ feed_link('RSS', 'windows_release_feed.rss', 'Latest security release per OS version') }}
   </div>
 </section>
-<script>
-  document.querySelectorAll('[data-feed-url]').forEach(button => {
-    button.hidden = false;
-    const label = button.querySelector('span');
-    let reset;
-    button.addEventListener('click', async () => {
-      const url = button.dataset.feedUrl;
-      try {
-        await navigator.clipboard.writeText(url);
-        label.textContent = 'Copied';
-        clearTimeout(reset);
-        reset = setTimeout(() => { label.textContent = 'Copy URL'; }, 2000);
-      } catch {
-        window.prompt('Copy feed URL', url);
-      }
-    });
-  });
-</script>
+<script src="copy-feed.js"></script>
 
 <div class="briefing tabular-nums">
   {% if cycles %}

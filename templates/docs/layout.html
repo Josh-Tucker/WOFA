@@ -1,0 +1,65 @@
+{% extends "base.html" %}
+{% block title %}{{ title }} | WOFA Documentation{% endblock %}
+
+{% block head %}
+<link id="hljs-theme" rel="stylesheet" href="">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/languages/powershell.min.js"></script>
+<script>
+  (function () {
+    var DARK  = 'https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css';
+    var LIGHT = 'https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-light.min.css';
+    var el = document.getElementById('hljs-theme');
+
+    function applyTheme() {
+      el.href = document.documentElement.getAttribute('data-theme') === 'cupcake' ? LIGHT : DARK;
+    }
+
+    applyTheme();
+    new MutationObserver(applyTheme).observe(document.documentElement, {
+      attributes: true, attributeFilter: ['data-theme']
+    });
+
+    document.addEventListener('DOMContentLoaded', function () { window.hljs?.highlightAll(); });
+  })();
+</script>
+<style>
+  .docs-nav a { display: block; padding: .32rem .75rem; color: var(--secondary-text); border-left: 2px solid transparent; }
+  .docs-nav a:hover, .docs-nav a[aria-current] { color: var(--focus); }
+  .docs-nav a[aria-current] { border-color: currentColor; font-weight: 600; }
+  .docs-article { overflow-wrap: anywhere; }
+  .docs-article pre { overflow: auto; border-radius: .5rem; font-size: .8rem; line-height: 1.6; }
+  .docs-article pre code { display: block; padding: 1rem; }
+  .docs-article pre code:not(.hljs) { background: oklch(var(--b2)); }
+  .docs-article .table { min-width: 36rem; overflow-wrap: normal; }
+  .docs-article .table td:first-child { overflow-wrap: anywhere; max-width: 14rem; }
+</style>
+{% endblock %}
+
+{% macro navigation() %}
+<nav aria-label="Documentation" class="docs-nav text-sm">
+  {% for group, pages in sections.items() %}
+  <h2 class="mb-1 px-3 text-xs uppercase tracking-wider font-semibold text-base-content/50 {% if not loop.first %}mt-5{% endif %}">{{ group }}</h2>
+  {% for key, name in pages.items() %}
+  <a href="{{ 'docs' if key == 'start' else 'docs-' ~ key }}.html" {% if key == page %}aria-current="page"{% endif %}>{{ name }}</a>
+  {% endfor %}
+  {% if loop.first %}<a href="feeds.html">Feed directory ↗</a>{% endif %}
+  {% endfor %}
+</nav>
+{% endmacro %}
+
+{% block content %}
+<div class="md:grid md:grid-cols-[12rem_minmax(0,1fr)] gap-8">
+  <aside class="hidden md:block sticky top-6 self-start max-h-[90vh] overflow-auto border-r border-base-300">
+    {{ navigation() }}
+  </aside>
+  <details class="md:hidden mb-6 border-b border-base-300 pb-3">
+    <summary class="cursor-pointer text-sm font-semibold">Documentation menu</summary>
+    <div class="pt-4">{{ navigation() }}</div>
+  </details>
+  <article class="docs-article min-w-0">
+    <h1 class="text-2xl sm:text-3xl font-bold tracking-tight mb-5">{{ title }}</h1>
+    {% block article %}{% endblock %}
+  </article>
+</div>
+{% endblock %}

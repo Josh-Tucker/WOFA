@@ -1,0 +1,25 @@
+{% extends "docs/layout.html" %}
+{% block article %}
+    <div class="flex flex-col gap-4">
+      <div>
+        <p class="text-sm text-base-content/60 mb-2">Get the latest build number for Windows 11 24H2:</p>
+        <pre><code class="language-bash">curl -s {{ site_url }}/v1/windows_data_feed.json \
+  | jq '.OSVersions[] | select(.OSVersion == "Windows 11 24H2") | .Latest.ProductVersion'</code></pre>
+      </div>
+      <div>
+        <p class="text-sm text-base-content/60 mb-2">List all actively exploited CVEs across every tracked version:</p>
+        <pre><code class="language-bash">curl -s {{ site_url }}/v1/windows_data_feed.json \
+  | jq '[.OSVersions[].SecurityReleases[].ActivelyExploitedCVEs[]] | unique | sort[]'</code></pre>
+      </div>
+      <div>
+        <p class="text-sm text-base-content/60 mb-2">Check the last run and feed hash:</p>
+        <pre><code class="language-bash">curl -s {{ site_url }}/metadata.json | jq '{LastCheck, UpdateHash}'</code></pre>
+      </div>
+      <div>
+        <p class="text-sm text-base-content/60 mb-2">Look up a specific CVE across all versions:</p>
+        <pre><code class="language-bash">CVE="CVE-2025-21333"
+curl -s {{ site_url }}/v1/cve_index.json \
+  | jq --arg cve "$CVE" '.[$cve] | {severity, cvss_score, in_kev, affected: [.affected[].os]}'</code></pre>
+      </div>
+    </div>
+{% endblock %}

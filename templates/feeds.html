@@ -1,0 +1,87 @@
+{% extends "base.html" %}
+{% block title %}Feed directory | WOFA{% endblock %}
+{% block content %}
+<h1 class="text-2xl sm:text-3xl font-bold tracking-tight mb-2">Feed directory</h1>
+<p class="text-base-content/70">Choose an OS, version and update type to get the JSON and RSS URLs.</p>
+<form id="picker" data-base="{{ site_url.rstrip('/') }}/" hidden class="mt-8">
+  <div class="grid md:grid-cols-3 gap-4">
+    <label class="text-sm font-medium">Operating system
+      <select name="family" class="select select-bordered block w-full mt-2">
+        <option value="">All Windows versions</option>
+        {% for family in feed_groups %}
+        <option value="{{ slug(family) }}">{{ family }}</option>
+        {% endfor %}
+      </select>
+    </label>
+    <label class="text-sm font-medium">Version
+      <select name="version" class="select select-bordered block w-full mt-2" disabled>
+        <option value="">All versions</option>
+      </select>
+    </label>
+    <label class="text-sm font-medium">Update type
+      <select name="kind" class="select select-bordered block w-full mt-2">
+        <option value="">All updates</option>
+        <option value="kev">CISA KEV</option>
+        <option value="oob">Out-of-band updates</option>
+      </select>
+    </label>
+  </div>
+  <p id="kev-note" hidden class="text-sm text-base-content/70 mt-4">Releases that fix at least one vulnerability in the CISA Known Exploited Vulnerabilities catalog. JSON keeps all CVEs for each patch. Check <code>in_kev</code> for individual matches.</p>
+  <p id="oob-note" hidden class="text-sm text-base-content/70 mt-4">Releases outside the regular patch schedule, including non-security fixes and releases with no mapped CVEs.</p>
+</form>
+
+<div class="mt-8 border-t border-base-300" aria-live="polite">
+  {% for format, path, description in [
+    ('JSON', 'v1/windows_data_feed.json', 'Full release history for the selected versions'),
+    ('RSS', 'windows_release_feed.rss', 'Latest security release per version')
+  ] %}
+  <section data-format="{{ format|lower }}" class="py-5 border-b border-base-300">
+    <div class="flex items-center gap-3">
+      <h2 class="font-semibold text-lg">{{ format }} feed</h2>
+      <a href="docs-{{ 'api' if format == 'JSON' else 'rss' }}.html" class="link text-sm text-base-content/70">Reference</a>
+      <button type="button" class="btn btn-ghost btn-sm ml-auto" hidden
+              data-feed-url="{{ site_url.rstrip('/') }}/{{ path }}" aria-label="Copy {{ format }} feed URL"><span>Copy URL</span></button>
+    </div>
+    <a href="{{ path }}" class="feed-link inline-block font-mono text-xs sm:text-sm text-info underline underline-offset-4 [overflow-wrap:anywhere] my-2">{{ site_url.rstrip('/') }}/{{ path }}</a>
+    <p class="text-sm text-base-content/70">{{ description }}</p>
+  </section>
+  {% endfor %}
+</div>
+
+<details id="directory" class="mt-7 scroll-mt-4">
+  <summary class="cursor-pointer font-medium">Browse all feeds</summary>
+  <div class="mt-4 overflow-auto">
+    <table class="table table-sm">
+      <thead><tr><th>Version</th><th>All updates</th><th>CISA KEV</th><th>Out of band</th></tr></thead>
+      <tbody>
+        {% macro row(label, path, family='', version='') %}
+        <tr data-path="{{ path }}" data-family="{{ family }}" data-version="{{ version }}">
+          <th scope="row">{{ label }}</th>
+          {% for suffix in ['', 'kev', 'oob'] %}
+          {% set target = path ~ ('/' if path and suffix else '') ~ suffix %}
+          <td class="whitespace-nowrap">
+            <a class="link" href="{{ 'v1/' ~ target ~ '.json' if target else 'v1/windows_data_feed.json' }}">JSON</a>
+            <a class="link ml-2" href="{{ 'v1/' ~ target ~ '.rss' if target else 'windows_release_feed.rss' }}">RSS</a>
+          </td>
+          {% endfor %}
+        </tr>
+        {% endmacro %}
+        {{ row('All Windows versions', '') }}
+        {% for family, versions in feed_groups.items() %}
+        {{ row(family, slug(family)) }}
+        {% for entry in versions %}
+        {{ row(entry.OSVersion, entry.feed_path, slug(family), entry.VersionLabel) }}
+        {% endfor %}
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</details>
+<div class="mt-8 text-sm text-base-content/70">
+  <a class="link" href="v1/cve_index.json">CVE index</a> ·
+  <a class="link" href="metadata.json">Metadata</a> ·
+  <a class="link" href="docs-api.html#schema">Feed schema</a>
+</div>
+<script src="feeds.js"></script>
+<script src="copy-feed.js"></script>
+{% endblock %}

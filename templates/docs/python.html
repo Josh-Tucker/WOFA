@@ -1,0 +1,63 @@
+{% extends "docs/layout.html" %}
+{% block article %}
+    <div class="flex flex-col gap-4">
+      <div>
+        <p class="text-sm text-base-content/60 mb-2">Fetch the feed and print exploited CVEs per OS version:</p>
+        <pre><code class="language-python">import requests
+
+FEED_URL = "{{ site_url }}/v1/windows_data_feed.json"
+
+feed = requests.get(FEED_URL, timeout=30).json()
+
+for os_entry in feed["OSVersions"]:
+    latest = os_entry["Latest"]
+    exploited = latest.get("ActivelyExploitedCVEs", [])
+    print(f"{os_entry['OSVersion']}: {len(exploited)} exploited CVEs")
+    for cve in exploited:
+        print(f"  {cve}")</code></pre>
+      </div>
+      <div>
+        <p class="text-sm text-base-content/60 mb-2">Detect feed changes by polling the metadata hash:</p>
+        <pre><code class="language-python">import requests, time
+
+METADATA_URL = "{{ site_url }}/metadata.json"
+
+FEED_URL = "{{ site_url }}/v1/windows_data_feed.json"
+etag = last_hash = None
+
+while True:
+    headers = {"If-None-Match": etag} if etag else {}
+    response = requests.get(METADATA_URL, headers=headers, timeout=10)
+    response.raise_for_status()
+    if response.status_code != 304:
+        if response.json()["UpdateHash"] != last_hash:
+            download = requests.get(FEED_URL, timeout=60)
+            download.raise_for_status()
+            feed = download.json()
+            # Process the feed before saving its hash.
+            print(f"Feed updated! New hash: {feed['UpdateHash'][:12]}")
+            last_hash = feed["UpdateHash"]
+        etag = response.headers.get("ETag")
+    time.sleep(3600)</code></pre>
+      </div>
+      <div>
+        <p class="text-sm text-base-content/60 mb-2">Search the CVE index for CISA KEV entries:</p>
+        <pre><code class="language-python">import requests
+
+INDEX_URL = "{{ site_url }}/v1/cve_index.json"
+
+index = requests.get(INDEX_URL, timeout=30).json()
+
+kev_cves = {
+    cve_id: data
+    for cve_id, data in index.items()
+    if data.get("in_kev")
+}
+
+print(f"CISA KEV CVEs in current feed: {len(kev_cves)}")
+for cve_id, data in sorted(kev_cves.items()):
+    versions = [a["os"] for a in data["affected"]]
+    print(f"  {cve_id} ({data['severity']}) — {', '.join(set(versions))}")</code></pre>
+      </div>
+    </div>
+{% endblock %}

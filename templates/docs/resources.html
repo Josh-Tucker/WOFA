@@ -1,0 +1,107 @@
+{% extends "docs/layout.html" %}
+{% block article %}
+
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+
+    <div class="card bg-base-200 border border-base-300">
+      <div class="card-body p-5 gap-3">
+        <h3 class="font-semibold text-sm">Microsoft Official</h3>
+        <ul class="flex flex-col gap-2 text-sm">
+          <li>
+            <a href="https://msrc.microsoft.com/update-guide" target="_blank" rel="noopener" class="link link-hover font-medium">Microsoft Security Update Guide</a>
+            <p class="text-xs text-base-content/50 mt-0.5">Authoritative source for all Microsoft security advisories and KB articles</p>
+          </li>
+          <li>
+            <a href="https://api.msrc.microsoft.com/cvrf/v3.0/" target="_blank" rel="noopener" class="link link-hover font-medium">MSRC CVRF API</a>
+            <p class="text-xs text-base-content/50 mt-0.5">Public API used to source WOFA data — monthly security update documents in CVRF format</p>
+          </li>
+          <li>
+            <a href="https://learn.microsoft.com/en-us/windows/release-health/windows11-release-information" target="_blank" rel="noopener" class="link link-hover font-medium">Windows 11 Release Health</a>
+            <p class="text-xs text-base-content/50 mt-0.5">Official release history and known issues for Windows 11</p>
+          </li>
+          <li>
+            <a href="https://learn.microsoft.com/en-us/windows/release-health/windows-server-release-info" target="_blank" rel="noopener" class="link link-hover font-medium">Windows Server Release Health</a>
+            <p class="text-xs text-base-content/50 mt-0.5">Official release history and known issues for Windows Server editions</p>
+          </li>
+          <li>
+            <a href="https://www.catalog.update.microsoft.com" target="_blank" rel="noopener" class="link link-hover font-medium">Microsoft Update Catalog</a>
+            <p class="text-xs text-base-content/50 mt-0.5">Download individual updates and get supersedence information</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card bg-base-200 border border-base-300">
+      <div class="card-body p-5 gap-3">
+        <h3 class="font-semibold text-sm">Security Intelligence</h3>
+        <ul class="flex flex-col gap-2 text-sm">
+          <li>
+            <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener" class="link link-hover font-medium">CISA Known Exploited Vulnerabilities</a>
+            <p class="text-xs text-base-content/50 mt-0.5">Authoritative catalog of CVEs confirmed exploited in the wild — highest patching priority</p>
+          </li>
+          <li>
+            <a href="https://nvd.nist.gov/" target="_blank" rel="noopener" class="link link-hover font-medium">NIST National Vulnerability Database</a>
+            <p class="text-xs text-base-content/50 mt-0.5">CVSS scores, CWE classifications, and detailed technical analysis per CVE</p>
+          </li>
+          <li>
+            <a href="https://www.cve.org/" target="_blank" rel="noopener" class="link link-hover font-medium">CVE.org</a>
+            <p class="text-xs text-base-content/50 mt-0.5">The official CVE Program — authoritative CVE IDs and descriptions</p>
+          </li>
+          <li>
+            <a href="https://msrc.microsoft.com/blog/" target="_blank" rel="noopener" class="link link-hover font-medium">MSRC Blog</a>
+            <p class="text-xs text-base-content/50 mt-0.5">In-depth technical write-ups on critical vulnerabilities from Microsoft's security team</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card bg-base-200 border border-base-300">
+      <div class="card-body p-5 gap-3">
+        <h3 class="font-semibold text-sm">Patch Management &amp; Deployment</h3>
+        <ul class="flex flex-col gap-2 text-sm">
+          <li>
+            <a href="https://learn.microsoft.com/en-us/windows/deployment/update/waas-manage-updates-wufb" target="_blank" rel="noopener" class="link link-hover font-medium">Windows Update for Business</a>
+            <p class="text-xs text-base-content/50 mt-0.5">Microsoft's built-in policy-based update management for enterprise</p>
+          </li>
+          <li>
+            <a href="https://learn.microsoft.com/en-us/mem/intune/protect/windows-update-for-business-configure" target="_blank" rel="noopener" class="link link-hover font-medium">Intune Windows Update Policies</a>
+            <p class="text-xs text-base-content/50 mt-0.5">Configure update rings and deferral policies via Microsoft Intune</p>
+          </li>
+          <li>
+            <a href="https://learn.microsoft.com/en-us/windows-server/administration/windows-server-update-services/get-started/windows-server-update-services-wsus" target="_blank" rel="noopener" class="link link-hover font-medium">Windows Server Update Services (WSUS)</a>
+            <p class="text-xs text-base-content/50 mt-0.5">On-premises update distribution and approval management</p>
+          </li>
+          <li>
+            <a href="https://www.pdq.com/pdq-deploy/" target="_blank" rel="noopener" class="link link-hover font-medium">PDQ Deploy</a>
+            <p class="text-xs text-base-content/50 mt-0.5">Third-party tool for silent software and patch deployment across Windows endpoints</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card bg-base-200 border border-base-300">
+      <div class="card-body p-5 gap-3">
+        <h3 class="font-semibold text-sm">Understanding Windows Updates</h3>
+        <ul class="flex flex-col gap-2 text-sm">
+          <li>
+            <a href="https://learn.microsoft.com/en-us/windows/deployment/update/waas-overview" target="_blank" rel="noopener" class="link link-hover font-medium">Windows as a Service overview</a>
+            <p class="text-xs text-base-content/50 mt-0.5">Microsoft's servicing model — quality updates, feature updates, and servicing channels explained</p>
+          </li>
+          <li>
+            <a href="https://learn.microsoft.com/en-us/windows/deployment/update/quality-updates-overview" target="_blank" rel="noopener" class="link link-hover font-medium">Quality Update overview</a>
+            <p class="text-xs text-base-content/50 mt-0.5">How cumulative updates work, what "B", "C", "D" week releases mean, and preview vs. stable</p>
+          </li>
+          <li>
+            <a href="https://learn.microsoft.com/en-us/windows/deployment/update/waas-servicing-channels-windows-10-updates" target="_blank" rel="noopener" class="link link-hover font-medium">Servicing Channels</a>
+            <p class="text-xs text-base-content/50 mt-0.5">General Availability, Long-Term Servicing Channel (LTSC), and Windows Insider explained</p>
+          </li>
+          <li>
+            <a href="https://techcommunity.microsoft.com/category/windows-it-pro/blog/windows-it-pro-blog" target="_blank" rel="noopener" class="link link-hover font-medium">Windows IT Pro Blog</a>
+            <p class="text-xs text-base-content/50 mt-0.5">Patch Tuesday announcements, deployment guidance, and known issue tracking</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+{% endblock %}

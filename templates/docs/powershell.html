@@ -1,0 +1,53 @@
+{% extends "docs/layout.html" %}
+{% block article %}
+    <div class="flex flex-col gap-4">
+      <div>
+        <p class="text-sm text-base-content/60 mb-2">Get the latest build number for all tracked versions:</p>
+        <pre><code class="language-powershell">$feed = Invoke-RestMethod "{{ site_url }}/v1/windows_data_feed.json"
+
+$feed.OSVersions | Select-Object OSVersion, @{
+    Name = "LatestBuild"; Expression = { $_.Latest.ProductVersion }
+}, @{
+    Name = "ReleaseDate"; Expression = { $_.Latest.ReleaseDate }
+} | Format-Table -AutoSize</code></pre>
+      </div>
+      <div>
+        <p class="text-sm text-base-content/60 mb-2">Find all actively exploited CVEs and output a report:</p>
+        <pre><code class="language-powershell">$feed = Invoke-RestMethod "{{ site_url }}/v1/windows_data_feed.json"
+
+$feed.OSVersions | ForEach-Object {
+    $os = $_.OSVersion
+    $_.SecurityReleases | ForEach-Object {
+        $rel = $_
+        $rel.ActivelyExploitedCVEs | ForEach-Object {
+            [PSCustomObject]@{
+                OSVersion   = $os
+                CVE         = $_
+                KB          = $rel.UpdateName
+                ReleaseDate = $rel.ReleaseDate
+            }
+        }
+    }
+} | Sort-Object CVE -Unique | Format-Table -AutoSize</code></pre>
+      </div>
+      <div>
+        <p class="text-sm text-base-content/60 mb-2">Check if a specific CVE affects any tracked version:</p>
+        <pre><code class="language-powershell">$cveId = "CVE-2025-21333"
+$index = Invoke-RestMethod "{{ site_url }}/v1/cve_index.json"
+
+$entry = $index.$cveId
+if ($entry) {
+    Write-Host "$cveId found:" -ForegroundColor Yellow
+    Write-Host "  Severity : $($entry.severity)"
+    Write-Host "  CVSS     : $($entry.cvss_score)"
+    Write-Host "  CISA KEV : $($entry.in_kev)"
+    Write-Host "  Affected :"
+    $entry.affected | ForEach-Object {
+        Write-Host "    $($_.os) — KB$($_.kb) ($($_.release_date))"
+    }
+} else {
+    Write-Host "$cveId not found in current feed." -ForegroundColor Green
+}</code></pre>
+      </div>
+    </div>
+{% endblock %}
