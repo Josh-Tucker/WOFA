@@ -7,17 +7,17 @@
   <p class="text-base-content/60 text-sm max-w-2xl">Search for a CVE to see which Windows versions and security releases are affected.</p>
 </div>
 
-<div x-data="cveSearch()" x-init="init()">
+<div x-data="cveSearch()">
 
   <div class="flex gap-2 mb-4">
     <input type="text"
            x-model="query"
            @input.debounce.150ms="search()"
-           @keydown.escape="query = ''; results = []"
+           @keydown.escape="query = ''; search()"
            placeholder="CVE ID, e.g. CVE-2025-21333 or 21333"
            class="input input-bordered flex-1 font-mono"
            autofocus>
-    <button class="btn btn-ghost" @click="query = ''; results = []; pushState()" x-show="query">Clear</button>
+    <button class="btn btn-ghost" @click="query = ''; search()" x-show="query">Clear</button>
   </div>
 
   <div class="flex items-center gap-5 mb-6 text-sm flex-wrap">
@@ -28,6 +28,11 @@
     <span class="text-base-content/40 text-xs" x-show="query && !loading">
       <span x-text="results.length"></span> result<span x-show="results.length !== 1">s</span>
     </span>
+    <div class="flex items-center gap-2" x-show="results.length > pageSize">
+      <button class="btn btn-sm" :disabled="page === 0" @click="page--">Previous</button>
+      <span x-text="(page + 1) + ' / ' + Math.ceil(results.length / pageSize)"></span>
+      <button class="btn btn-sm" :disabled="(page + 1) * pageSize >= results.length" @click="page++">Next</button>
+    </div>
     <span class="loading loading-spinner loading-xs text-base-content/40" x-show="loading"></span>
   </div>
 
@@ -44,7 +49,7 @@
 
   <!-- results -->
   <div class="flex flex-col gap-3">
-    <template x-for="cve in results" :key="cve.id">
+    <template x-for="cve in pageResults" :key="cve.id">
       <div class="card bg-base-200 border border-base-300">
         <div class="card-body p-5 gap-3">
 
@@ -123,6 +128,12 @@ document.addEventListener('alpine:init', () => {
     loading: true,
     index: {},
     results: [],
+    page: 0,
+    pageSize: 25,
+    get pageResults() {
+      const start = this.page * this.pageSize;
+      return this.results.slice(start, start + this.pageSize);
+    },
     trackTimer: null,
     trackedQuery: '',
 
@@ -156,6 +167,7 @@ document.addEventListener('alpine:init', () => {
       const q = this.query.trim().toUpperCase();
       this.pushState();
       this.trackSearch(q);
+      this.page = 0;
       if (!q) { this.results = []; return; }
 
       this.results = Object.entries(this.index)
