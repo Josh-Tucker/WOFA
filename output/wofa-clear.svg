@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="WOFA">
+  <defs>
+    <filter id="bloom" x="-50%" y="-50%" width="200%" height="200%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="72"/>
+    </filter>
+    <g id="mark" font-family="ui-sans-serif, system-ui, sans-serif" font-size="340" font-weight="700" text-anchor="middle">
+      <text x="350" y="470" fill="#F25022">W</text>
+      <text x="674" y="470" fill="#7FBA00">O</text>
+      <text x="343" y="798" fill="#00A4EF">F</text>
+      <text x="674" y="798" fill="#FFB900">A</text>
+    </g>
+  </defs>
+  <use href="#mark" filter="url(#bloom)" opacity=".65"/>
+  <use href="#mark"/>
+</svg>

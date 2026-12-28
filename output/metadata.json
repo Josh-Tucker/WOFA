@@ -1,8 +1,8 @@
 {
-  "UpdateHash": "e1ab65bad54860aaff7f85440f6b52ab88bb924d1a9aab635577c90a3f3276cc",
-  "LastCheck": "2026-12-27T13:45:41.222553+00:00",
+  "UpdateHash": "80e99fcf46ae8fcaafd9dbd4c47390521b31e24ecda83e99ada8a1eb1665b433",
+  "LastCheck": "2026-12-28T07:07:12.939727+00:00",
   "OSVersionsTracked": 14,
-  "TotalSecurityReleases": 277,
-  "TotalCVEsTracked": 48496,
-  "TotalActivelyExploited": 188
+  "TotalSecurityReleases": 236,
+  "TotalCVEsTracked": 47879,
+  "TotalActivelyExploited": 180
 }
