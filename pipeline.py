@@ -41,10 +41,10 @@ def main() -> None:
     feed_hash = feed["UpdateHash"]
     write_json(OUTPUT / "v1" / "windows_data_feed.json", feed)
 
-    for path, label, entries in api.scoped_feeds(feed):
+    for path, label, entries, alert in api.filtered_feeds(feed):
         subset = api.stamp_feed({**data, "OSVersions": entries}, timestamp)
         write_json(OUTPUT / "v1" / f"{path}.json", subset, schema="windows_data_feed")
-        rss.write_rss(OUTPUT / "v1" / f"{path}.rss", subset, label=label)
+        rss.write_rss(OUTPUT / "v1" / f"{path}.rss", subset, label=label, alert=alert)
 
     # Metadata summary
     total_cves = sum(

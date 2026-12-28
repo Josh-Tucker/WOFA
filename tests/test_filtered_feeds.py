@@ -106,3 +106,67 @@ class FilteredFeedTests(TestCase):
         self.build()
         changed = [path for path in paths if self.read(path)["UpdateHash"] != before[path]]
         self.assertEqual(changed, paths[:3])
+
+    def items(self, path):
+        return ElementTree.parse(self.output / "v1" / f"{path}.rss").findall("channel/item")
+
+    def test_kev_filters_releases_without_losing_other_cves(self):
+        version = self.entries[0]
+        newest, older = version["SecurityReleases"]
+        for release in (newest, older):
+            release["CVEs"] = {
+                "CVE-2026-1234": {
+                    "in_kev": False,
+                    "actively_exploited": True,
+                    "cvss_score": None,
+                    "severity": None,
+                    "nist_url": "https://example.org/1234",
+                }
+            }
+            release["ActivelyExploitedCVEs"] = ["CVE-2026-1234"]
+            release["UniqueCVEsCount"] = 1
+        older["CVEs"]["CVE-2026-2345"] = {
+            **older["CVEs"]["CVE-2026-1234"],
+            "in_kev": True,
+            "nist_url": "https://example.org/2345",
+        }
+        older["ActivelyExploitedCVEs"].append("CVE-2026-2345")
+        older["UniqueCVEsCount"] = 2
+        self.build()
+        for path in ("kev", "windows-11/kev", "windows-11/24h2/kev"):
+            (match,) = self.read(path)["OSVersions"]
+            self.assertEqual(match["SecurityReleases"], [older])
+            self.assertEqual(match["Latest"]["ReleaseDate"], older["ReleaseDate"])
+            self.assertEqual(match["Latest"]["UniqueCVEsCount"], 2)
+            (item,) = self.items(path)
+            self.assertIn("CVE-2026-2345", item.findtext("description"))
+            self.assertNotIn("CVE-2026-1234", item.findtext("description"))
+        self.assertEqual(self.read("windows-10/kev")["OSVersions"], [])
+        self.assertEqual(self.items("windows-10/kev"), [])
+        self.assertEqual(self.read("windows_data_feed")["OSVersions"][0], version)
+
+    def test_oob_keeps_multiple_releases_without_cves_and_excludes_previews(self):
+        version = self.entries[0]
+        latest = version["SecurityReleases"][0]
+        extra = {**latest, "ReleaseDate": "2026-01-02", "SecurityInfo": "https://example.org/other"}
+        version["SecurityReleases"].append(extra)
+        version["NonSecurityReleases"] = [
+            {
+                "ReleaseDate": "2026-01-27",
+                "UpdateType": "D",
+                "ProductVersion": "26100.1235",
+                "KB": "9999999",
+                "SecurityInfo": None,
+            }
+        ]
+        self.build()
+        path = "windows-11/24h2/oob"
+        (match,) = self.read(path)["OSVersions"]
+        self.assertEqual(match["SecurityReleases"], [latest, extra])
+        self.assertEqual(match["NonSecurityReleases"], [])
+        self.assertEqual(
+            [i.findtext("link") for i in self.items(path)],
+            [latest["SecurityInfo"], extra["SecurityInfo"]],
+        )
+        self.assertEqual(len(self.items("oob")), 5)
+        self.assertEqual(self.read("windows-11/24h2")["OSVersions"], [version])

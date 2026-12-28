@@ -111,23 +111,49 @@
     <a class="link" href="windows_data_feed.schema.json">same schema</a> as the full feed.
     Each selection has its own UpdateHash. RSS includes the latest security release per version.
   </p>
-  {% macro feed_row(name, path) %}
+  {% macro feed_row(name, path, category='') %}
+  {% set label = name ~ (' · ' ~ category if category else '') %}
   <div class="flex items-center gap-4 py-2 border-b border-base-300">
     <span class="mr-auto">{{ name }}</span>
-    <a class="link underline-offset-4" href="v1/{{ path }}.json" aria-label="{{ name }} JSON feed">JSON</a>
-    <a class="link underline-offset-4" href="v1/{{ path }}.rss" aria-label="{{ name }} RSS feed">RSS</a>
+    <a class="link underline-offset-4" href="v1/{{ path }}.json" aria-label="{{ label }} JSON feed">JSON</a>
+    <a class="link underline-offset-4" href="v1/{{ path }}.rss" aria-label="{{ label }} RSS feed">RSS</a>
   </div>
   {% endmacro %}
+  {% macro feed_grid(suffix='', category='') %}
   <div class="grid gap-6 md:grid-cols-3 text-sm">
     {% for family, versions in feed_groups.items() %}
     <div>
-      <div class="font-semibold">{{ feed_row(family, slug(family)) }}</div>
+      <div class="font-semibold">{{ feed_row(family, slug(family) ~ suffix, category) }}</div>
       {% for version in versions %}
-      {{ feed_row(version.OSVersion, version.feed_path) }}
+      {{ feed_row(version.OSVersion, version.feed_path ~ suffix, category) }}
       {% endfor %}
     </div>
     {% endfor %}
   </div>
+  {% endmacro %}
+  {{ feed_grid() }}
+</section>
+
+<section class="mb-12">
+  <h2 id="alerts" class="text-lg font-semibold mb-4 pb-2 border-b border-base-300">Release alerts</h2>
+  <p class="text-sm text-base-content/70 max-w-3xl mb-4">
+    JSON and RSS include all matching releases in the tracked history, newest first per version.
+    In JSON, <code>Latest</code> is the newest match. Versions without matches are omitted.
+    RSS dates are patch release dates.
+  </p>
+  {% for key, title, description in [
+    ('kev', 'CISA KEV', 'Releases that fix at least one vulnerability in the CISA Known Exploited Vulnerabilities catalog. JSON keeps all CVEs for each patch. Check in_kev for individual matches.'),
+    ('oob', 'Out-of-band updates', 'Releases outside the regular patch schedule, including non-security fixes and releases with no mapped CVEs.')
+  ] %}
+  <div id="{{ key }}" class="mb-4 text-sm">
+    <div class="font-semibold">{{ feed_row(title ~ ' · All Windows versions', key) }}</div>
+    <p class="text-base-content/70 mt-2 max-w-3xl">{{ description }}</p>
+    <details class="mt-2">
+      <summary class="cursor-pointer font-medium">{{ title }} by OS and version</summary>
+      {{ feed_grid('/' ~ key, title) }}
+    </details>
+  </div>
+  {% endfor %}
 </section>
 
 <section class="mb-12">

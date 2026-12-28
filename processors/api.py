@@ -34,6 +34,37 @@ def scoped_feeds(feed: dict):
             yield version_path(entry), entry["OSVersion"], [entry]
 
 
+def _has_kev(release: dict) -> bool:
+    return any(cve["in_kev"] for cve in release["CVEs"].values())
+
+
+def _is_oob(release: dict) -> bool:
+    # Only B-week and OOB records enter SecurityReleases.
+    return release["PatchTuesdayRelease"] is False
+
+
+def _matching_versions(entries, matches):
+    for entry in entries:
+        releases = [r for r in entry["SecurityReleases"] if matches(r)]
+        if releases:
+            yield {
+                **entry,
+                "Latest": {key: releases[0][key] for key in entry["Latest"]},
+                "SecurityReleases": releases,
+                "NonSecurityReleases": [],
+            }
+
+
+def filtered_feeds(feed: dict):
+    scopes = list(scoped_feeds(feed))
+    for path, label, entries in scopes:
+        yield path, label, entries, ""
+    for key, matches in (("kev", _has_kev), ("oob", _is_oob)):
+        for path, label, entries in [("", "All Windows versions", feed["OSVersions"]), *scopes]:
+            target = f"{path}/{key}" if path else key
+            yield target, label, list(_matching_versions(entries, matches)), key
+
+
 def stamp_feed(data: dict, timestamp: str) -> dict:
     canonical = json.dumps(data, sort_keys=True, ensure_ascii=False)
     return {

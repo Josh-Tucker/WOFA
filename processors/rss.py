@@ -1,8 +1,7 @@
 """
 RSS feed generator.
 
-Produces an RSS 2.0 feed from the WOFA feed data, with one entry
-per OS version's latest release. Uses feedgen.
+Produces an RSS 2.0 feed from the WOFA feed data. Alert feeds include all matches.
 """
 
 import contextlib
@@ -26,9 +25,9 @@ FEED_DESCRIPTION = (
 )
 
 
-def write_rss(path: Path, feed: dict, *, label: str = "") -> None:
+def write_rss(path: Path, feed: dict, *, label: str = "", alert: str = "") -> None:
     """Preserve lastBuildDate and HTTP validators across unchanged builds."""
-    content = generate_rss(feed, label=label).encode("utf-8")
+    content = generate_rss(feed, label=label, alert=alert).encode("utf-8")
     if path.exists():
         date_tag = re.compile(rb"<lastBuildDate>[^<]*</lastBuildDate>")
         if date_tag.sub(b"", path.read_bytes(), count=1) == date_tag.sub(b"", content, count=1):
@@ -37,14 +36,16 @@ def write_rss(path: Path, feed: dict, *, label: str = "") -> None:
     logger.info("Written %s", path)
 
 
-def generate_rss(feed: dict, *, label: str = "") -> str:
-    """
-    Generate an RSS feed string from a feed dict.
-    Each OS version's latest security release becomes one RSS entry.
-    """
+def generate_rss(feed: dict, *, label: str = "", alert: str = "") -> str:
+    """Keep the original latest-only feeds and include every match for alerts."""
     fg = FeedGenerator()
     link = FEED_LINK
-    if label:
+    title = f"WOFA — {label} security updates" if label else FEED_TITLE
+    if alert:
+        category = {"kev": "CISA KEV", "oob": "Out-of-band updates"}[alert]
+        title = f"WOFA — {category} — {label}"
+        link = f"{config.SITE_URL.rstrip('/')}/resources.html#{alert}"
+    elif label:
         page = (
             f"{slug(label)}.html"
             if any(entry["OSVersion"] == label for entry in feed["OSVersions"])
@@ -52,27 +53,29 @@ def generate_rss(feed: dict, *, label: str = "") -> str:
         )
         link = f"{config.SITE_URL.rstrip('/')}/{page}"
     fg.id(link)
-    fg.title(f"WOFA — {label} security updates" if label else FEED_TITLE)
+    fg.title(title)
     fg.link(href=link, rel="alternate")
-    fg.description(FEED_DESCRIPTION)
+    fg.description(title if alert else FEED_DESCRIPTION)
     fg.language("en")
     fg.lastBuildDate(datetime.now(timezone.utc))
 
-    for os_entry in feed.get("OSVersions", []):
-        releases = os_entry.get("SecurityReleases", [])
-        if not releases:
-            continue
+    items = []
+    for entry in feed["OSVersions"]:
+        releases = entry["SecurityReleases"]
+        items.extend((entry, release) for release in (releases if alert else releases[:1]))
+    if alert:
+        items.sort(key=lambda item: item[1]["ReleaseDate"], reverse=True)
 
-        latest = releases[0]
+    for os_entry, release in items:
         is_insider = os_entry.get("IsInsider", False)
-        update_name = latest.get("UpdateName", os_entry["OSVersion"])
+        update_name = release.get("UpdateName", os_entry["OSVersion"])
         if is_insider:
             update_name = f"[Insider Preview] {update_name}"
-        release_date_str = latest.get("ReleaseDate")
-        security_info = latest.get("SecurityInfo", "")
-        exploited = latest.get("ActivelyExploitedCVEs", [])
-        cve_count = latest.get("UniqueCVEsCount", 0)
-        product_version = latest.get("ProductVersion", "")
+        release_date_str = release.get("ReleaseDate")
+        security_info = release.get("SecurityInfo", "")
+        exploited = release.get("ActivelyExploitedCVEs", [])
+        cve_count = release.get("UniqueCVEsCount", 0)
+        product_version = release.get("ProductVersion", "")
 
         # Parse release date
         pub_date = None
@@ -85,7 +88,10 @@ def generate_rss(feed: dict, *, label: str = "") -> str:
         if product_version:
             lines.append(f"<p>Build: {product_version}</p>")
         lines.append(f"<p>CVEs addressed: {cve_count}</p>")
-        if exploited:
+        if alert == "kev":
+            ids = sorted(key for key, cve in release["CVEs"].items() if cve["in_kev"])
+            lines.append(f"<p><strong>CISA KEV ({len(ids)}):</strong> {', '.join(ids)}</p>")
+        elif exploited:
             lines.append(
                 f"<p><strong>Actively exploited CVEs ({len(exploited)}):</strong> "
                 + ", ".join(exploited[:10])
@@ -95,11 +101,13 @@ def generate_rss(feed: dict, *, label: str = "") -> str:
         if security_info:
             lines.append(f'<p><a href="{security_info}">KB article</a></p>')
 
-        fe = fg.add_entry()
+        fe = fg.add_entry(order="append" if alert else "prepend")
         guid = security_info or f"{FEED_LINK}/{update_name}"
         # A single KB can service multiple versions in the same family.
-        fe.id(f"{guid}#{slug(os_entry['OSVersion'])}" if label else guid)
-        fe.title(update_name)
+        if label:
+            guid = f"{guid}#{slug(os_entry['OSVersion'])}"
+        fe.id(f"{guid}/{alert}" if alert else guid)
+        fe.title(f"[CISA KEV] {update_name}" if alert == "kev" else update_name)
         fe.link(href=security_info or link)
         fe.description("".join(lines))
         if pub_date:
