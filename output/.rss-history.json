@@ -1,0 +1,3539 @@
+{
+  "https://support.microsoft.com/help/5073379#windows-server-2025": {
+    "guid": "https://support.microsoft.com/help/5073379",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-20805"
+        ],
+        "published": 1768262393
+      }
+    ],
+    "published": 1768262393
+  },
+  "https://support.microsoft.com/help/5073455#windows-11-23h2": {
+    "guid": "https://support.microsoft.com/help/5073455",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-20805"
+        ],
+        "published": 1768262398
+      }
+    ],
+    "published": 1768262398
+  },
+  "https://support.microsoft.com/help/5073457#windows-server-2022": {
+    "guid": "https://support.microsoft.com/help/5073457",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-20805"
+        ],
+        "published": 1768262392
+      }
+    ],
+    "published": 1768262392
+  },
+  "https://support.microsoft.com/help/5073698#windows-server-2012": {
+    "guid": "https://support.microsoft.com/help/5073698",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-20805"
+        ],
+        "published": 1768262389
+      }
+    ],
+    "published": 1768262389
+  },
+  "https://support.microsoft.com/help/5073722#windows-10-1607": {
+    "guid": "https://support.microsoft.com/help/5073722#windows-10-1607",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-20805"
+        ],
+        "published": 1768262396
+      }
+    ],
+    "published": 1768262396
+  },
+  "https://support.microsoft.com/help/5073722#windows-server-2016": {
+    "guid": "https://support.microsoft.com/help/5073722#windows-server-2016",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-20805"
+        ],
+        "published": 1768262390
+      }
+    ],
+    "published": 1768262390
+  },
+  "https://support.microsoft.com/help/5073723#windows-10-1809": {
+    "guid": "https://support.microsoft.com/help/5073723#windows-10-1809",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-20805"
+        ],
+        "published": 1768262397
+      }
+    ],
+    "published": 1768262397
+  },
+  "https://support.microsoft.com/help/5073723#windows-server-2019": {
+    "guid": "https://support.microsoft.com/help/5073723#windows-server-2019",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-20805"
+        ],
+        "published": 1768262391
+      }
+    ],
+    "published": 1768262391
+  },
+  "https://support.microsoft.com/help/5073724#windows-10-21h2": {
+    "guid": "https://support.microsoft.com/help/5073724#windows-10-21h2",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-20805"
+        ],
+        "published": 1768262394
+      }
+    ],
+    "published": 1768262394
+  },
+  "https://support.microsoft.com/help/5073724#windows-10-22h2": {
+    "guid": "https://support.microsoft.com/help/5073724#windows-10-22h2",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-20805"
+        ],
+        "published": 1768262395
+      }
+    ],
+    "published": 1768262395
+  },
+  "https://support.microsoft.com/help/5074109#windows-11-24h2": {
+    "guid": "https://support.microsoft.com/help/5074109#windows-11-24h2",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-20805"
+        ],
+        "published": 1768262399
+      }
+    ],
+    "published": 1768262399
+  },
+  "https://support.microsoft.com/help/5074109#windows-11-25h2": {
+    "guid": "https://support.microsoft.com/help/5074109#windows-11-25h2",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-20805"
+        ],
+        "published": 1768262400
+      }
+    ],
+    "published": 1768262400
+  },
+  "https://support.microsoft.com/help/5075899#windows-server-2025": {
+    "guid": "https://support.microsoft.com/help/5075899",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-21510",
+          "CVE-2026-21513",
+          "CVE-2026-21519",
+          "CVE-2026-21525",
+          "CVE-2026-21533"
+        ],
+        "published": 1770681592
+      }
+    ],
+    "published": 1770681592
+  },
+  "https://support.microsoft.com/help/5075904#windows-10-1809": {
+    "guid": "https://support.microsoft.com/help/5075904#windows-10-1809",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-21510",
+          "CVE-2026-21513",
+          "CVE-2026-21519",
+          "CVE-2026-21525",
+          "CVE-2026-21533"
+        ],
+        "published": 1770681596
+      }
+    ],
+    "published": 1770681596
+  },
+  "https://support.microsoft.com/help/5075904#windows-server-2019": {
+    "guid": "https://support.microsoft.com/help/5075904#windows-server-2019",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-21510",
+          "CVE-2026-21513",
+          "CVE-2026-21519",
+          "CVE-2026-21525",
+          "CVE-2026-21533"
+        ],
+        "published": 1770681590
+      }
+    ],
+    "published": 1770681590
+  },
+  "https://support.microsoft.com/help/5075906#windows-server-2022": {
+    "guid": "https://support.microsoft.com/help/5075906",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-21510",
+          "CVE-2026-21513",
+          "CVE-2026-21519",
+          "CVE-2026-21525",
+          "CVE-2026-21533"
+        ],
+        "published": 1770681591
+      }
+    ],
+    "published": 1770681591
+  },
+  "https://support.microsoft.com/help/5075912#windows-10-21h2": {
+    "guid": "https://support.microsoft.com/help/5075912#windows-10-21h2",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-21510",
+          "CVE-2026-21513",
+          "CVE-2026-21519",
+          "CVE-2026-21525",
+          "CVE-2026-21533"
+        ],
+        "published": 1770681593
+      }
+    ],
+    "published": 1770681593
+  },
+  "https://support.microsoft.com/help/5075912#windows-10-22h2": {
+    "guid": "https://support.microsoft.com/help/5075912#windows-10-22h2",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-21510",
+          "CVE-2026-21513",
+          "CVE-2026-21519",
+          "CVE-2026-21525",
+          "CVE-2026-21533"
+        ],
+        "published": 1770681594
+      }
+    ],
+    "published": 1770681594
+  },
+  "https://support.microsoft.com/help/5075941#windows-11-23h2": {
+    "guid": "https://support.microsoft.com/help/5075941",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-21510",
+          "CVE-2026-21513",
+          "CVE-2026-21519",
+          "CVE-2026-21525",
+          "CVE-2026-21533"
+        ],
+        "published": 1770681597
+      }
+    ],
+    "published": 1770681597
+  },
+  "https://support.microsoft.com/help/5075971#windows-server-2012": {
+    "guid": "https://support.microsoft.com/help/5075971",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-21510",
+          "CVE-2026-21513",
+          "CVE-2026-21525",
+          "CVE-2026-21533"
+        ],
+        "published": 1770681588
+      }
+    ],
+    "published": 1770681588
+  },
+  "https://support.microsoft.com/help/5075999#windows-10-1607": {
+    "guid": "https://support.microsoft.com/help/5075999#windows-10-1607",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-21510",
+          "CVE-2026-21513",
+          "CVE-2026-21519",
+          "CVE-2026-21525",
+          "CVE-2026-21533"
+        ],
+        "published": 1770681595
+      }
+    ],
+    "published": 1770681595
+  },
+  "https://support.microsoft.com/help/5075999#windows-server-2016": {
+    "guid": "https://support.microsoft.com/help/5075999#windows-server-2016",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-21510",
+          "CVE-2026-21513",
+          "CVE-2026-21519",
+          "CVE-2026-21525",
+          "CVE-2026-21533"
+        ],
+        "published": 1770681589
+      }
+    ],
+    "published": 1770681589
+  },
+  "https://support.microsoft.com/help/5077179#windows-11-26h1": {
+    "guid": "https://support.microsoft.com/help/5077179",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-21510",
+          "CVE-2026-21513",
+          "CVE-2026-21519",
+          "CVE-2026-21525",
+          "CVE-2026-21533"
+        ],
+        "published": 1770681600
+      }
+    ],
+    "published": 1770681600
+  },
+  "https://support.microsoft.com/help/5077181#windows-11-24h2": {
+    "guid": "https://support.microsoft.com/help/5077181#windows-11-24h2",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-21510",
+          "CVE-2026-21513",
+          "CVE-2026-21519",
+          "CVE-2026-21525",
+          "CVE-2026-21533"
+        ],
+        "published": 1770681598
+      }
+    ],
+    "published": 1770681598
+  },
+  "https://support.microsoft.com/help/5077181#windows-11-25h2": {
+    "guid": "https://support.microsoft.com/help/5077181#windows-11-25h2",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-21510",
+          "CVE-2026-21513",
+          "CVE-2026-21519",
+          "CVE-2026-21525",
+          "CVE-2026-21533"
+        ],
+        "published": 1770681599
+      }
+    ],
+    "published": 1770681599
+  },
+  "https://support.microsoft.com/help/5077744#windows-11-24h2": {
+    "guid": "https://support.microsoft.com/help/5077744#windows-11-24h2",
+    "kev": [],
+    "published": 1768607999
+  },
+  "https://support.microsoft.com/help/5077744#windows-11-25h2": {
+    "guid": "https://support.microsoft.com/help/5077744#windows-11-25h2",
+    "kev": [],
+    "published": 1768608000
+  },
+  "https://support.microsoft.com/help/5077793#windows-server-2025": {
+    "guid": "https://support.microsoft.com/help/5077793",
+    "kev": [],
+    "published": 1768607994
+  },
+  "https://support.microsoft.com/help/5077795#windows-10-1809": {
+    "guid": "https://support.microsoft.com/help/5077795#windows-10-1809",
+    "kev": [],
+    "published": 1768607997
+  },
+  "https://support.microsoft.com/help/5077795#windows-server-2019": {
+    "guid": "https://support.microsoft.com/help/5077795#windows-server-2019",
+    "kev": [],
+    "published": 1768607992
+  },
+  "https://support.microsoft.com/help/5077796#windows-10-21h2": {
+    "guid": "https://support.microsoft.com/help/5077796#windows-10-21h2",
+    "kev": [],
+    "published": 1768607995
+  },
+  "https://support.microsoft.com/help/5077796#windows-10-22h2": {
+    "guid": "https://support.microsoft.com/help/5077796#windows-10-22h2",
+    "kev": [],
+    "published": 1768607996
+  },
+  "https://support.microsoft.com/help/5077797#windows-11-23h2": {
+    "guid": "https://support.microsoft.com/help/5077797",
+    "kev": [],
+    "published": 1768607998
+  },
+  "https://support.microsoft.com/help/5077800#windows-server-2022": {
+    "guid": "https://support.microsoft.com/help/5077800",
+    "kev": [],
+    "published": 1768607993
+  },
+  "https://support.microsoft.com/help/5078127#windows-11-24h2": {
+    "guid": "https://support.microsoft.com/help/5078127#windows-11-24h2",
+    "kev": [],
+    "published": 1769212799
+  },
+  "https://support.microsoft.com/help/5078127#windows-11-25h2": {
+    "guid": "https://support.microsoft.com/help/5078127#windows-11-25h2",
+    "kev": [],
+    "published": 1769212800
+  },
+  "https://support.microsoft.com/help/5078129#windows-10-21h2": {
+    "guid": "https://support.microsoft.com/help/5078129#windows-10-21h2",
+    "kev": [],
+    "published": 1769212795
+  },
+  "https://support.microsoft.com/help/5078129#windows-10-22h2": {
+    "guid": "https://support.microsoft.com/help/5078129#windows-10-22h2",
+    "kev": [],
+    "published": 1769212796
+  },
+  "https://support.microsoft.com/help/5078131#windows-10-1809": {
+    "guid": "https://support.microsoft.com/help/5078131#windows-10-1809",
+    "kev": [],
+    "published": 1769212797
+  },
+  "https://support.microsoft.com/help/5078131#windows-server-2019": {
+    "guid": "https://support.microsoft.com/help/5078131#windows-server-2019",
+    "kev": [],
+    "published": 1769212792
+  },
+  "https://support.microsoft.com/help/5078132#windows-11-23h2": {
+    "guid": "https://support.microsoft.com/help/5078132",
+    "kev": [],
+    "published": 1769212798
+  },
+  "https://support.microsoft.com/help/5078135#windows-server-2025": {
+    "guid": "https://support.microsoft.com/help/5078135",
+    "kev": [],
+    "published": 1769212794
+  },
+  "https://support.microsoft.com/help/5078136#windows-server-2022": {
+    "guid": "https://support.microsoft.com/help/5078136",
+    "kev": [],
+    "published": 1769212793
+  },
+  "https://support.microsoft.com/help/5078740#windows-server-2025": {
+    "guid": "https://support.microsoft.com/help/5078740",
+    "kev": [],
+    "published": 1773100792
+  },
+  "https://support.microsoft.com/help/5078752#windows-10-1809": {
+    "guid": "https://support.microsoft.com/help/5078752#windows-10-1809",
+    "kev": [],
+    "published": 1773100796
+  },
+  "https://support.microsoft.com/help/5078752#windows-server-2019": {
+    "guid": "https://support.microsoft.com/help/5078752#windows-server-2019",
+    "kev": [],
+    "published": 1773100790
+  },
+  "https://support.microsoft.com/help/5078766#windows-server-2022": {
+    "guid": "https://support.microsoft.com/help/5078766",
+    "kev": [],
+    "published": 1773100791
+  },
+  "https://support.microsoft.com/help/5078775#windows-server-2012": {
+    "guid": "https://support.microsoft.com/help/5078775",
+    "kev": [],
+    "published": 1773100788
+  },
+  "https://support.microsoft.com/help/5078883#windows-11-23h2": {
+    "guid": "https://support.microsoft.com/help/5078883",
+    "kev": [],
+    "published": 1773100797
+  },
+  "https://support.microsoft.com/help/5078885#windows-10-21h2": {
+    "guid": "https://support.microsoft.com/help/5078885#windows-10-21h2",
+    "kev": [],
+    "published": 1773100793
+  },
+  "https://support.microsoft.com/help/5078885#windows-10-22h2": {
+    "guid": "https://support.microsoft.com/help/5078885#windows-10-22h2",
+    "kev": [],
+    "published": 1773100794
+  },
+  "https://support.microsoft.com/help/5078938#windows-10-1607": {
+    "guid": "https://support.microsoft.com/help/5078938#windows-10-1607",
+    "kev": [],
+    "published": 1773100795
+  },
+  "https://support.microsoft.com/help/5078938#windows-server-2016": {
+    "guid": "https://support.microsoft.com/help/5078938#windows-server-2016",
+    "kev": [],
+    "published": 1773100789
+  },
+  "https://support.microsoft.com/help/5079466#windows-11-26h1": {
+    "guid": "https://support.microsoft.com/help/5079466",
+    "kev": [],
+    "published": 1773100800
+  },
+  "https://support.microsoft.com/help/5079473#windows-11-24h2": {
+    "guid": "https://support.microsoft.com/help/5079473#windows-11-24h2",
+    "kev": [],
+    "published": 1773100798
+  },
+  "https://support.microsoft.com/help/5079473#windows-11-25h2": {
+    "guid": "https://support.microsoft.com/help/5079473#windows-11-25h2",
+    "kev": [],
+    "published": 1773100799
+  },
+  "https://support.microsoft.com/help/5082052#windows-11-23h2": {
+    "guid": "https://support.microsoft.com/help/5082052",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-33824"
+        ],
+        "published": 1776124797
+      }
+    ],
+    "published": 1776124797
+  },
+  "https://support.microsoft.com/help/5082063#windows-server-2025": {
+    "guid": "https://support.microsoft.com/help/5082063",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-33824"
+        ],
+        "published": 1776124792
+      }
+    ],
+    "published": 1776124792
+  },
+  "https://support.microsoft.com/help/5082123#windows-10-1809": {
+    "guid": "https://support.microsoft.com/help/5082123#windows-10-1809",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-33824"
+        ],
+        "published": 1776124796
+      }
+    ],
+    "published": 1776124796
+  },
+  "https://support.microsoft.com/help/5082123#windows-server-2019": {
+    "guid": "https://support.microsoft.com/help/5082123#windows-server-2019",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-33824"
+        ],
+        "published": 1776124790
+      }
+    ],
+    "published": 1776124790
+  },
+  "https://support.microsoft.com/help/5082127#windows-server-2012": {
+    "guid": "https://support.microsoft.com/help/5082127",
+    "kev": [],
+    "published": 1776124788
+  },
+  "https://support.microsoft.com/help/5082142#windows-server-2022": {
+    "guid": "https://support.microsoft.com/help/5082142",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-33824"
+        ],
+        "published": 1776124791
+      }
+    ],
+    "published": 1776124791
+  },
+  "https://support.microsoft.com/help/5082198#windows-10-1607": {
+    "guid": "https://support.microsoft.com/help/5082198#windows-10-1607",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-33824"
+        ],
+        "published": 1776124795
+      }
+    ],
+    "published": 1776124795
+  },
+  "https://support.microsoft.com/help/5082198#windows-server-2016": {
+    "guid": "https://support.microsoft.com/help/5082198#windows-server-2016",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-33824"
+        ],
+        "published": 1776124789
+      }
+    ],
+    "published": 1776124789
+  },
+  "https://support.microsoft.com/help/5082200#windows-10-21h2": {
+    "guid": "https://support.microsoft.com/help/5082200#windows-10-21h2",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-33824"
+        ],
+        "published": 1776124793
+      }
+    ],
+    "published": 1776124793
+  },
+  "https://support.microsoft.com/help/5082200#windows-10-22h2": {
+    "guid": "https://support.microsoft.com/help/5082200#windows-10-22h2",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-33824"
+        ],
+        "published": 1776124794
+      }
+    ],
+    "published": 1776124794
+  },
+  "https://support.microsoft.com/help/5082314#windows-server-2022": {
+    "guid": "https://support.microsoft.com/help/5082314",
+    "kev": [],
+    "published": 1772409600
+  },
+  "https://support.microsoft.com/help/5083768#windows-11-26h1": {
+    "guid": "https://support.microsoft.com/help/5083768",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-33824"
+        ],
+        "published": 1776124800
+      }
+    ],
+    "published": 1776124800
+  },
+  "https://support.microsoft.com/help/5083769#windows-11-24h2": {
+    "guid": "https://support.microsoft.com/help/5083769#windows-11-24h2",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-33824"
+        ],
+        "published": 1776124798
+      }
+    ],
+    "published": 1776124798
+  },
+  "https://support.microsoft.com/help/5083769#windows-11-25h2": {
+    "guid": "https://support.microsoft.com/help/5083769#windows-11-25h2",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-33824"
+        ],
+        "published": 1776124799
+      }
+    ],
+    "published": 1776124799
+  },
+  "https://support.microsoft.com/help/5085516#windows-11-24h2": {
+    "guid": "https://support.microsoft.com/help/5085516#windows-11-24h2",
+    "kev": [],
+    "published": 1774051199
+  },
+  "https://support.microsoft.com/help/5085516#windows-11-25h2": {
+    "guid": "https://support.microsoft.com/help/5085516#windows-11-25h2",
+    "kev": [],
+    "published": 1774051200
+  },
+  "https://support.microsoft.com/help/5086672#windows-11-24h2": {
+    "guid": "https://support.microsoft.com/help/5086672#windows-11-24h2",
+    "kev": [],
+    "published": 1774915199
+  },
+  "https://support.microsoft.com/help/5086672#windows-11-25h2": {
+    "guid": "https://support.microsoft.com/help/5086672#windows-11-25h2",
+    "kev": [],
+    "published": 1774915200
+  },
+  "https://support.microsoft.com/help/5087420#windows-11-23h2": {
+    "guid": "https://support.microsoft.com/help/5087420",
+    "kev": [],
+    "published": 1778543997
+  },
+  "https://support.microsoft.com/help/5087470#windows-server-2012": {
+    "guid": "https://support.microsoft.com/help/5087470",
+    "kev": [],
+    "published": 1778543988
+  },
+  "https://support.microsoft.com/help/5087537#windows-10-1607": {
+    "guid": "https://support.microsoft.com/help/5087537#windows-10-1607",
+    "kev": [],
+    "published": 1778543995
+  },
+  "https://support.microsoft.com/help/5087537#windows-server-2016": {
+    "guid": "https://support.microsoft.com/help/5087537#windows-server-2016",
+    "kev": [],
+    "published": 1778543989
+  },
+  "https://support.microsoft.com/help/5087538#windows-10-1809": {
+    "guid": "https://support.microsoft.com/help/5087538#windows-10-1809",
+    "kev": [],
+    "published": 1778543996
+  },
+  "https://support.microsoft.com/help/5087538#windows-server-2019": {
+    "guid": "https://support.microsoft.com/help/5087538#windows-server-2019",
+    "kev": [],
+    "published": 1778543990
+  },
+  "https://support.microsoft.com/help/5087539#windows-server-2025": {
+    "guid": "https://support.microsoft.com/help/5087539",
+    "kev": [],
+    "published": 1778543992
+  },
+  "https://support.microsoft.com/help/5087544#windows-10-21h2": {
+    "guid": "https://support.microsoft.com/help/5087544#windows-10-21h2",
+    "kev": [],
+    "published": 1778543993
+  },
+  "https://support.microsoft.com/help/5087544#windows-10-22h2": {
+    "guid": "https://support.microsoft.com/help/5087544#windows-10-22h2",
+    "kev": [],
+    "published": 1778543994
+  },
+  "https://support.microsoft.com/help/5087545#windows-server-2022": {
+    "guid": "https://support.microsoft.com/help/5087545",
+    "kev": [],
+    "published": 1778543991
+  },
+  "https://support.microsoft.com/help/5089548#windows-11-26h1": {
+    "guid": "https://support.microsoft.com/help/5089548",
+    "kev": [],
+    "published": 1778544000
+  },
+  "https://support.microsoft.com/help/5089549#windows-11-24h2": {
+    "guid": "https://support.microsoft.com/help/5089549#windows-11-24h2",
+    "kev": [],
+    "published": 1778543998
+  },
+  "https://support.microsoft.com/help/5089549#windows-11-25h2": {
+    "guid": "https://support.microsoft.com/help/5089549#windows-11-25h2",
+    "kev": [],
+    "published": 1778543999
+  },
+  "https://support.microsoft.com/help/5091157#windows-server-2025": {
+    "guid": "https://support.microsoft.com/help/5091157",
+    "kev": [],
+    "published": 1776556798
+  },
+  "https://support.microsoft.com/help/5091572#windows-10-1607": {
+    "guid": "https://support.microsoft.com/help/5091572#windows-10-1607",
+    "kev": [],
+    "published": 1776556799
+  },
+  "https://support.microsoft.com/help/5091572#windows-server-2016": {
+    "guid": "https://support.microsoft.com/help/5091572#windows-server-2016",
+    "kev": [],
+    "published": 1776556795
+  },
+  "https://support.microsoft.com/help/5091573#windows-10-1809": {
+    "guid": "https://support.microsoft.com/help/5091573#windows-10-1809",
+    "kev": [],
+    "published": 1776556800
+  },
+  "https://support.microsoft.com/help/5091573#windows-server-2019": {
+    "guid": "https://support.microsoft.com/help/5091573#windows-server-2019",
+    "kev": [],
+    "published": 1776556796
+  },
+  "https://support.microsoft.com/help/5091575#windows-server-2022": {
+    "guid": "https://support.microsoft.com/help/5091575",
+    "kev": [],
+    "published": 1776556797
+  },
+  "https://support.microsoft.com/help/5093998#windows-11-23h2": {
+    "guid": "https://support.microsoft.com/help/5093998",
+    "kev": [],
+    "published": 1780963197
+  },
+  "https://support.microsoft.com/help/5094042#windows-server-2012": {
+    "guid": "https://support.microsoft.com/help/5094042",
+    "kev": [],
+    "published": 1780963188
+  },
+  "https://support.microsoft.com/help/5094122#windows-10-1607": {
+    "guid": "https://support.microsoft.com/help/5094122#windows-10-1607",
+    "kev": [],
+    "published": 1780963195
+  },
+  "https://support.microsoft.com/help/5094122#windows-server-2016": {
+    "guid": "https://support.microsoft.com/help/5094122#windows-server-2016",
+    "kev": [],
+    "published": 1780963189
+  },
+  "https://support.microsoft.com/help/5094123#windows-10-1809": {
+    "guid": "https://support.microsoft.com/help/5094123#windows-10-1809",
+    "kev": [],
+    "published": 1780963196
+  },
+  "https://support.microsoft.com/help/5094123#windows-server-2019": {
+    "guid": "https://support.microsoft.com/help/5094123#windows-server-2019",
+    "kev": [],
+    "published": 1780963190
+  },
+  "https://support.microsoft.com/help/5094125#windows-server-2025": {
+    "guid": "https://support.microsoft.com/help/5094125",
+    "kev": [],
+    "published": 1780963192
+  },
+  "https://support.microsoft.com/help/5094126#windows-11-24h2": {
+    "guid": "https://support.microsoft.com/help/5094126#windows-11-24h2",
+    "kev": [],
+    "published": 1780963198
+  },
+  "https://support.microsoft.com/help/5094126#windows-11-25h2": {
+    "guid": "https://support.microsoft.com/help/5094126#windows-11-25h2",
+    "kev": [],
+    "published": 1780963199
+  },
+  "https://support.microsoft.com/help/5094127#windows-10-21h2": {
+    "guid": "https://support.microsoft.com/help/5094127#windows-10-21h2",
+    "kev": [],
+    "published": 1780963193
+  },
+  "https://support.microsoft.com/help/5094127#windows-10-22h2": {
+    "guid": "https://support.microsoft.com/help/5094127#windows-10-22h2",
+    "kev": [],
+    "published": 1780963194
+  },
+  "https://support.microsoft.com/help/5094128#windows-server-2022": {
+    "guid": "https://support.microsoft.com/help/5094128",
+    "kev": [],
+    "published": 1780963191
+  },
+  "https://support.microsoft.com/help/5095051#windows-11-26h1": {
+    "guid": "https://support.microsoft.com/help/5095051",
+    "kev": [],
+    "published": 1780963200
+  },
+  "https://support.microsoft.com/help/5099414#windows-11-23h2": {
+    "guid": "https://support.microsoft.com/help/5099414",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-32202"
+        ],
+        "published": 1783987197
+      }
+    ],
+    "published": 1783987197
+  },
+  "https://support.microsoft.com/help/5099445#windows-server-2012": {
+    "guid": "https://support.microsoft.com/help/5099445",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-32202",
+          "CVE-2026-56155"
+        ],
+        "published": 1783987188
+      }
+    ],
+    "published": 1783987188
+  },
+  "https://support.microsoft.com/help/5099535#windows-10-1607": {
+    "guid": "https://support.microsoft.com/help/5099535#windows-10-1607",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-32202",
+          "CVE-2026-56155"
+        ],
+        "published": 1783987195
+      }
+    ],
+    "published": 1783987195
+  },
+  "https://support.microsoft.com/help/5099535#windows-server-2016": {
+    "guid": "https://support.microsoft.com/help/5099535#windows-server-2016",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-32202",
+          "CVE-2026-56155"
+        ],
+        "published": 1783987189
+      }
+    ],
+    "published": 1783987189
+  },
+  "https://support.microsoft.com/help/5099536#windows-server-2025": {
+    "guid": "https://support.microsoft.com/help/5099536",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-32202",
+          "CVE-2026-56155"
+        ],
+        "published": 1783987192
+      }
+    ],
+    "published": 1783987192
+  },
+  "https://support.microsoft.com/help/5099538#windows-10-1809": {
+    "guid": "https://support.microsoft.com/help/5099538#windows-10-1809",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-32202",
+          "CVE-2026-56155"
+        ],
+        "published": 1783987196
+      }
+    ],
+    "published": 1783987196
+  },
+  "https://support.microsoft.com/help/5099538#windows-server-2019": {
+    "guid": "https://support.microsoft.com/help/5099538#windows-server-2019",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-32202",
+          "CVE-2026-56155"
+        ],
+        "published": 1783987190
+      }
+    ],
+    "published": 1783987190
+  },
+  "https://support.microsoft.com/help/5099539#windows-10-21h2": {
+    "guid": "https://support.microsoft.com/help/5099539#windows-10-21h2",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-32202"
+        ],
+        "published": 1783987193
+      }
+    ],
+    "published": 1783987193
+  },
+  "https://support.microsoft.com/help/5099539#windows-10-22h2": {
+    "guid": "https://support.microsoft.com/help/5099539#windows-10-22h2",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-32202"
+        ],
+        "published": 1783987194
+      }
+    ],
+    "published": 1783987194
+  },
+  "https://support.microsoft.com/help/5099540#windows-server-2022": {
+    "guid": "https://support.microsoft.com/help/5099540",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-32202",
+          "CVE-2026-56155"
+        ],
+        "published": 1783987191
+      }
+    ],
+    "published": 1783987191
+  },
+  "https://support.microsoft.com/help/5101649#windows-11-26h1": {
+    "guid": "https://support.microsoft.com/help/5101649",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-32202"
+        ],
+        "published": 1783987200
+      }
+    ],
+    "published": 1783987200
+  },
+  "https://support.microsoft.com/help/5101650#windows-11-24h2": {
+    "guid": "https://support.microsoft.com/help/5101650#windows-11-24h2",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-32202"
+        ],
+        "published": 1783987198
+      }
+    ],
+    "published": 1783987198
+  },
+  "https://support.microsoft.com/help/5101650#windows-11-25h2": {
+    "guid": "https://support.microsoft.com/help/5101650#windows-11-25h2",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-32202"
+        ],
+        "published": 1783987199
+      }
+    ],
+    "published": 1783987199
+  },
+  "https://support.microsoft.com/help/5120233#windows-server-2025": {
+    "guid": "https://support.microsoft.com/help/5120233",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-68820"
+        ],
+        "published": 1786406392
+      }
+    ],
+    "published": 1786406392
+  },
+  "https://support.microsoft.com/help/5120238#windows-10-1809": {
+    "guid": "https://support.microsoft.com/help/5120238#windows-10-1809",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-68820"
+        ],
+        "published": 1786406396
+      }
+    ],
+    "published": 1786406396
+  },
+  "https://support.microsoft.com/help/5120238#windows-server-2019": {
+    "guid": "https://support.microsoft.com/help/5120238#windows-server-2019",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-68820"
+        ],
+        "published": 1786406390
+      }
+    ],
+    "published": 1786406390
+  },
+  "https://support.microsoft.com/help/5120240#windows-11-23h2": {
+    "guid": "https://support.microsoft.com/help/5120240",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-68820"
+        ],
+        "published": 1786406397
+      }
+    ],
+    "published": 1786406397
+  },
+  "https://support.microsoft.com/help/5120242#windows-server-2022": {
+    "guid": "https://support.microsoft.com/help/5120242",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-68820"
+        ],
+        "published": 1786406391
+      }
+    ],
+    "published": 1786406391
+  },
+  "https://support.microsoft.com/help/5120249#windows-10-21h2": {
+    "guid": "https://support.microsoft.com/help/5120249#windows-10-21h2",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-68820"
+        ],
+        "published": 1786406393
+      }
+    ],
+    "published": 1786406393
+  },
+  "https://support.microsoft.com/help/5120249#windows-10-22h2": {
+    "guid": "https://support.microsoft.com/help/5120249#windows-10-22h2",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-68820"
+        ],
+        "published": 1786406394
+      }
+    ],
+    "published": 1786406394
+  },
+  "https://support.microsoft.com/help/5120386#windows-server-2012": {
+    "guid": "https://support.microsoft.com/help/5120386",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-68820"
+        ],
+        "published": 1786406388
+      }
+    ],
+    "published": 1786406388
+  },
+  "https://support.microsoft.com/help/5120418#windows-10-1607": {
+    "guid": "https://support.microsoft.com/help/5120418#windows-10-1607",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-68820"
+        ],
+        "published": 1786406395
+      }
+    ],
+    "published": 1786406395
+  },
+  "https://support.microsoft.com/help/5120418#windows-server-2016": {
+    "guid": "https://support.microsoft.com/help/5120418#windows-server-2016",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-68820"
+        ],
+        "published": 1786406389
+      }
+    ],
+    "published": 1786406389
+  },
+  "https://support.microsoft.com/help/5121000#windows-11-26h1": {
+    "guid": "https://support.microsoft.com/help/5121000",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-68820"
+        ],
+        "published": 1786406400
+      }
+    ],
+    "published": 1786406400
+  },
+  "https://support.microsoft.com/help/5121003#windows-11-24h2": {
+    "guid": "https://support.microsoft.com/help/5121003#windows-11-24h2",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-68820"
+        ],
+        "published": 1786406398
+      }
+    ],
+    "published": 1786406398
+  },
+  "https://support.microsoft.com/help/5121003#windows-11-25h2": {
+    "guid": "https://support.microsoft.com/help/5121003#windows-11-25h2",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-68820"
+        ],
+        "published": 1786406399
+      }
+    ],
+    "published": 1786406399
+  },
+  "https://support.microsoft.com/help/5121767#windows-11-24h2": {
+    "guid": "https://support.microsoft.com/help/5121767#windows-11-24h2",
+    "kev": [],
+    "published": 1784332799
+  },
+  "https://support.microsoft.com/help/5121767#windows-11-25h2": {
+    "guid": "https://support.microsoft.com/help/5121767#windows-11-25h2",
+    "kev": [],
+    "published": 1784332800
+  },
+  "https://support.microsoft.com/help/5122871#windows-server-2025": {
+    "guid": "https://support.microsoft.com/help/5122871",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-81963"
+        ],
+        "published": 1788825592
+      }
+    ],
+    "published": 1788825592
+  },
+  "https://support.microsoft.com/help/5122876#windows-10-1809": {
+    "guid": "https://support.microsoft.com/help/5122876#windows-10-1809",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-85880"
+        ],
+        "published": 1788825596
+      }
+    ],
+    "published": 1788825596
+  },
+  "https://support.microsoft.com/help/5122876#windows-server-2019": {
+    "guid": "https://support.microsoft.com/help/5122876#windows-server-2019",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-85880"
+        ],
+        "published": 1788825590
+      }
+    ],
+    "published": 1788825590
+  },
+  "https://support.microsoft.com/help/5122878#windows-10-21h2": {
+    "guid": "https://support.microsoft.com/help/5122878#windows-10-21h2",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-85880"
+        ],
+        "published": 1788825593
+      }
+    ],
+    "published": 1788825593
+  },
+  "https://support.microsoft.com/help/5122878#windows-10-22h2": {
+    "guid": "https://support.microsoft.com/help/5122878#windows-10-22h2",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-85880"
+        ],
+        "published": 1788825594
+      }
+    ],
+    "published": 1788825594
+  },
+  "https://support.microsoft.com/help/5122880#windows-11-23h2": {
+    "guid": "https://support.microsoft.com/help/5122880",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-81963"
+        ],
+        "published": 1788825597
+      }
+    ],
+    "published": 1788825597
+  },
+  "https://support.microsoft.com/help/5122882#windows-server-2022": {
+    "guid": "https://support.microsoft.com/help/5122882",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-85880"
+        ],
+        "published": 1788825591
+      }
+    ],
+    "published": 1788825591
+  },
+  "https://support.microsoft.com/help/5123065#windows-server-2012": {
+    "guid": "https://support.microsoft.com/help/5123065",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-85880"
+        ],
+        "published": 1788825588
+      }
+    ],
+    "published": 1788825588
+  },
+  "https://support.microsoft.com/help/5123099#windows-10-1607": {
+    "guid": "https://support.microsoft.com/help/5123099#windows-10-1607",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-85880"
+        ],
+        "published": 1788825595
+      }
+    ],
+    "published": 1788825595
+  },
+  "https://support.microsoft.com/help/5123099#windows-server-2016": {
+    "guid": "https://support.microsoft.com/help/5123099#windows-server-2016",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-85880"
+        ],
+        "published": 1788825589
+      }
+    ],
+    "published": 1788825589
+  },
+  "https://support.microsoft.com/help/5124008#windows-11-24h2": {
+    "guid": "https://support.microsoft.com/help/5124008#windows-11-24h2",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-81963"
+        ],
+        "published": 1788825598
+      }
+    ],
+    "published": 1788825598
+  },
+  "https://support.microsoft.com/help/5124008#windows-11-25h2": {
+    "guid": "https://support.microsoft.com/help/5124008#windows-11-25h2",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-81963"
+        ],
+        "published": 1788825599
+      }
+    ],
+    "published": 1788825599
+  },
+  "https://support.microsoft.com/help/5124012#windows-11-26h1": {
+    "guid": "https://support.microsoft.com/help/5124012",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-81963"
+        ],
+        "published": 1788825600
+      }
+    ],
+    "published": 1788825600
+  },
+  "https://support.microsoft.com/help/5126646#windows-server-2025": {
+    "guid": "https://support.microsoft.com/help/5126646",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-96951"
+        ],
+        "published": 1791849591
+      }
+    ],
+    "published": 1791849591
+  },
+  "https://support.microsoft.com/help/5126651#windows-10-1809": {
+    "guid": "https://support.microsoft.com/help/5126651#windows-10-1809",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-96951"
+        ],
+        "published": 1791849595
+      }
+    ],
+    "published": 1791849595
+  },
+  "https://support.microsoft.com/help/5126651#windows-server-2019": {
+    "guid": "https://support.microsoft.com/help/5126651#windows-server-2019",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-96951"
+        ],
+        "published": 1791849589
+      }
+    ],
+    "published": 1791849589
+  },
+  "https://support.microsoft.com/help/5126653#windows-11-23h2": {
+    "guid": "https://support.microsoft.com/help/5126653",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-96951"
+        ],
+        "published": 1791849596
+      }
+    ],
+    "published": 1791849596
+  },
+  "https://support.microsoft.com/help/5126655#windows-server-2022": {
+    "guid": "https://support.microsoft.com/help/5126655",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-96951"
+        ],
+        "published": 1791849590
+      }
+    ],
+    "published": 1791849590
+  },
+  "https://support.microsoft.com/help/5126657#windows-10-21h2": {
+    "guid": "https://support.microsoft.com/help/5126657#windows-10-21h2",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-96951"
+        ],
+        "published": 1791849592
+      }
+    ],
+    "published": 1791849592
+  },
+  "https://support.microsoft.com/help/5126657#windows-10-22h2": {
+    "guid": "https://support.microsoft.com/help/5126657#windows-10-22h2",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-96951"
+        ],
+        "published": 1791849593
+      }
+    ],
+    "published": 1791849593
+  },
+  "https://support.microsoft.com/help/5126835#windows-server-2012": {
+    "guid": "https://support.microsoft.com/help/5126835",
+    "kev": [],
+    "published": 1791849587
+  },
+  "https://support.microsoft.com/help/5126868#windows-10-1607": {
+    "guid": "https://support.microsoft.com/help/5126868#windows-10-1607",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-96951"
+        ],
+        "published": 1791849594
+      }
+    ],
+    "published": 1791849594
+  },
+  "https://support.microsoft.com/help/5126868#windows-server-2016": {
+    "guid": "https://support.microsoft.com/help/5126868#windows-server-2016",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-96951"
+        ],
+        "published": 1791849588
+      }
+    ],
+    "published": 1791849588
+  },
+  "https://support.microsoft.com/help/5127646#windows-11-26h1": {
+    "guid": "https://support.microsoft.com/help/5127646",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-96951"
+        ],
+        "published": 1791849599
+      }
+    ],
+    "published": 1791849599
+  },
+  "https://support.microsoft.com/help/5127648#windows-11-24h2": {
+    "guid": "https://support.microsoft.com/help/5127648#windows-11-24h2",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-96951"
+        ],
+        "published": 1791849597
+      }
+    ],
+    "published": 1791849597
+  },
+  "https://support.microsoft.com/help/5127648#windows-11-25h2": {
+    "guid": "https://support.microsoft.com/help/5127648#windows-11-25h2",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-96951"
+        ],
+        "published": 1791849598
+      }
+    ],
+    "published": 1791849598
+  },
+  "https://support.microsoft.com/help/5127648#windows-11-26h2": {
+    "guid": "https://support.microsoft.com/help/5127648#windows-11-26h2",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-96951"
+        ],
+        "published": 1791849600
+      }
+    ],
+    "published": 1791849600
+  },
+  "https://support.microsoft.com/help/5129194#windows-11-26h1": {
+    "guid": "https://support.microsoft.com/help/5129194",
+    "kev": [],
+    "published": 1789344000
+  },
+  "https://support.microsoft.com/help/5129195#windows-11-24h2": {
+    "guid": "https://support.microsoft.com/help/5129195#windows-11-24h2",
+    "kev": [],
+    "published": 1789343998
+  },
+  "https://support.microsoft.com/help/5129195#windows-11-25h2": {
+    "guid": "https://support.microsoft.com/help/5129195#windows-11-25h2",
+    "kev": [],
+    "published": 1789343999
+  },
+  "https://support.microsoft.com/help/5129235#windows-server-2025": {
+    "guid": "https://support.microsoft.com/help/5129235",
+    "kev": [],
+    "published": 1789343992
+  },
+  "https://support.microsoft.com/help/5129236#windows-10-21h2": {
+    "guid": "https://support.microsoft.com/help/5129236#windows-10-21h2",
+    "kev": [],
+    "published": 1789343993
+  },
+  "https://support.microsoft.com/help/5129236#windows-10-22h2": {
+    "guid": "https://support.microsoft.com/help/5129236#windows-10-22h2",
+    "kev": [],
+    "published": 1789343994
+  },
+  "https://support.microsoft.com/help/5129237#windows-server-2022": {
+    "guid": "https://support.microsoft.com/help/5129237",
+    "kev": [],
+    "published": 1789343991
+  },
+  "https://support.microsoft.com/help/5129238#windows-10-1809": {
+    "guid": "https://support.microsoft.com/help/5129238#windows-10-1809",
+    "kev": [],
+    "published": 1789343996
+  },
+  "https://support.microsoft.com/help/5129238#windows-server-2019": {
+    "guid": "https://support.microsoft.com/help/5129238#windows-server-2019",
+    "kev": [],
+    "published": 1789343990
+  },
+  "https://support.microsoft.com/help/5129239#windows-10-1607": {
+    "guid": "https://support.microsoft.com/help/5129239#windows-10-1607",
+    "kev": [],
+    "published": 1789343995
+  },
+  "https://support.microsoft.com/help/5129239#windows-server-2016": {
+    "guid": "https://support.microsoft.com/help/5129239#windows-server-2016",
+    "kev": [],
+    "published": 1789343989
+  },
+  "https://support.microsoft.com/help/5129242#windows-11-23h2": {
+    "guid": "https://support.microsoft.com/help/5129242",
+    "kev": [],
+    "published": 1789343997
+  },
+  "https://support.microsoft.com/help/5129244#windows-server-2012": {
+    "guid": "https://support.microsoft.com/help/5129244",
+    "kev": [],
+    "published": 1789343988
+  },
+  "https://support.microsoft.com/help/5131080#windows-server-2025": {
+    "guid": "https://support.microsoft.com/help/5131080",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-111497"
+        ],
+        "published": 1794268791
+      }
+    ],
+    "published": 1794268791
+  },
+  "https://support.microsoft.com/help/5131085#windows-10-1809": {
+    "guid": "https://support.microsoft.com/help/5131085#windows-10-1809",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-111497"
+        ],
+        "published": 1794268795
+      }
+    ],
+    "published": 1794268795
+  },
+  "https://support.microsoft.com/help/5131085#windows-server-2019": {
+    "guid": "https://support.microsoft.com/help/5131085#windows-server-2019",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-111497"
+        ],
+        "published": 1794268789
+      }
+    ],
+    "published": 1794268789
+  },
+  "https://support.microsoft.com/help/5131087#windows-11-23h2": {
+    "guid": "https://support.microsoft.com/help/5131087",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-111497"
+        ],
+        "published": 1794268796
+      }
+    ],
+    "published": 1794268796
+  },
+  "https://support.microsoft.com/help/5131090#windows-server-2022": {
+    "guid": "https://support.microsoft.com/help/5131090",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-111497"
+        ],
+        "published": 1794268790
+      }
+    ],
+    "published": 1794268790
+  },
+  "https://support.microsoft.com/help/5131096#windows-10-21h2": {
+    "guid": "https://support.microsoft.com/help/5131096#windows-10-21h2",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-111497"
+        ],
+        "published": 1794268792
+      }
+    ],
+    "published": 1794268792
+  },
+  "https://support.microsoft.com/help/5131096#windows-10-22h2": {
+    "guid": "https://support.microsoft.com/help/5131096#windows-10-22h2",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-111497"
+        ],
+        "published": 1794268793
+      }
+    ],
+    "published": 1794268793
+  },
+  "https://support.microsoft.com/help/5131291#windows-10-1607": {
+    "guid": "https://support.microsoft.com/help/5131291#windows-10-1607",
+    "kev": [],
+    "published": 1794268794
+  },
+  "https://support.microsoft.com/help/5131291#windows-server-2016": {
+    "guid": "https://support.microsoft.com/help/5131291#windows-server-2016",
+    "kev": [],
+    "published": 1794268788
+  },
+  "https://support.microsoft.com/help/5132059#windows-11-26h1": {
+    "guid": "https://support.microsoft.com/help/5132059",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-111497"
+        ],
+        "published": 1794268799
+      }
+    ],
+    "published": 1794268799
+  },
+  "https://support.microsoft.com/help/5132061#windows-11-24h2": {
+    "guid": "https://support.microsoft.com/help/5132061#windows-11-24h2",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-111497"
+        ],
+        "published": 1794268797
+      }
+    ],
+    "published": 1794268797
+  },
+  "https://support.microsoft.com/help/5132061#windows-11-25h2": {
+    "guid": "https://support.microsoft.com/help/5132061#windows-11-25h2",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-111497"
+        ],
+        "published": 1794268798
+      }
+    ],
+    "published": 1794268798
+  },
+  "https://support.microsoft.com/help/5132061#windows-11-26h2": {
+    "guid": "https://support.microsoft.com/help/5132061#windows-11-26h2",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-111497"
+        ],
+        "published": 1794268800
+      }
+    ],
+    "published": 1794268800
+  },
+  "https://support.microsoft.com/help/5133464#windows-server-2022": {
+    "guid": "https://support.microsoft.com/help/5133464",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-145705"
+        ],
+        "published": 1796687991
+      }
+    ],
+    "published": 1796687991
+  },
+  "https://support.microsoft.com/help/5134123#windows-10-1607": {
+    "guid": "https://support.microsoft.com/help/5134123#windows-10-1607",
+    "kev": [],
+    "published": 1792972794
+  },
+  "https://support.microsoft.com/help/5134123#windows-server-2016": {
+    "guid": "https://support.microsoft.com/help/5134123#windows-server-2016",
+    "kev": [],
+    "published": 1792972788
+  },
+  "https://support.microsoft.com/help/5134124#windows-10-1809": {
+    "guid": "https://support.microsoft.com/help/5134124#windows-10-1809",
+    "kev": [],
+    "published": 1792972795
+  },
+  "https://support.microsoft.com/help/5134124#windows-server-2019": {
+    "guid": "https://support.microsoft.com/help/5134124#windows-server-2019",
+    "kev": [],
+    "published": 1792972789
+  },
+  "https://support.microsoft.com/help/5134125#windows-10-21h2": {
+    "guid": "https://support.microsoft.com/help/5134125#windows-10-21h2",
+    "kev": [],
+    "published": 1792972792
+  },
+  "https://support.microsoft.com/help/5134125#windows-10-22h2": {
+    "guid": "https://support.microsoft.com/help/5134125#windows-10-22h2",
+    "kev": [],
+    "published": 1792972793
+  },
+  "https://support.microsoft.com/help/5134130#windows-11-23h2": {
+    "guid": "https://support.microsoft.com/help/5134130",
+    "kev": [],
+    "published": 1792972796
+  },
+  "https://support.microsoft.com/help/5134133#windows-11-24h2": {
+    "guid": "https://support.microsoft.com/help/5134133#windows-11-24h2",
+    "kev": [],
+    "published": 1792972797
+  },
+  "https://support.microsoft.com/help/5134133#windows-11-25h2": {
+    "guid": "https://support.microsoft.com/help/5134133#windows-11-25h2",
+    "kev": [],
+    "published": 1792972798
+  },
+  "https://support.microsoft.com/help/5134133#windows-11-26h2": {
+    "guid": "https://support.microsoft.com/help/5134133#windows-11-26h2",
+    "kev": [],
+    "published": 1792972800
+  },
+  "https://support.microsoft.com/help/5134134#windows-11-26h1": {
+    "guid": "https://support.microsoft.com/help/5134134",
+    "kev": [],
+    "published": 1792972799
+  },
+  "https://support.microsoft.com/help/5134137#windows-server-2025": {
+    "guid": "https://support.microsoft.com/help/5134137",
+    "kev": [],
+    "published": 1792972791
+  },
+  "https://support.microsoft.com/help/5134140#windows-server-2022": {
+    "guid": "https://support.microsoft.com/help/5134140",
+    "kev": [],
+    "published": 1792972790
+  },
+  "https://support.microsoft.com/help/5134635#windows-server-2025": {
+    "guid": "https://support.microsoft.com/help/5134635",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-145705"
+        ],
+        "published": 1796687992
+      }
+    ],
+    "published": 1796687992
+  },
+  "https://support.microsoft.com/help/5134640#windows-10-1809": {
+    "guid": "https://support.microsoft.com/help/5134640#windows-10-1809",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-145705"
+        ],
+        "published": 1796687996
+      }
+    ],
+    "published": 1796687996
+  },
+  "https://support.microsoft.com/help/5134640#windows-server-2019": {
+    "guid": "https://support.microsoft.com/help/5134640#windows-server-2019",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-145705"
+        ],
+        "published": 1796687990
+      }
+    ],
+    "published": 1796687990
+  },
+  "https://support.microsoft.com/help/5134642#windows-10-21h2": {
+    "guid": "https://support.microsoft.com/help/5134642#windows-10-21h2",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-145705"
+        ],
+        "published": 1796687993
+      }
+    ],
+    "published": 1796687993
+  },
+  "https://support.microsoft.com/help/5134642#windows-10-22h2": {
+    "guid": "https://support.microsoft.com/help/5134642#windows-10-22h2",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-145705"
+        ],
+        "published": 1796687994
+      }
+    ],
+    "published": 1796687994
+  },
+  "https://support.microsoft.com/help/5134786#windows-10-1607": {
+    "guid": "https://support.microsoft.com/help/5134786#windows-10-1607",
+    "kev": [],
+    "published": 1796687995
+  },
+  "https://support.microsoft.com/help/5134786#windows-server-2016": {
+    "guid": "https://support.microsoft.com/help/5134786#windows-server-2016",
+    "kev": [],
+    "published": 1796687989
+  },
+  "https://support.microsoft.com/help/5135564#windows-11-26h1": {
+    "guid": "https://support.microsoft.com/help/5135564",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-145705"
+        ],
+        "published": 1796687999
+      }
+    ],
+    "published": 1796687999
+  },
+  "https://support.microsoft.com/help/5135566#windows-11-24h2": {
+    "guid": "https://support.microsoft.com/help/5135566#windows-11-24h2",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-145705"
+        ],
+        "published": 1796687997
+      }
+    ],
+    "published": 1796687997
+  },
+  "https://support.microsoft.com/help/5135566#windows-11-25h2": {
+    "guid": "https://support.microsoft.com/help/5135566#windows-11-25h2",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-145705"
+        ],
+        "published": 1796687998
+      }
+    ],
+    "published": 1796687998
+  },
+  "https://support.microsoft.com/help/5135566#windows-11-26h2": {
+    "guid": "https://support.microsoft.com/help/5135566#windows-11-26h2",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-145705"
+        ],
+        "published": 1796688000
+      }
+    ],
+    "published": 1796688000
+  },
+  "https://support.microsoft.com/help/5135580#windows-server-2012": {
+    "guid": "https://support.microsoft.com/help/5135580",
+    "kev": [],
+    "published": 1793923200
+  },
+  "https://support.microsoft.com/help/5136483#windows-11-23h2": {
+    "guid": "https://support.microsoft.com/help/5136483",
+    "kev": [],
+    "published": 1794528000
+  },
+  "https://support.microsoft.com/help/5136487#windows-server-2022": {
+    "guid": "https://support.microsoft.com/help/5136487",
+    "kev": [],
+    "published": 1794527995
+  },
+  "https://support.microsoft.com/help/5136489#windows-server-2025": {
+    "guid": "https://support.microsoft.com/help/5136489",
+    "kev": [],
+    "published": 1794527996
+  },
+  "https://support.microsoft.com/help/5136490#windows-10-1809": {
+    "guid": "https://support.microsoft.com/help/5136490#windows-10-1809",
+    "kev": [],
+    "published": 1794527999
+  },
+  "https://support.microsoft.com/help/5136490#windows-server-2019": {
+    "guid": "https://support.microsoft.com/help/5136490#windows-server-2019",
+    "kev": [],
+    "published": 1794527994
+  },
+  "https://support.microsoft.com/help/5136493#windows-10-21h2": {
+    "guid": "https://support.microsoft.com/help/5136493#windows-10-21h2",
+    "kev": [],
+    "published": 1794527997
+  },
+  "https://support.microsoft.com/help/5136493#windows-10-22h2": {
+    "guid": "https://support.microsoft.com/help/5136493#windows-10-22h2",
+    "kev": [],
+    "published": 1794527998
+  },
+  "https://support.microsoft.com/help/5143578#windows-11-26h1": {
+    "guid": "https://support.microsoft.com/help/5143578",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-105519"
+        ],
+        "published": 1796860799
+      }
+    ],
+    "published": 1796860799
+  },
+  "https://support.microsoft.com/help/5143579#windows-11-24h2": {
+    "guid": "https://support.microsoft.com/help/5143579#windows-11-24h2",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-105519"
+        ],
+        "published": 1796860797
+      }
+    ],
+    "published": 1796860797
+  },
+  "https://support.microsoft.com/help/5143579#windows-11-25h2": {
+    "guid": "https://support.microsoft.com/help/5143579#windows-11-25h2",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-105519"
+        ],
+        "published": 1796860798
+      }
+    ],
+    "published": 1796860798
+  },
+  "https://support.microsoft.com/help/5143579#windows-11-26h2": {
+    "guid": "https://support.microsoft.com/help/5143579#windows-11-26h2",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-105519"
+        ],
+        "published": 1796860800
+      }
+    ],
+    "published": 1796860800
+  },
+  "https://support.microsoft.com/help/5143580#windows-server-2025": {
+    "guid": "https://support.microsoft.com/help/5143580",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-105519"
+        ],
+        "published": 1796860792
+      }
+    ],
+    "published": 1796860792
+  },
+  "https://support.microsoft.com/help/5143581#windows-10-1607": {
+    "guid": "https://support.microsoft.com/help/5143581#windows-10-1607",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-105519"
+        ],
+        "published": 1796860795
+      }
+    ],
+    "published": 1796860795
+  },
+  "https://support.microsoft.com/help/5143581#windows-server-2016": {
+    "guid": "https://support.microsoft.com/help/5143581#windows-server-2016",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-105519"
+        ],
+        "published": 1796860789
+      }
+    ],
+    "published": 1796860789
+  },
+  "https://support.microsoft.com/help/5143582#windows-10-1809": {
+    "guid": "https://support.microsoft.com/help/5143582#windows-10-1809",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-105519"
+        ],
+        "published": 1796860796
+      }
+    ],
+    "published": 1796860796
+  },
+  "https://support.microsoft.com/help/5143582#windows-server-2019": {
+    "guid": "https://support.microsoft.com/help/5143582#windows-server-2019",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-105519"
+        ],
+        "published": 1796860790
+      }
+    ],
+    "published": 1796860790
+  },
+  "https://support.microsoft.com/help/5143583#windows-10-21h2": {
+    "guid": "https://support.microsoft.com/help/5143583#windows-10-21h2",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-105519"
+        ],
+        "published": 1796860793
+      }
+    ],
+    "published": 1796860793
+  },
+  "https://support.microsoft.com/help/5143583#windows-10-22h2": {
+    "guid": "https://support.microsoft.com/help/5143583#windows-10-22h2",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-105519"
+        ],
+        "published": 1796860794
+      }
+    ],
+    "published": 1796860794
+  },
+  "https://support.microsoft.com/help/5143584#windows-server-2022": {
+    "guid": "https://support.microsoft.com/help/5143584",
+    "kev": [
+      {
+        "ids": [
+          "CVE-2026-105519"
+        ],
+        "published": 1796860791
+      }
+    ],
+    "published": 1796860791
+  },
+  "https://support.microsoft.com/help/5143899#windows-11-24h2": {
+    "guid": "https://support.microsoft.com/help/5143899#windows-11-24h2",
+    "kev": [],
+    "published": 1796947197
+  },
+  "https://support.microsoft.com/help/5143899#windows-11-25h2": {
+    "guid": "https://support.microsoft.com/help/5143899#windows-11-25h2",
+    "kev": [],
+    "published": 1796947198
+  },
+  "https://support.microsoft.com/help/5143899#windows-11-26h2": {
+    "guid": "https://support.microsoft.com/help/5143899#windows-11-26h2",
+    "kev": [],
+    "published": 1796947200
+  },
+  "https://support.microsoft.com/help/5143901#windows-11-26h1": {
+    "guid": "https://support.microsoft.com/help/5143901",
+    "kev": [],
+    "published": 1796947199
+  },
+  "wofa:preview:windows-10-1607:2016-08-23:14393.82:3176934": {
+    "guid": "wofa:preview:windows-10-1607:2016-08-23:14393.82:3176934",
+    "kev": [],
+    "published": 1471910400
+  },
+  "wofa:preview:windows-10-1607:2016-09-29:14393.222:3194496": {
+    "guid": "wofa:preview:windows-10-1607:2016-09-29:14393.222:3194496",
+    "kev": [],
+    "published": 1475107200
+  },
+  "wofa:preview:windows-10-1607:2016-10-27:14393.351:3197954": {
+    "guid": "wofa:preview:windows-10-1607:2016-10-27:14393.351:3197954",
+    "kev": [],
+    "published": 1477526400
+  },
+  "wofa:preview:windows-10-1607:2016-12-09:14393.479:3201845": {
+    "guid": "wofa:preview:windows-10-1607:2016-12-09:14393.479:3201845",
+    "kev": [],
+    "published": 1481241600
+  },
+  "wofa:preview:windows-10-1607:2017-06-27:14393.1378:4022723": {
+    "guid": "wofa:preview:windows-10-1607:2017-06-27:14393.1378:4022723",
+    "kev": [],
+    "published": 1498521600
+  },
+  "wofa:preview:windows-10-1607:2017-07-18:14393.1532:4025334": {
+    "guid": "wofa:preview:windows-10-1607:2017-07-18:14393.1532:4025334",
+    "kev": [],
+    "published": 1500336000
+  },
+  "wofa:preview:windows-10-1607:2017-08-16:14393.1613:4034661": {
+    "guid": "wofa:preview:windows-10-1607:2017-08-16:14393.1613:4034661",
+    "kev": [],
+    "published": 1502841600
+  },
+  "wofa:preview:windows-10-1607:2017-09-28:14393.1737:4038801": {
+    "guid": "wofa:preview:windows-10-1607:2017-09-28:14393.1737:4038801",
+    "kev": [],
+    "published": 1506556800
+  },
+  "wofa:preview:windows-10-1607:2017-10-17:14393.1794:4041688": {
+    "guid": "wofa:preview:windows-10-1607:2017-10-17:14393.1794:4041688",
+    "kev": [],
+    "published": 1508198400
+  },
+  "wofa:preview:windows-10-1607:2017-11-27:14393.1914:4051033": {
+    "guid": "wofa:preview:windows-10-1607:2017-11-27:14393.1914:4051033",
+    "kev": [],
+    "published": 1511740800
+  },
+  "wofa:preview:windows-10-1607:2018-01-17:14393.2035:4057142": {
+    "guid": "wofa:preview:windows-10-1607:2018-01-17:14393.2035:4057142",
+    "kev": [],
+    "published": 1516147200
+  },
+  "wofa:preview:windows-10-1607:2018-02-22:14393.2097:4077525": {
+    "guid": "wofa:preview:windows-10-1607:2018-02-22:14393.2097:4077525",
+    "kev": [],
+    "published": 1519257600
+  },
+  "wofa:preview:windows-10-1607:2018-03-22:14393.2155:4088889": {
+    "guid": "wofa:preview:windows-10-1607:2018-03-22:14393.2155:4088889",
+    "kev": [],
+    "published": 1521676800
+  },
+  "wofa:preview:windows-10-1607:2018-04-17:14393.2214:4093120": {
+    "guid": "wofa:preview:windows-10-1607:2018-04-17:14393.2214:4093120",
+    "kev": [],
+    "published": 1523923200
+  },
+  "wofa:preview:windows-10-1607:2018-05-17:14393.2273:4103720": {
+    "guid": "wofa:preview:windows-10-1607:2018-05-17:14393.2273:4103720",
+    "kev": [],
+    "published": 1526515200
+  },
+  "wofa:preview:windows-10-1607:2018-06-21:14393.2339:4284833": {
+    "guid": "wofa:preview:windows-10-1607:2018-06-21:14393.2339:4284833",
+    "kev": [],
+    "published": 1529539200
+  },
+  "wofa:preview:windows-10-1607:2018-07-24:14393.2395:4338822": {
+    "guid": "wofa:preview:windows-10-1607:2018-07-24:14393.2395:4338822",
+    "kev": [],
+    "published": 1532390400
+  },
+  "wofa:preview:windows-10-1607:2018-08-30:14393.2457:4343884": {
+    "guid": "wofa:preview:windows-10-1607:2018-08-30:14393.2457:4343884",
+    "kev": [],
+    "published": 1535587200
+  },
+  "wofa:preview:windows-10-1607:2018-09-20:14393.2515:4457127": {
+    "guid": "wofa:preview:windows-10-1607:2018-09-20:14393.2515:4457127",
+    "kev": [],
+    "published": 1537401600
+  },
+  "wofa:preview:windows-10-1607:2018-10-18:14393.2580:4462928": {
+    "guid": "wofa:preview:windows-10-1607:2018-10-18:14393.2580:4462928",
+    "kev": [],
+    "published": 1539820800
+  },
+  "wofa:preview:windows-10-1607:2018-11-27:14393.2639:4467684": {
+    "guid": "wofa:preview:windows-10-1607:2018-11-27:14393.2639:4467684",
+    "kev": [],
+    "published": 1543276800
+  },
+  "wofa:preview:windows-10-1607:2019-01-17:14393.2759:4480977": {
+    "guid": "wofa:preview:windows-10-1607:2019-01-17:14393.2759:4480977",
+    "kev": [],
+    "published": 1547683200
+  },
+  "wofa:preview:windows-10-1607:2019-02-19:14393.2828:4487006": {
+    "guid": "wofa:preview:windows-10-1607:2019-02-19:14393.2828:4487006",
+    "kev": [],
+    "published": 1550534400
+  },
+  "wofa:preview:windows-10-1607:2019-03-19:14393.2879:4489889": {
+    "guid": "wofa:preview:windows-10-1607:2019-03-19:14393.2879:4489889",
+    "kev": [],
+    "published": 1552953600
+  },
+  "wofa:preview:windows-10-1607:2019-04-25:14393.2941:4493473": {
+    "guid": "wofa:preview:windows-10-1607:2019-04-25:14393.2941:4493473",
+    "kev": [],
+    "published": 1556150400
+  },
+  "wofa:preview:windows-10-1607:2019-05-23:14393.2999:4499177": {
+    "guid": "wofa:preview:windows-10-1607:2019-05-23:14393.2999:4499177",
+    "kev": [],
+    "published": 1558569600
+  },
+  "wofa:preview:windows-10-1607:2019-06-18:14393.3053:4503294": {
+    "guid": "wofa:preview:windows-10-1607:2019-06-18:14393.3053:4503294",
+    "kev": [],
+    "published": 1560815999
+  },
+  "wofa:preview:windows-10-1607:2019-07-16:14393.3115:4507459": {
+    "guid": "wofa:preview:windows-10-1607:2019-07-16:14393.3115:4507459",
+    "kev": [],
+    "published": 1563235200
+  },
+  "wofa:preview:windows-10-1607:2019-08-17:14393.3181:4512495": {
+    "guid": "wofa:preview:windows-10-1607:2019-08-17:14393.3181:4512495",
+    "kev": [],
+    "published": 1565999999
+  },
+  "wofa:preview:windows-10-1607:2019-09-24:14393.3242:4516061": {
+    "guid": "wofa:preview:windows-10-1607:2019-09-24:14393.3242:4516061",
+    "kev": [],
+    "published": 1569283199
+  },
+  "wofa:preview:windows-10-1607:2019-10-15:14393.3300:4519979": {
+    "guid": "wofa:preview:windows-10-1607:2019-10-15:14393.3300:4519979",
+    "kev": [],
+    "published": 1571097599
+  },
+  "wofa:preview:windows-10-1607:2020-01-23:14393.3474:4534307": {
+    "guid": "wofa:preview:windows-10-1607:2020-01-23:14393.3474:4534307",
+    "kev": [],
+    "published": 1579737599
+  },
+  "wofa:preview:windows-10-1607:2020-02-25:14393.3542:4537806": {
+    "guid": "wofa:preview:windows-10-1607:2020-02-25:14393.3542:4537806",
+    "kev": [],
+    "published": 1582588799
+  },
+  "wofa:preview:windows-10-1607:2020-03-17:14393.3595:4541329": {
+    "guid": "wofa:preview:windows-10-1607:2020-03-17:14393.3595:4541329",
+    "kev": [],
+    "published": 1584403199
+  },
+  "wofa:preview:windows-10-1607:2020-04-21:14393.3659:4550947": {
+    "guid": "wofa:preview:windows-10-1607:2020-04-21:14393.3659:4550947",
+    "kev": [],
+    "published": 1587427199
+  },
+  "wofa:preview:windows-10-1809:2018-11-13:17763.107:4464455": {
+    "guid": "wofa:preview:windows-10-1809:2018-11-13:17763.107:4464455",
+    "kev": [],
+    "published": 1542067200
+  },
+  "wofa:preview:windows-10-1809:2018-12-05:17763.168:4469342": {
+    "guid": "wofa:preview:windows-10-1809:2018-12-05:17763.168:4469342",
+    "kev": [],
+    "published": 1543968000
+  },
+  "wofa:preview:windows-10-1809:2019-01-22:17763.292:4476976": {
+    "guid": "wofa:preview:windows-10-1809:2019-01-22:17763.292:4476976",
+    "kev": [],
+    "published": 1548115200
+  },
+  "wofa:preview:windows-10-1809:2019-03-01:17763.348:4482887": {
+    "guid": "wofa:preview:windows-10-1809:2019-03-01:17763.348:4482887",
+    "kev": [],
+    "published": 1551398400
+  },
+  "wofa:preview:windows-10-1809:2019-04-02:17763.404:4490481": {
+    "guid": "wofa:preview:windows-10-1809:2019-04-02:17763.404:4490481",
+    "kev": [],
+    "published": 1554163200
+  },
+  "wofa:preview:windows-10-1809:2019-05-03:17763.475:4495667": {
+    "guid": "wofa:preview:windows-10-1809:2019-05-03:17763.475:4495667",
+    "kev": [],
+    "published": 1556841600
+  },
+  "wofa:preview:windows-10-1809:2019-05-21:17763.529:4497934": {
+    "guid": "wofa:preview:windows-10-1809:2019-05-21:17763.529:4497934",
+    "kev": [],
+    "published": 1558396800
+  },
+  "wofa:preview:windows-10-1809:2019-06-18:17763.592:4501371": {
+    "guid": "wofa:preview:windows-10-1809:2019-06-18:17763.592:4501371",
+    "kev": [],
+    "published": 1560816000
+  },
+  "wofa:preview:windows-10-1809:2019-07-22:17763.652:4505658": {
+    "guid": "wofa:preview:windows-10-1809:2019-07-22:17763.652:4505658",
+    "kev": [],
+    "published": 1563753600
+  },
+  "wofa:preview:windows-10-1809:2019-08-17:17763.720:4512534": {
+    "guid": "wofa:preview:windows-10-1809:2019-08-17:17763.720:4512534",
+    "kev": [],
+    "published": 1566000000
+  },
+  "wofa:preview:windows-10-1809:2019-09-24:17763.774:4516077": {
+    "guid": "wofa:preview:windows-10-1809:2019-09-24:17763.774:4516077",
+    "kev": [],
+    "published": 1569283200
+  },
+  "wofa:preview:windows-10-1809:2019-10-15:17763.832:4520062": {
+    "guid": "wofa:preview:windows-10-1809:2019-10-15:17763.832:4520062",
+    "kev": [],
+    "published": 1571097600
+  },
+  "wofa:preview:windows-10-1809:2020-01-23:17763.1012:4534321": {
+    "guid": "wofa:preview:windows-10-1809:2020-01-23:17763.1012:4534321",
+    "kev": [],
+    "published": 1579737600
+  },
+  "wofa:preview:windows-10-1809:2020-02-25:17763.1075:4537818": {
+    "guid": "wofa:preview:windows-10-1809:2020-02-25:17763.1075:4537818",
+    "kev": [],
+    "published": 1582588800
+  },
+  "wofa:preview:windows-10-1809:2020-03-17:17763.1131:4541331": {
+    "guid": "wofa:preview:windows-10-1809:2020-03-17:17763.1131:4541331",
+    "kev": [],
+    "published": 1584403200
+  },
+  "wofa:preview:windows-10-1809:2020-04-21:17763.1192:4550969": {
+    "guid": "wofa:preview:windows-10-1809:2020-04-21:17763.1192:4550969",
+    "kev": [],
+    "published": 1587427200
+  },
+  "wofa:preview:windows-10-1809:2020-07-21:17763.1369:4559003": {
+    "guid": "wofa:preview:windows-10-1809:2020-07-21:17763.1369:4559003",
+    "kev": [],
+    "published": 1595289600
+  },
+  "wofa:preview:windows-10-1809:2020-08-20:17763.1432:4571748": {
+    "guid": "wofa:preview:windows-10-1809:2020-08-20:17763.1432:4571748",
+    "kev": [],
+    "published": 1597881600
+  },
+  "wofa:preview:windows-10-1809:2020-09-16:17763.1490:4577069": {
+    "guid": "wofa:preview:windows-10-1809:2020-09-16:17763.1490:4577069",
+    "kev": [],
+    "published": 1600214400
+  },
+  "wofa:preview:windows-10-1809:2020-10-20:17763.1554:4580390": {
+    "guid": "wofa:preview:windows-10-1809:2020-10-20:17763.1554:4580390",
+    "kev": [],
+    "published": 1603152000
+  },
+  "wofa:preview:windows-10-1809:2020-11-19:17763.1613:4586839": {
+    "guid": "wofa:preview:windows-10-1809:2020-11-19:17763.1613:4586839",
+    "kev": [],
+    "published": 1605744000
+  },
+  "wofa:preview:windows-10-1809:2021-01-21:17763.1728:4598296": {
+    "guid": "wofa:preview:windows-10-1809:2021-01-21:17763.1728:4598296",
+    "kev": [],
+    "published": 1611187200
+  },
+  "wofa:preview:windows-10-1809:2021-02-16:17763.1790:4601383": {
+    "guid": "wofa:preview:windows-10-1809:2021-02-16:17763.1790:4601383",
+    "kev": [],
+    "published": 1613433600
+  },
+  "wofa:preview:windows-10-1809:2021-03-25:17763.1852:5000854": {
+    "guid": "wofa:preview:windows-10-1809:2021-03-25:17763.1852:5000854",
+    "kev": [],
+    "published": 1616630400
+  },
+  "wofa:preview:windows-10-1809:2021-04-22:17763.1911:5001384": {
+    "guid": "wofa:preview:windows-10-1809:2021-04-22:17763.1911:5001384",
+    "kev": [],
+    "published": 1619049600
+  },
+  "wofa:preview:windows-10-1809:2021-05-20:17763.1971:5003217": {
+    "guid": "wofa:preview:windows-10-1809:2021-05-20:17763.1971:5003217",
+    "kev": [],
+    "published": 1621468800
+  },
+  "wofa:preview:windows-10-1809:2021-06-15:17763.2028:5003703": {
+    "guid": "wofa:preview:windows-10-1809:2021-06-15:17763.2028:5003703",
+    "kev": [],
+    "published": 1623715200
+  },
+  "wofa:preview:windows-10-1809:2021-07-20:17763.2090:5004308": {
+    "guid": "wofa:preview:windows-10-1809:2021-07-20:17763.2090:5004308",
+    "kev": [],
+    "published": 1626739200
+  },
+  "wofa:preview:windows-10-1809:2021-08-26:17763.2145:5005102": {
+    "guid": "wofa:preview:windows-10-1809:2021-08-26:17763.2145:5005102",
+    "kev": [],
+    "published": 1629936000
+  },
+  "wofa:preview:windows-10-1809:2021-09-21:17763.2213:5005625": {
+    "guid": "wofa:preview:windows-10-1809:2021-09-21:17763.2213:5005625",
+    "kev": [],
+    "published": 1632182400
+  },
+  "wofa:preview:windows-10-1809:2021-10-19:17763.2268:5006744": {
+    "guid": "wofa:preview:windows-10-1809:2021-10-19:17763.2268:5006744",
+    "kev": [],
+    "published": 1634601600
+  },
+  "wofa:preview:windows-10-1809:2021-11-22:17763.2330:5007266": {
+    "guid": "wofa:preview:windows-10-1809:2021-11-22:17763.2330:5007266",
+    "kev": [],
+    "published": 1637539200
+  },
+  "wofa:preview:windows-10-1809:2022-01-25:17763.2510:5009616": {
+    "guid": "wofa:preview:windows-10-1809:2022-01-25:17763.2510:5009616",
+    "kev": [],
+    "published": 1643068800
+  },
+  "wofa:preview:windows-10-1809:2022-02-15:17763.2628:5010427": {
+    "guid": "wofa:preview:windows-10-1809:2022-02-15:17763.2628:5010427",
+    "kev": [],
+    "published": 1644883200
+  },
+  "wofa:preview:windows-10-1809:2022-03-22:17763.2746:5011551": {
+    "guid": "wofa:preview:windows-10-1809:2022-03-22:17763.2746:5011551",
+    "kev": [],
+    "published": 1647907200
+  },
+  "wofa:preview:windows-10-1809:2022-04-21:17763.2867:5012636": {
+    "guid": "wofa:preview:windows-10-1809:2022-04-21:17763.2867:5012636",
+    "kev": [],
+    "published": 1650499200
+  },
+  "wofa:preview:windows-10-1809:2022-05-24:17763.2989:5014022": {
+    "guid": "wofa:preview:windows-10-1809:2022-05-24:17763.2989:5014022",
+    "kev": [],
+    "published": 1653350400
+  },
+  "wofa:preview:windows-10-1809:2022-06-23:17763.3113:5014669": {
+    "guid": "wofa:preview:windows-10-1809:2022-06-23:17763.3113:5014669",
+    "kev": [],
+    "published": 1655942400
+  },
+  "wofa:preview:windows-10-1809:2022-07-21:17763.3232:5015880": {
+    "guid": "wofa:preview:windows-10-1809:2022-07-21:17763.3232:5015880",
+    "kev": [],
+    "published": 1658361600
+  },
+  "wofa:preview:windows-10-1809:2022-08-23:17763.3346:5016690": {
+    "guid": "wofa:preview:windows-10-1809:2022-08-23:17763.3346:5016690",
+    "kev": [],
+    "published": 1661212800
+  },
+  "wofa:preview:windows-10-1809:2022-09-20:17763.3469:5017379": {
+    "guid": "wofa:preview:windows-10-1809:2022-09-20:17763.3469:5017379",
+    "kev": [],
+    "published": 1663632000
+  },
+  "wofa:preview:windows-10-21h2:2021-11-16:19044.1288:": {
+    "guid": "wofa:preview:windows-10-21h2:2021-11-16:19044.1288:",
+    "kev": [],
+    "published": 1637020800
+  },
+  "wofa:preview:windows-10-21h2:2021-11-22:19044.1387:5007253": {
+    "guid": "wofa:preview:windows-10-21h2:2021-11-22:19044.1387:5007253",
+    "kev": [],
+    "published": 1637539199
+  },
+  "wofa:preview:windows-10-21h2:2022-01-25:19044.1503:5009596": {
+    "guid": "wofa:preview:windows-10-21h2:2022-01-25:19044.1503:5009596",
+    "kev": [],
+    "published": 1643068799
+  },
+  "wofa:preview:windows-10-21h2:2022-02-15:19044.1566:5010415": {
+    "guid": "wofa:preview:windows-10-21h2:2022-02-15:19044.1566:5010415",
+    "kev": [],
+    "published": 1644883199
+  },
+  "wofa:preview:windows-10-21h2:2022-03-22:19044.1620:5011543": {
+    "guid": "wofa:preview:windows-10-21h2:2022-03-22:19044.1620:5011543",
+    "kev": [],
+    "published": 1647907199
+  },
+  "wofa:preview:windows-10-21h2:2022-04-25:19044.1682:5011831": {
+    "guid": "wofa:preview:windows-10-21h2:2022-04-25:19044.1682:5011831",
+    "kev": [],
+    "published": 1650844800
+  },
+  "wofa:preview:windows-10-21h2:2022-06-02:19044.1741:5014023": {
+    "guid": "wofa:preview:windows-10-21h2:2022-06-02:19044.1741:5014023",
+    "kev": [],
+    "published": 1654128000
+  },
+  "wofa:preview:windows-10-21h2:2022-06-28:19044.1806:5014666": {
+    "guid": "wofa:preview:windows-10-21h2:2022-06-28:19044.1806:5014666",
+    "kev": [],
+    "published": 1656374400
+  },
+  "wofa:preview:windows-10-21h2:2022-07-26:19044.1865:5015878": {
+    "guid": "wofa:preview:windows-10-21h2:2022-07-26:19044.1865:5015878",
+    "kev": [],
+    "published": 1658793600
+  },
+  "wofa:preview:windows-10-21h2:2022-08-26:19044.1949:5016688": {
+    "guid": "wofa:preview:windows-10-21h2:2022-08-26:19044.1949:5016688",
+    "kev": [],
+    "published": 1661472000
+  },
+  "wofa:preview:windows-10-21h2:2022-09-20:19044.2075:5017380": {
+    "guid": "wofa:preview:windows-10-21h2:2022-09-20:19044.2075:5017380",
+    "kev": [],
+    "published": 1663631999
+  },
+  "wofa:preview:windows-10-21h2:2022-10-25:19044.2193:5018482": {
+    "guid": "wofa:preview:windows-10-21h2:2022-10-25:19044.2193:5018482",
+    "kev": [],
+    "published": 1666656000
+  },
+  "wofa:preview:windows-10-21h2:2022-11-15:19044.2311:5020030": {
+    "guid": "wofa:preview:windows-10-21h2:2022-11-15:19044.2311:5020030",
+    "kev": [],
+    "published": 1668470399
+  },
+  "wofa:preview:windows-10-21h2:2023-01-19:19044.2546:5019275": {
+    "guid": "wofa:preview:windows-10-21h2:2023-01-19:19044.2546:5019275",
+    "kev": [],
+    "published": 1674086399
+  },
+  "wofa:preview:windows-10-21h2:2023-02-21:19044.2673:5022906": {
+    "guid": "wofa:preview:windows-10-21h2:2023-02-21:19044.2673:5022906",
+    "kev": [],
+    "published": 1676937599
+  },
+  "wofa:preview:windows-10-21h2:2023-03-21:19044.2788:5023773": {
+    "guid": "wofa:preview:windows-10-21h2:2023-03-21:19044.2788:5023773",
+    "kev": [],
+    "published": 1679356799
+  },
+  "wofa:preview:windows-10-22h2:2022-10-18:19045.2130:": {
+    "guid": "wofa:preview:windows-10-22h2:2022-10-18:19045.2130:",
+    "kev": [],
+    "published": 1666051200
+  },
+  "wofa:preview:windows-10-22h2:2022-11-15:19045.2311:5020030": {
+    "guid": "wofa:preview:windows-10-22h2:2022-11-15:19045.2311:5020030",
+    "kev": [],
+    "published": 1668470400
+  },
+  "wofa:preview:windows-10-22h2:2023-01-19:19045.2546:5019275": {
+    "guid": "wofa:preview:windows-10-22h2:2023-01-19:19045.2546:5019275",
+    "kev": [],
+    "published": 1674086400
+  },
+  "wofa:preview:windows-10-22h2:2023-02-21:19045.2673:5022906": {
+    "guid": "wofa:preview:windows-10-22h2:2023-02-21:19045.2673:5022906",
+    "kev": [],
+    "published": 1676937600
+  },
+  "wofa:preview:windows-10-22h2:2023-03-21:19045.2788:5023773": {
+    "guid": "wofa:preview:windows-10-22h2:2023-03-21:19045.2788:5023773",
+    "kev": [],
+    "published": 1679356800
+  },
+  "wofa:preview:windows-10-22h2:2023-04-25:19045.2913:5025297": {
+    "guid": "wofa:preview:windows-10-22h2:2023-04-25:19045.2913:5025297",
+    "kev": [],
+    "published": 1682380800
+  },
+  "wofa:preview:windows-10-22h2:2023-05-23:19045.3031:5026435": {
+    "guid": "wofa:preview:windows-10-22h2:2023-05-23:19045.3031:5026435",
+    "kev": [],
+    "published": 1684800000
+  },
+  "wofa:preview:windows-10-22h2:2023-06-27:19045.3155:5027293": {
+    "guid": "wofa:preview:windows-10-22h2:2023-06-27:19045.3155:5027293",
+    "kev": [],
+    "published": 1687824000
+  },
+  "wofa:preview:windows-10-22h2:2023-07-25:19045.3271:5028244": {
+    "guid": "wofa:preview:windows-10-22h2:2023-07-25:19045.3271:5028244",
+    "kev": [],
+    "published": 1690243200
+  },
+  "wofa:preview:windows-10-22h2:2023-08-22:19045.3393:5029331": {
+    "guid": "wofa:preview:windows-10-22h2:2023-08-22:19045.3393:5029331",
+    "kev": [],
+    "published": 1692662400
+  },
+  "wofa:preview:windows-10-22h2:2023-09-26:19045.3516:5030300": {
+    "guid": "wofa:preview:windows-10-22h2:2023-09-26:19045.3516:5030300",
+    "kev": [],
+    "published": 1695686400
+  },
+  "wofa:preview:windows-10-22h2:2023-10-26:19045.3636:5031445": {
+    "guid": "wofa:preview:windows-10-22h2:2023-10-26:19045.3636:5031445",
+    "kev": [],
+    "published": 1698278400
+  },
+  "wofa:preview:windows-10-22h2:2023-11-30:19045.3758:5032278": {
+    "guid": "wofa:preview:windows-10-22h2:2023-11-30:19045.3758:5032278",
+    "kev": [],
+    "published": 1701302400
+  },
+  "wofa:preview:windows-10-22h2:2024-01-23:19045.3996:5034203": {
+    "guid": "wofa:preview:windows-10-22h2:2024-01-23:19045.3996:5034203",
+    "kev": [],
+    "published": 1705967999
+  },
+  "wofa:preview:windows-10-22h2:2024-02-29:19045.4123:5034843": {
+    "guid": "wofa:preview:windows-10-22h2:2024-02-29:19045.4123:5034843",
+    "kev": [],
+    "published": 1709164799
+  },
+  "wofa:preview:windows-10-22h2:2024-03-26:19045.4239:5035941": {
+    "guid": "wofa:preview:windows-10-22h2:2024-03-26:19045.4239:5035941",
+    "kev": [],
+    "published": 1711411199
+  },
+  "wofa:preview:windows-10-22h2:2024-04-23:19045.4355:5036979": {
+    "guid": "wofa:preview:windows-10-22h2:2024-04-23:19045.4355:5036979",
+    "kev": [],
+    "published": 1713830399
+  },
+  "wofa:preview:windows-10-22h2:2024-05-29:19045.4474:5037849": {
+    "guid": "wofa:preview:windows-10-22h2:2024-05-29:19045.4474:5037849",
+    "kev": [],
+    "published": 1716940799
+  },
+  "wofa:preview:windows-10-22h2:2024-06-25:19045.4598:5039299": {
+    "guid": "wofa:preview:windows-10-22h2:2024-06-25:19045.4598:5039299",
+    "kev": [],
+    "published": 1719273599
+  },
+  "wofa:preview:windows-10-22h2:2024-07-23:19045.4717:5040525": {
+    "guid": "wofa:preview:windows-10-22h2:2024-07-23:19045.4717:5040525",
+    "kev": [],
+    "published": 1721692800
+  },
+  "wofa:preview:windows-10-22h2:2024-08-29:19045.4842:5041582": {
+    "guid": "wofa:preview:windows-10-22h2:2024-08-29:19045.4842:5041582",
+    "kev": [],
+    "published": 1724889600
+  },
+  "wofa:preview:windows-10-22h2:2024-09-24:19045.4957:5043131": {
+    "guid": "wofa:preview:windows-10-22h2:2024-09-24:19045.4957:5043131",
+    "kev": [],
+    "published": 1727136000
+  },
+  "wofa:preview:windows-10-22h2:2024-10-22:19045.5073:5045594": {
+    "guid": "wofa:preview:windows-10-22h2:2024-10-22:19045.5073:5045594",
+    "kev": [],
+    "published": 1729555199
+  },
+  "wofa:preview:windows-10-22h2:2024-11-21:19045.5198:5046714": {
+    "guid": "wofa:preview:windows-10-22h2:2024-11-21:19045.5198:5046714",
+    "kev": [],
+    "published": 1732147198
+  },
+  "wofa:preview:windows-10-22h2:2025-01-28:19045.5440:5050081": {
+    "guid": "wofa:preview:windows-10-22h2:2025-01-28:19045.5440:5050081",
+    "kev": [],
+    "published": 1738022399
+  },
+  "wofa:preview:windows-10-22h2:2025-02-25:19045.5555:5052077": {
+    "guid": "wofa:preview:windows-10-22h2:2025-02-25:19045.5555:5052077",
+    "kev": [],
+    "published": 1740441598
+  },
+  "wofa:preview:windows-10-22h2:2025-03-25:19045.5679:5053643": {
+    "guid": "wofa:preview:windows-10-22h2:2025-03-25:19045.5679:5053643",
+    "kev": [],
+    "published": 1742860799
+  },
+  "wofa:preview:windows-10-22h2:2025-04-22:19045.5796:5055612": {
+    "guid": "wofa:preview:windows-10-22h2:2025-04-22:19045.5796:5055612",
+    "kev": [],
+    "published": 1745279999
+  },
+  "wofa:preview:windows-10-22h2:2025-05-28:19045.5917:5058481": {
+    "guid": "wofa:preview:windows-10-22h2:2025-05-28:19045.5917:5058481",
+    "kev": [],
+    "published": 1748390399
+  },
+  "wofa:preview:windows-10-22h2:2025-06-24:19045.6036:5061087": {
+    "guid": "wofa:preview:windows-10-22h2:2025-06-24:19045.6036:5061087",
+    "kev": [],
+    "published": 1750723200
+  },
+  "wofa:preview:windows-10-22h2:2025-07-22:19045.6159:5062649": {
+    "guid": "wofa:preview:windows-10-22h2:2025-07-22:19045.6159:5062649",
+    "kev": [],
+    "published": 1753142398
+  },
+  "wofa:preview:windows-10-22h2:2025-08-26:19045.6282:5063842": {
+    "guid": "wofa:preview:windows-10-22h2:2025-08-26:19045.6282:5063842",
+    "kev": [],
+    "published": 1756166399
+  },
+  "wofa:preview:windows-10-22h2:2025-09-25:19045.6396:5066198": {
+    "guid": "wofa:preview:windows-10-22h2:2025-09-25:19045.6396:5066198",
+    "kev": [],
+    "published": 1758758400
+  },
+  "wofa:preview:windows-11-23h2:2023-10-31:22631.2428:": {
+    "guid": "wofa:preview:windows-11-23h2:2023-10-31:22631.2428:",
+    "kev": [],
+    "published": 1698710399
+  },
+  "wofa:preview:windows-11-23h2:2023-10-31:22631.2506:5031455": {
+    "guid": "wofa:preview:windows-11-23h2:2023-10-31:22631.2506:5031455",
+    "kev": [],
+    "published": 1698710400
+  },
+  "wofa:preview:windows-11-23h2:2023-12-04:22631.2792:5032288": {
+    "guid": "wofa:preview:windows-11-23h2:2023-12-04:22631.2792:5032288",
+    "kev": [],
+    "published": 1701648000
+  },
+  "wofa:preview:windows-11-23h2:2024-01-23:22631.3085:5034204": {
+    "guid": "wofa:preview:windows-11-23h2:2024-01-23:22631.3085:5034204",
+    "kev": [],
+    "published": 1705968000
+  },
+  "wofa:preview:windows-11-23h2:2024-02-29:22631.3235:5034848": {
+    "guid": "wofa:preview:windows-11-23h2:2024-02-29:22631.3235:5034848",
+    "kev": [],
+    "published": 1709164800
+  },
+  "wofa:preview:windows-11-23h2:2024-03-26:22631.3374:5035942": {
+    "guid": "wofa:preview:windows-11-23h2:2024-03-26:22631.3374:5035942",
+    "kev": [],
+    "published": 1711411200
+  },
+  "wofa:preview:windows-11-23h2:2024-04-23:22631.3527:5036980": {
+    "guid": "wofa:preview:windows-11-23h2:2024-04-23:22631.3527:5036980",
+    "kev": [],
+    "published": 1713830400
+  },
+  "wofa:preview:windows-11-23h2:2024-05-29:22631.3672:5037853": {
+    "guid": "wofa:preview:windows-11-23h2:2024-05-29:22631.3672:5037853",
+    "kev": [],
+    "published": 1716940800
+  },
+  "wofa:preview:windows-11-23h2:2024-06-25:22631.3810:5039302": {
+    "guid": "wofa:preview:windows-11-23h2:2024-06-25:22631.3810:5039302",
+    "kev": [],
+    "published": 1719273600
+  },
+  "wofa:preview:windows-11-23h2:2024-07-25:22631.3958:5040527": {
+    "guid": "wofa:preview:windows-11-23h2:2024-07-25:22631.3958:5040527",
+    "kev": [],
+    "published": 1721865600
+  },
+  "wofa:preview:windows-11-23h2:2024-08-27:22631.4112:5041587": {
+    "guid": "wofa:preview:windows-11-23h2:2024-08-27:22631.4112:5041587",
+    "kev": [],
+    "published": 1724716800
+  },
+  "wofa:preview:windows-11-23h2:2024-09-26:22631.4249:5043145": {
+    "guid": "wofa:preview:windows-11-23h2:2024-09-26:22631.4249:5043145",
+    "kev": [],
+    "published": 1727308800
+  },
+  "wofa:preview:windows-11-23h2:2024-10-22:22631.4391:5044380": {
+    "guid": "wofa:preview:windows-11-23h2:2024-10-22:22631.4391:5044380",
+    "kev": [],
+    "published": 1729555200
+  },
+  "wofa:preview:windows-11-23h2:2024-11-21:22631.4541:5046732": {
+    "guid": "wofa:preview:windows-11-23h2:2024-11-21:22631.4541:5046732",
+    "kev": [],
+    "published": 1732147199
+  },
+  "wofa:preview:windows-11-23h2:2025-01-29:22631.4830:5050092": {
+    "guid": "wofa:preview:windows-11-23h2:2025-01-29:22631.4830:5050092",
+    "kev": [],
+    "published": 1738108800
+  },
+  "wofa:preview:windows-11-23h2:2025-02-25:22631.4974:5052094": {
+    "guid": "wofa:preview:windows-11-23h2:2025-02-25:22631.4974:5052094",
+    "kev": [],
+    "published": 1740441599
+  },
+  "wofa:preview:windows-11-23h2:2025-03-25:22631.5126:5053657": {
+    "guid": "wofa:preview:windows-11-23h2:2025-03-25:22631.5126:5053657",
+    "kev": [],
+    "published": 1742860800
+  },
+  "wofa:preview:windows-11-23h2:2025-04-22:22631.5262:5055629": {
+    "guid": "wofa:preview:windows-11-23h2:2025-04-22:22631.5262:5055629",
+    "kev": [],
+    "published": 1745280000
+  },
+  "wofa:preview:windows-11-23h2:2025-05-27:22631.5413:5058502": {
+    "guid": "wofa:preview:windows-11-23h2:2025-05-27:22631.5413:5058502",
+    "kev": [],
+    "published": 1748304000
+  },
+  "wofa:preview:windows-11-23h2:2025-06-26:22631.5549:5060826": {
+    "guid": "wofa:preview:windows-11-23h2:2025-06-26:22631.5549:5060826",
+    "kev": [],
+    "published": 1750895999
+  },
+  "wofa:preview:windows-11-23h2:2025-07-22:22631.5699:5062663": {
+    "guid": "wofa:preview:windows-11-23h2:2025-07-22:22631.5699:5062663",
+    "kev": [],
+    "published": 1753142399
+  },
+  "wofa:preview:windows-11-23h2:2025-08-26:22631.5840:5064080": {
+    "guid": "wofa:preview:windows-11-23h2:2025-08-26:22631.5840:5064080",
+    "kev": [],
+    "published": 1756166400
+  },
+  "wofa:preview:windows-11-23h2:2025-09-23:22631.5984:5065790": {
+    "guid": "wofa:preview:windows-11-23h2:2025-09-23:22631.5984:5065790",
+    "kev": [],
+    "published": 1758585600
+  },
+  "wofa:preview:windows-11-23h2:2025-10-28:22631.6133:5067112": {
+    "guid": "wofa:preview:windows-11-23h2:2025-10-28:22631.6133:5067112",
+    "kev": [],
+    "published": 1761609598
+  },
+  "wofa:preview:windows-11-23h2:2025-11-20:22631.6276:5070312": {
+    "guid": "wofa:preview:windows-11-23h2:2025-11-20:22631.6276:5070312",
+    "kev": [],
+    "published": 1763596800
+  },
+  "wofa:preview:windows-11-24h2:2024-10-24:26100.2161:5044384": {
+    "guid": "wofa:preview:windows-11-24h2:2024-10-24:26100.2161:5044384",
+    "kev": [],
+    "published": 1729728000
+  },
+  "wofa:preview:windows-11-24h2:2024-11-21:26100.2454:5046740": {
+    "guid": "wofa:preview:windows-11-24h2:2024-11-21:26100.2454:5046740",
+    "kev": [],
+    "published": 1732147200
+  },
+  "wofa:preview:windows-11-24h2:2025-01-28:26100.3037:5050094": {
+    "guid": "wofa:preview:windows-11-24h2:2025-01-28:26100.3037:5050094",
+    "kev": [],
+    "published": 1738022400
+  },
+  "wofa:preview:windows-11-24h2:2025-02-25:26100.3323:5052093": {
+    "guid": "wofa:preview:windows-11-24h2:2025-02-25:26100.3323:5052093",
+    "kev": [],
+    "published": 1740441600
+  },
+  "wofa:preview:windows-11-24h2:2025-03-27:26100.3624:5053656": {
+    "guid": "wofa:preview:windows-11-24h2:2025-03-27:26100.3624:5053656",
+    "kev": [],
+    "published": 1743033600
+  },
+  "wofa:preview:windows-11-24h2:2025-04-25:26100.3915:5055627": {
+    "guid": "wofa:preview:windows-11-24h2:2025-04-25:26100.3915:5055627",
+    "kev": [],
+    "published": 1745539200
+  },
+  "wofa:preview:windows-11-24h2:2025-05-28:26100.4202:5058499": {
+    "guid": "wofa:preview:windows-11-24h2:2025-05-28:26100.4202:5058499",
+    "kev": [],
+    "published": 1748390400
+  },
+  "wofa:preview:windows-11-24h2:2025-06-26:26100.4484:5060829": {
+    "guid": "wofa:preview:windows-11-24h2:2025-06-26:26100.4484:5060829",
+    "kev": [],
+    "published": 1750896000
+  },
+  "wofa:preview:windows-11-24h2:2025-07-22:26100.4770:5062660": {
+    "guid": "wofa:preview:windows-11-24h2:2025-07-22:26100.4770:5062660",
+    "kev": [],
+    "published": 1753142400
+  },
+  "wofa:preview:windows-11-24h2:2025-08-29:26100.5074:5064081": {
+    "guid": "wofa:preview:windows-11-24h2:2025-08-29:26100.5074:5064081",
+    "kev": [],
+    "published": 1756425600
+  },
+  "wofa:preview:windows-11-24h2:2025-09-29:26100.6725:5065789": {
+    "guid": "wofa:preview:windows-11-24h2:2025-09-29:26100.6725:5065789",
+    "kev": [],
+    "published": 1759104000
+  },
+  "wofa:preview:windows-11-24h2:2025-10-28:26100.7019:5067036": {
+    "guid": "wofa:preview:windows-11-24h2:2025-10-28:26100.7019:5067036",
+    "kev": [],
+    "published": 1761609599
+  },
+  "wofa:preview:windows-11-24h2:2025-12-01:26100.7309:5070311": {
+    "guid": "wofa:preview:windows-11-24h2:2025-12-01:26100.7309:5070311",
+    "kev": [],
+    "published": 1764547199
+  },
+  "wofa:preview:windows-11-24h2:2026-01-29:26100.7705:5074105": {
+    "guid": "wofa:preview:windows-11-24h2:2026-01-29:26100.7705:5074105",
+    "kev": [],
+    "published": 1769644799
+  },
+  "wofa:preview:windows-11-24h2:2026-02-24:26100.7922:5077241": {
+    "guid": "wofa:preview:windows-11-24h2:2026-02-24:26100.7922:5077241",
+    "kev": [],
+    "published": 1771891198
+  },
+  "wofa:preview:windows-11-24h2:2026-03-26:26100.8116:5079391": {
+    "guid": "wofa:preview:windows-11-24h2:2026-03-26:26100.8116:5079391",
+    "kev": [],
+    "published": 1774483198
+  },
+  "wofa:preview:windows-11-24h2:2026-04-30:26100.8328:5083631": {
+    "guid": "wofa:preview:windows-11-24h2:2026-04-30:26100.8328:5083631",
+    "kev": [],
+    "published": 1777507198
+  },
+  "wofa:preview:windows-11-24h2:2026-05-26:26100.8524:5089573": {
+    "guid": "wofa:preview:windows-11-24h2:2026-05-26:26100.8524:5089573",
+    "kev": [],
+    "published": 1779753598
+  },
+  "wofa:preview:windows-11-24h2:2026-06-23:26100.8737:5095093": {
+    "guid": "wofa:preview:windows-11-24h2:2026-06-23:26100.8737:5095093",
+    "kev": [],
+    "published": 1782172798
+  },
+  "wofa:preview:windows-11-24h2:2026-07-28:26100.8973:5101684": {
+    "guid": "wofa:preview:windows-11-24h2:2026-07-28:26100.8973:5101684",
+    "kev": [],
+    "published": 1785196798
+  },
+  "wofa:preview:windows-11-24h2:2026-08-27:26100.9278:5120998": {
+    "guid": "wofa:preview:windows-11-24h2:2026-08-27:26100.9278:5120998",
+    "kev": [],
+    "published": 1787788798
+  },
+  "wofa:preview:windows-11-24h2:2026-09-22:26100.9550:5124010": {
+    "guid": "wofa:preview:windows-11-24h2:2026-09-22:26100.9550:5124010",
+    "kev": [],
+    "published": 1790035198
+  },
+  "wofa:preview:windows-11-25h2:2025-10-28:26200.7019:5067036": {
+    "guid": "wofa:preview:windows-11-25h2:2025-10-28:26200.7019:5067036",
+    "kev": [],
+    "published": 1761609600
+  },
+  "wofa:preview:windows-11-25h2:2025-12-01:26200.7309:5070311": {
+    "guid": "wofa:preview:windows-11-25h2:2025-12-01:26200.7309:5070311",
+    "kev": [],
+    "published": 1764547200
+  },
+  "wofa:preview:windows-11-25h2:2026-01-29:26200.7705:5074105": {
+    "guid": "wofa:preview:windows-11-25h2:2026-01-29:26200.7705:5074105",
+    "kev": [],
+    "published": 1769644800
+  },
+  "wofa:preview:windows-11-25h2:2026-02-24:26200.7922:5077241": {
+    "guid": "wofa:preview:windows-11-25h2:2026-02-24:26200.7922:5077241",
+    "kev": [],
+    "published": 1771891199
+  },
+  "wofa:preview:windows-11-25h2:2026-03-26:26200.8116:5079391": {
+    "guid": "wofa:preview:windows-11-25h2:2026-03-26:26200.8116:5079391",
+    "kev": [],
+    "published": 1774483199
+  },
+  "wofa:preview:windows-11-25h2:2026-04-30:26200.8328:5083631": {
+    "guid": "wofa:preview:windows-11-25h2:2026-04-30:26200.8328:5083631",
+    "kev": [],
+    "published": 1777507199
+  },
+  "wofa:preview:windows-11-25h2:2026-05-26:26200.8524:5089573": {
+    "guid": "wofa:preview:windows-11-25h2:2026-05-26:26200.8524:5089573",
+    "kev": [],
+    "published": 1779753599
+  },
+  "wofa:preview:windows-11-25h2:2026-06-23:26200.8737:5095093": {
+    "guid": "wofa:preview:windows-11-25h2:2026-06-23:26200.8737:5095093",
+    "kev": [],
+    "published": 1782172799
+  },
+  "wofa:preview:windows-11-25h2:2026-07-28:26200.8973:5101684": {
+    "guid": "wofa:preview:windows-11-25h2:2026-07-28:26200.8973:5101684",
+    "kev": [],
+    "published": 1785196799
+  },
+  "wofa:preview:windows-11-25h2:2026-08-27:26200.9278:5120998": {
+    "guid": "wofa:preview:windows-11-25h2:2026-08-27:26200.9278:5120998",
+    "kev": [],
+    "published": 1787788799
+  },
+  "wofa:preview:windows-11-25h2:2026-09-22:26200.9550:5124010": {
+    "guid": "wofa:preview:windows-11-25h2:2026-09-22:26200.9550:5124010",
+    "kev": [],
+    "published": 1790035199
+  },
+  "wofa:preview:windows-11-25h2:2026-10-28:26200.9818:5127936": {
+    "guid": "wofa:preview:windows-11-25h2:2026-10-28:26200.9818:5127936",
+    "kev": [],
+    "published": 1793145598
+  },
+  "wofa:preview:windows-11-25h2:2026-11-19:26200.10075:5132057": {
+    "guid": "wofa:preview:windows-11-25h2:2026-11-19:26200.10075:5132057",
+    "kev": [],
+    "published": 1795046398
+  },
+  "wofa:preview:windows-11-26h1:2026-02-24:28000.1643:5077239": {
+    "guid": "wofa:preview:windows-11-26h1:2026-02-24:28000.1643:5077239",
+    "kev": [],
+    "published": 1771891200
+  },
+  "wofa:preview:windows-11-26h1:2026-03-26:28000.1764:5079489": {
+    "guid": "wofa:preview:windows-11-26h1:2026-03-26:28000.1764:5079489",
+    "kev": [],
+    "published": 1774483200
+  },
+  "wofa:preview:windows-11-26h1:2026-04-30:28000.1896:5083806": {
+    "guid": "wofa:preview:windows-11-26h1:2026-04-30:28000.1896:5083806",
+    "kev": [],
+    "published": 1777507200
+  },
+  "wofa:preview:windows-11-26h1:2026-05-26:28000.2179:5089570": {
+    "guid": "wofa:preview:windows-11-26h1:2026-05-26:28000.2179:5089570",
+    "kev": [],
+    "published": 1779753600
+  },
+  "wofa:preview:windows-11-26h1:2026-06-23:28000.2340:5095091": {
+    "guid": "wofa:preview:windows-11-26h1:2026-06-23:28000.2340:5095091",
+    "kev": [],
+    "published": 1782172800
+  },
+  "wofa:preview:windows-11-26h1:2026-07-28:28000.2608:5101681": {
+    "guid": "wofa:preview:windows-11-26h1:2026-07-28:28000.2608:5101681",
+    "kev": [],
+    "published": 1785196800
+  },
+  "wofa:preview:windows-11-26h1:2026-08-27:28000.2804:5120996": {
+    "guid": "wofa:preview:windows-11-26h1:2026-08-27:28000.2804:5120996",
+    "kev": [],
+    "published": 1787788800
+  },
+  "wofa:preview:windows-11-26h1:2026-09-22:28000.3086:5124006": {
+    "guid": "wofa:preview:windows-11-26h1:2026-09-22:28000.3086:5124006",
+    "kev": [],
+    "published": 1790035200
+  },
+  "wofa:preview:windows-11-26h1:2026-10-28:28000.3365:5127653": {
+    "guid": "wofa:preview:windows-11-26h1:2026-10-28:28000.3365:5127653",
+    "kev": [],
+    "published": 1793145599
+  },
+  "wofa:preview:windows-11-26h1:2026-11-19:28000.3620:5132265": {
+    "guid": "wofa:preview:windows-11-26h1:2026-11-19:28000.3620:5132265",
+    "kev": [],
+    "published": 1795046399
+  },
+  "wofa:preview:windows-11-26h2:2026-09-29:26300.9550:5124010": {
+    "guid": "wofa:preview:windows-11-26h2:2026-09-29:26300.9550:5124010",
+    "kev": [],
+    "published": 1790640000
+  },
+  "wofa:preview:windows-11-26h2:2026-10-28:26300.9818:5127936": {
+    "guid": "wofa:preview:windows-11-26h2:2026-10-28:26300.9818:5127936",
+    "kev": [],
+    "published": 1793145600
+  },
+  "wofa:preview:windows-11-26h2:2026-11-19:26300.10075:5132057": {
+    "guid": "wofa:preview:windows-11-26h2:2026-11-19:26300.10075:5132057",
+    "kev": [],
+    "published": 1795046400
+  },
+  "wofa:preview:windows-server-2016:2016-08-23:14393.82:3176934": {
+    "guid": "wofa:preview:windows-server-2016:2016-08-23:14393.82:3176934",
+    "kev": [],
+    "published": 1471910399
+  },
+  "wofa:preview:windows-server-2016:2016-09-29:14393.222:3194496": {
+    "guid": "wofa:preview:windows-server-2016:2016-09-29:14393.222:3194496",
+    "kev": [],
+    "published": 1475107199
+  },
+  "wofa:preview:windows-server-2016:2016-10-27:14393.351:3197954": {
+    "guid": "wofa:preview:windows-server-2016:2016-10-27:14393.351:3197954",
+    "kev": [],
+    "published": 1477526399
+  },
+  "wofa:preview:windows-server-2016:2016-12-09:14393.479:3201845": {
+    "guid": "wofa:preview:windows-server-2016:2016-12-09:14393.479:3201845",
+    "kev": [],
+    "published": 1481241599
+  },
+  "wofa:preview:windows-server-2016:2017-06-27:14393.1378:4022723": {
+    "guid": "wofa:preview:windows-server-2016:2017-06-27:14393.1378:4022723",
+    "kev": [],
+    "published": 1498521599
+  },
+  "wofa:preview:windows-server-2016:2017-07-18:14393.1532:4025334": {
+    "guid": "wofa:preview:windows-server-2016:2017-07-18:14393.1532:4025334",
+    "kev": [],
+    "published": 1500335999
+  },
+  "wofa:preview:windows-server-2016:2017-08-16:14393.1613:4034661": {
+    "guid": "wofa:preview:windows-server-2016:2017-08-16:14393.1613:4034661",
+    "kev": [],
+    "published": 1502841599
+  },
+  "wofa:preview:windows-server-2016:2017-09-28:14393.1737:4038801": {
+    "guid": "wofa:preview:windows-server-2016:2017-09-28:14393.1737:4038801",
+    "kev": [],
+    "published": 1506556799
+  },
+  "wofa:preview:windows-server-2016:2017-10-17:14393.1794:4041688": {
+    "guid": "wofa:preview:windows-server-2016:2017-10-17:14393.1794:4041688",
+    "kev": [],
+    "published": 1508198399
+  },
+  "wofa:preview:windows-server-2016:2017-11-27:14393.1914:4051033": {
+    "guid": "wofa:preview:windows-server-2016:2017-11-27:14393.1914:4051033",
+    "kev": [],
+    "published": 1511740799
+  },
+  "wofa:preview:windows-server-2016:2018-01-17:14393.2035:4057142": {
+    "guid": "wofa:preview:windows-server-2016:2018-01-17:14393.2035:4057142",
+    "kev": [],
+    "published": 1516147199
+  },
+  "wofa:preview:windows-server-2016:2018-02-22:14393.2097:4077525": {
+    "guid": "wofa:preview:windows-server-2016:2018-02-22:14393.2097:4077525",
+    "kev": [],
+    "published": 1519257599
+  },
+  "wofa:preview:windows-server-2016:2018-03-22:14393.2155:4088889": {
+    "guid": "wofa:preview:windows-server-2016:2018-03-22:14393.2155:4088889",
+    "kev": [],
+    "published": 1521676799
+  },
+  "wofa:preview:windows-server-2016:2018-04-17:14393.2214:4093120": {
+    "guid": "wofa:preview:windows-server-2016:2018-04-17:14393.2214:4093120",
+    "kev": [],
+    "published": 1523923199
+  },
+  "wofa:preview:windows-server-2016:2018-05-17:14393.2273:4103720": {
+    "guid": "wofa:preview:windows-server-2016:2018-05-17:14393.2273:4103720",
+    "kev": [],
+    "published": 1526515199
+  },
+  "wofa:preview:windows-server-2016:2018-06-21:14393.2339:4284833": {
+    "guid": "wofa:preview:windows-server-2016:2018-06-21:14393.2339:4284833",
+    "kev": [],
+    "published": 1529539199
+  },
+  "wofa:preview:windows-server-2016:2018-07-24:14393.2395:4338822": {
+    "guid": "wofa:preview:windows-server-2016:2018-07-24:14393.2395:4338822",
+    "kev": [],
+    "published": 1532390399
+  },
+  "wofa:preview:windows-server-2016:2018-08-30:14393.2457:4343884": {
+    "guid": "wofa:preview:windows-server-2016:2018-08-30:14393.2457:4343884",
+    "kev": [],
+    "published": 1535587199
+  },
+  "wofa:preview:windows-server-2016:2018-09-20:14393.2515:4457127": {
+    "guid": "wofa:preview:windows-server-2016:2018-09-20:14393.2515:4457127",
+    "kev": [],
+    "published": 1537401599
+  },
+  "wofa:preview:windows-server-2016:2018-10-18:14393.2580:4462928": {
+    "guid": "wofa:preview:windows-server-2016:2018-10-18:14393.2580:4462928",
+    "kev": [],
+    "published": 1539820799
+  },
+  "wofa:preview:windows-server-2016:2018-11-27:14393.2639:4467684": {
+    "guid": "wofa:preview:windows-server-2016:2018-11-27:14393.2639:4467684",
+    "kev": [],
+    "published": 1543276799
+  },
+  "wofa:preview:windows-server-2016:2019-01-17:14393.2759:4480977": {
+    "guid": "wofa:preview:windows-server-2016:2019-01-17:14393.2759:4480977",
+    "kev": [],
+    "published": 1547683199
+  },
+  "wofa:preview:windows-server-2016:2019-02-19:14393.2828:4487006": {
+    "guid": "wofa:preview:windows-server-2016:2019-02-19:14393.2828:4487006",
+    "kev": [],
+    "published": 1550534399
+  },
+  "wofa:preview:windows-server-2016:2019-03-19:14393.2879:4489889": {
+    "guid": "wofa:preview:windows-server-2016:2019-03-19:14393.2879:4489889",
+    "kev": [],
+    "published": 1552953599
+  },
+  "wofa:preview:windows-server-2016:2019-04-25:14393.2941:4493473": {
+    "guid": "wofa:preview:windows-server-2016:2019-04-25:14393.2941:4493473",
+    "kev": [],
+    "published": 1556150399
+  },
+  "wofa:preview:windows-server-2016:2019-05-23:14393.2999:4499177": {
+    "guid": "wofa:preview:windows-server-2016:2019-05-23:14393.2999:4499177",
+    "kev": [],
+    "published": 1558569599
+  },
+  "wofa:preview:windows-server-2016:2019-06-18:14393.3053:4503294": {
+    "guid": "wofa:preview:windows-server-2016:2019-06-18:14393.3053:4503294",
+    "kev": [],
+    "published": 1560815997
+  },
+  "wofa:preview:windows-server-2016:2019-07-16:14393.3115:4507459": {
+    "guid": "wofa:preview:windows-server-2016:2019-07-16:14393.3115:4507459",
+    "kev": [],
+    "published": 1563235199
+  },
+  "wofa:preview:windows-server-2016:2019-08-17:14393.3181:4512495": {
+    "guid": "wofa:preview:windows-server-2016:2019-08-17:14393.3181:4512495",
+    "kev": [],
+    "published": 1565999997
+  },
+  "wofa:preview:windows-server-2016:2019-09-24:14393.3242:4516061": {
+    "guid": "wofa:preview:windows-server-2016:2019-09-24:14393.3242:4516061",
+    "kev": [],
+    "published": 1569283197
+  },
+  "wofa:preview:windows-server-2016:2019-10-15:14393.3300:4519979": {
+    "guid": "wofa:preview:windows-server-2016:2019-10-15:14393.3300:4519979",
+    "kev": [],
+    "published": 1571097597
+  },
+  "wofa:preview:windows-server-2016:2020-01-23:14393.3474:4534307": {
+    "guid": "wofa:preview:windows-server-2016:2020-01-23:14393.3474:4534307",
+    "kev": [],
+    "published": 1579737597
+  },
+  "wofa:preview:windows-server-2016:2020-02-25:14393.3542:4537806": {
+    "guid": "wofa:preview:windows-server-2016:2020-02-25:14393.3542:4537806",
+    "kev": [],
+    "published": 1582588797
+  },
+  "wofa:preview:windows-server-2016:2020-03-17:14393.3595:4541329": {
+    "guid": "wofa:preview:windows-server-2016:2020-03-17:14393.3595:4541329",
+    "kev": [],
+    "published": 1584403197
+  },
+  "wofa:preview:windows-server-2016:2020-04-21:14393.3659:4550947": {
+    "guid": "wofa:preview:windows-server-2016:2020-04-21:14393.3659:4550947",
+    "kev": [],
+    "published": 1587427197
+  },
+  "wofa:preview:windows-server-2019:2018-11-13:17763.107:4464455": {
+    "guid": "wofa:preview:windows-server-2019:2018-11-13:17763.107:4464455",
+    "kev": [],
+    "published": 1542067199
+  },
+  "wofa:preview:windows-server-2019:2018-12-05:17763.168:4469342": {
+    "guid": "wofa:preview:windows-server-2019:2018-12-05:17763.168:4469342",
+    "kev": [],
+    "published": 1543967999
+  },
+  "wofa:preview:windows-server-2019:2019-01-22:17763.292:4476976": {
+    "guid": "wofa:preview:windows-server-2019:2019-01-22:17763.292:4476976",
+    "kev": [],
+    "published": 1548115199
+  },
+  "wofa:preview:windows-server-2019:2019-03-01:17763.348:4482887": {
+    "guid": "wofa:preview:windows-server-2019:2019-03-01:17763.348:4482887",
+    "kev": [],
+    "published": 1551398399
+  },
+  "wofa:preview:windows-server-2019:2019-04-02:17763.404:4490481": {
+    "guid": "wofa:preview:windows-server-2019:2019-04-02:17763.404:4490481",
+    "kev": [],
+    "published": 1554163199
+  },
+  "wofa:preview:windows-server-2019:2019-05-03:17763.475:4495667": {
+    "guid": "wofa:preview:windows-server-2019:2019-05-03:17763.475:4495667",
+    "kev": [],
+    "published": 1556841599
+  },
+  "wofa:preview:windows-server-2019:2019-05-21:17763.529:4497934": {
+    "guid": "wofa:preview:windows-server-2019:2019-05-21:17763.529:4497934",
+    "kev": [],
+    "published": 1558396799
+  },
+  "wofa:preview:windows-server-2019:2019-06-18:17763.592:4501371": {
+    "guid": "wofa:preview:windows-server-2019:2019-06-18:17763.592:4501371",
+    "kev": [],
+    "published": 1560815998
+  },
+  "wofa:preview:windows-server-2019:2019-07-22:17763.652:4505658": {
+    "guid": "wofa:preview:windows-server-2019:2019-07-22:17763.652:4505658",
+    "kev": [],
+    "published": 1563753599
+  },
+  "wofa:preview:windows-server-2019:2019-08-17:17763.720:4512534": {
+    "guid": "wofa:preview:windows-server-2019:2019-08-17:17763.720:4512534",
+    "kev": [],
+    "published": 1565999998
+  },
+  "wofa:preview:windows-server-2019:2019-09-24:17763.774:4516077": {
+    "guid": "wofa:preview:windows-server-2019:2019-09-24:17763.774:4516077",
+    "kev": [],
+    "published": 1569283198
+  },
+  "wofa:preview:windows-server-2019:2019-10-15:17763.832:4520062": {
+    "guid": "wofa:preview:windows-server-2019:2019-10-15:17763.832:4520062",
+    "kev": [],
+    "published": 1571097598
+  },
+  "wofa:preview:windows-server-2019:2020-01-23:17763.1012:4534321": {
+    "guid": "wofa:preview:windows-server-2019:2020-01-23:17763.1012:4534321",
+    "kev": [],
+    "published": 1579737598
+  },
+  "wofa:preview:windows-server-2019:2020-02-25:17763.1075:4537818": {
+    "guid": "wofa:preview:windows-server-2019:2020-02-25:17763.1075:4537818",
+    "kev": [],
+    "published": 1582588798
+  },
+  "wofa:preview:windows-server-2019:2020-03-17:17763.1131:4541331": {
+    "guid": "wofa:preview:windows-server-2019:2020-03-17:17763.1131:4541331",
+    "kev": [],
+    "published": 1584403198
+  },
+  "wofa:preview:windows-server-2019:2020-04-21:17763.1192:4550969": {
+    "guid": "wofa:preview:windows-server-2019:2020-04-21:17763.1192:4550969",
+    "kev": [],
+    "published": 1587427198
+  },
+  "wofa:preview:windows-server-2019:2020-07-21:17763.1369:4559003": {
+    "guid": "wofa:preview:windows-server-2019:2020-07-21:17763.1369:4559003",
+    "kev": [],
+    "published": 1595289599
+  },
+  "wofa:preview:windows-server-2019:2020-08-20:17763.1432:4571748": {
+    "guid": "wofa:preview:windows-server-2019:2020-08-20:17763.1432:4571748",
+    "kev": [],
+    "published": 1597881599
+  },
+  "wofa:preview:windows-server-2019:2020-09-16:17763.1490:4577069": {
+    "guid": "wofa:preview:windows-server-2019:2020-09-16:17763.1490:4577069",
+    "kev": [],
+    "published": 1600214399
+  },
+  "wofa:preview:windows-server-2019:2020-10-20:17763.1554:4580390": {
+    "guid": "wofa:preview:windows-server-2019:2020-10-20:17763.1554:4580390",
+    "kev": [],
+    "published": 1603151999
+  },
+  "wofa:preview:windows-server-2019:2020-11-19:17763.1613:4586839": {
+    "guid": "wofa:preview:windows-server-2019:2020-11-19:17763.1613:4586839",
+    "kev": [],
+    "published": 1605743999
+  },
+  "wofa:preview:windows-server-2019:2021-01-21:17763.1728:4598296": {
+    "guid": "wofa:preview:windows-server-2019:2021-01-21:17763.1728:4598296",
+    "kev": [],
+    "published": 1611187199
+  },
+  "wofa:preview:windows-server-2019:2021-02-16:17763.1790:4601383": {
+    "guid": "wofa:preview:windows-server-2019:2021-02-16:17763.1790:4601383",
+    "kev": [],
+    "published": 1613433599
+  },
+  "wofa:preview:windows-server-2019:2021-03-25:17763.1852:5000854": {
+    "guid": "wofa:preview:windows-server-2019:2021-03-25:17763.1852:5000854",
+    "kev": [],
+    "published": 1616630399
+  },
+  "wofa:preview:windows-server-2019:2021-04-22:17763.1911:5001384": {
+    "guid": "wofa:preview:windows-server-2019:2021-04-22:17763.1911:5001384",
+    "kev": [],
+    "published": 1619049599
+  },
+  "wofa:preview:windows-server-2019:2021-05-20:17763.1971:5003217": {
+    "guid": "wofa:preview:windows-server-2019:2021-05-20:17763.1971:5003217",
+    "kev": [],
+    "published": 1621468799
+  },
+  "wofa:preview:windows-server-2019:2021-06-15:17763.2028:5003703": {
+    "guid": "wofa:preview:windows-server-2019:2021-06-15:17763.2028:5003703",
+    "kev": [],
+    "published": 1623715199
+  },
+  "wofa:preview:windows-server-2019:2021-07-20:17763.2090:5004308": {
+    "guid": "wofa:preview:windows-server-2019:2021-07-20:17763.2090:5004308",
+    "kev": [],
+    "published": 1626739199
+  },
+  "wofa:preview:windows-server-2019:2021-08-26:17763.2145:5005102": {
+    "guid": "wofa:preview:windows-server-2019:2021-08-26:17763.2145:5005102",
+    "kev": [],
+    "published": 1629935998
+  },
+  "wofa:preview:windows-server-2019:2021-09-21:17763.2213:5005625": {
+    "guid": "wofa:preview:windows-server-2019:2021-09-21:17763.2213:5005625",
+    "kev": [],
+    "published": 1632182399
+  },
+  "wofa:preview:windows-server-2019:2021-10-19:17763.2268:5006744": {
+    "guid": "wofa:preview:windows-server-2019:2021-10-19:17763.2268:5006744",
+    "kev": [],
+    "published": 1634601599
+  },
+  "wofa:preview:windows-server-2019:2021-11-22:17763.2330:5007266": {
+    "guid": "wofa:preview:windows-server-2019:2021-11-22:17763.2330:5007266",
+    "kev": [],
+    "published": 1637539197
+  },
+  "wofa:preview:windows-server-2019:2022-01-25:17763.2510:5009616": {
+    "guid": "wofa:preview:windows-server-2019:2022-01-25:17763.2510:5009616",
+    "kev": [],
+    "published": 1643068797
+  },
+  "wofa:preview:windows-server-2019:2022-02-15:17763.2628:5010427": {
+    "guid": "wofa:preview:windows-server-2019:2022-02-15:17763.2628:5010427",
+    "kev": [],
+    "published": 1644883197
+  },
+  "wofa:preview:windows-server-2019:2022-03-22:17763.2746:5011551": {
+    "guid": "wofa:preview:windows-server-2019:2022-03-22:17763.2746:5011551",
+    "kev": [],
+    "published": 1647907197
+  },
+  "wofa:preview:windows-server-2019:2022-04-21:17763.2867:5012636": {
+    "guid": "wofa:preview:windows-server-2019:2022-04-21:17763.2867:5012636",
+    "kev": [],
+    "published": 1650499199
+  },
+  "wofa:preview:windows-server-2019:2022-05-24:17763.2989:5014022": {
+    "guid": "wofa:preview:windows-server-2019:2022-05-24:17763.2989:5014022",
+    "kev": [],
+    "published": 1653350398
+  },
+  "wofa:preview:windows-server-2019:2022-06-23:17763.3113:5014669": {
+    "guid": "wofa:preview:windows-server-2019:2022-06-23:17763.3113:5014669",
+    "kev": [],
+    "published": 1655942398
+  },
+  "wofa:preview:windows-server-2019:2022-07-21:17763.3232:5015880": {
+    "guid": "wofa:preview:windows-server-2019:2022-07-21:17763.3232:5015880",
+    "kev": [],
+    "published": 1658361599
+  },
+  "wofa:preview:windows-server-2019:2022-08-23:17763.3346:5016690": {
+    "guid": "wofa:preview:windows-server-2019:2022-08-23:17763.3346:5016690",
+    "kev": [],
+    "published": 1661212799
+  },
+  "wofa:preview:windows-server-2019:2022-09-20:17763.3469:5017379": {
+    "guid": "wofa:preview:windows-server-2019:2022-09-20:17763.3469:5017379",
+    "kev": [],
+    "published": 1663631997
+  },
+  "wofa:preview:windows-server-2022:2021-08-26:20348.202:5005104": {
+    "guid": "wofa:preview:windows-server-2022:2021-08-26:20348.202:5005104",
+    "kev": [],
+    "published": 1629935999
+  },
+  "wofa:preview:windows-server-2022:2021-09-27:20348.261:5005619": {
+    "guid": "wofa:preview:windows-server-2022:2021-09-27:20348.261:5005619",
+    "kev": [],
+    "published": 1632700800
+  },
+  "wofa:preview:windows-server-2022:2021-10-26:20348.320:5006745": {
+    "guid": "wofa:preview:windows-server-2022:2021-10-26:20348.320:5006745",
+    "kev": [],
+    "published": 1635206400
+  },
+  "wofa:preview:windows-server-2022:2021-11-22:20348.380:5007254": {
+    "guid": "wofa:preview:windows-server-2022:2021-11-22:20348.380:5007254",
+    "kev": [],
+    "published": 1637539198
+  },
+  "wofa:preview:windows-server-2022:2022-01-25:20348.502:5009608": {
+    "guid": "wofa:preview:windows-server-2022:2022-01-25:20348.502:5009608",
+    "kev": [],
+    "published": 1643068798
+  },
+  "wofa:preview:windows-server-2022:2022-02-15:20348.558:5010421": {
+    "guid": "wofa:preview:windows-server-2022:2022-02-15:20348.558:5010421",
+    "kev": [],
+    "published": 1644883198
+  },
+  "wofa:preview:windows-server-2022:2022-03-22:20348.617:5011558": {
+    "guid": "wofa:preview:windows-server-2022:2022-03-22:20348.617:5011558",
+    "kev": [],
+    "published": 1647907198
+  },
+  "wofa:preview:windows-server-2022:2022-04-25:20348.681:5012637": {
+    "guid": "wofa:preview:windows-server-2022:2022-04-25:20348.681:5012637",
+    "kev": [],
+    "published": 1650844799
+  },
+  "wofa:preview:windows-server-2022:2022-05-24:20348.740:5014021": {
+    "guid": "wofa:preview:windows-server-2022:2022-05-24:20348.740:5014021",
+    "kev": [],
+    "published": 1653350399
+  },
+  "wofa:preview:windows-server-2022:2022-06-23:20348.803:5014665": {
+    "guid": "wofa:preview:windows-server-2022:2022-06-23:20348.803:5014665",
+    "kev": [],
+    "published": 1655942399
+  },
+  "wofa:preview:windows-server-2022:2022-07-19:20348.859:5015879": {
+    "guid": "wofa:preview:windows-server-2022:2022-07-19:20348.859:5015879",
+    "kev": [],
+    "published": 1658188800
+  },
+  "wofa:preview:windows-server-2022:2022-08-16:20348.946:5016693": {
+    "guid": "wofa:preview:windows-server-2022:2022-08-16:20348.946:5016693",
+    "kev": [],
+    "published": 1660608000
+  },
+  "wofa:preview:windows-server-2022:2022-09-20:20348.1070:5017381": {
+    "guid": "wofa:preview:windows-server-2022:2022-09-20:20348.1070:5017381",
+    "kev": [],
+    "published": 1663631998
+  },
+  "wofa:preview:windows-server-2022:2022-10-25:20348.1194:5018485": {
+    "guid": "wofa:preview:windows-server-2022:2022-10-25:20348.1194:5018485",
+    "kev": [],
+    "published": 1666655999
+  },
+  "wofa:preview:windows-server-2022:2022-11-22:20348.1311:5020032": {
+    "guid": "wofa:preview:windows-server-2022:2022-11-22:20348.1311:5020032",
+    "kev": [],
+    "published": 1669075200
+  }
+}

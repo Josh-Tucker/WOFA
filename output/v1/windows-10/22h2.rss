@@ -1,0 +1,369 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>WOFA — Windows 10 22H2 updates</title>
+    <link>https://wofa.jtucker.me.uk/windows-10-22h2.html</link>
+    <description>Windows release history including monthly updates, out-of-band fixes and previews.</description>
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <generator>python-feedgen</generator>
+    <language>en</language>
+    <lastBuildDate>Mon, 28 Dec 2026 07:48:41 +0000</lastBuildDate>
+    <item>
+      <title>Windows 10 22H2 - December 2026 Out-of-Band (KB5143583)</title>
+      <link>https://support.microsoft.com/help/5143583</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 22H2 - December 2026 Out-of-Band (KB5143583)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-10&lt;/p&gt;&lt;p&gt;Build: 10.0.19045.7943&lt;/p&gt;&lt;p&gt;CVEs addressed: 1&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-105519&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5143583"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5143583#windows-10-22h2</guid>
+      <pubDate>Wed, 09 Dec 2026 23:59:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 22H2 - December 2026 Security Update (KB5134642)</title>
+      <link>https://support.microsoft.com/help/5134642</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 22H2 - December 2026 Security Update (KB5134642)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-08&lt;/p&gt;&lt;p&gt;Build: 10.0.19045.7940&lt;/p&gt;&lt;p&gt;CVEs addressed: 644&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-145705&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5134642"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5134642#windows-10-22h2</guid>
+      <pubDate>Mon, 07 Dec 2026 23:59:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 22H2 - November 2026 Out-of-Band (KB5136493)</title>
+      <link>https://support.microsoft.com/help/5136493</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 22H2 - November 2026 Out-of-Band (KB5136493)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-11-13&lt;/p&gt;&lt;p&gt;Build: 10.0.19045.7850&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5136493"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5136493#windows-10-22h2</guid>
+      <pubDate>Thu, 12 Nov 2026 23:59:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 22H2 - November 2026 Security Update (KB5131096)</title>
+      <link>https://support.microsoft.com/help/5131096</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 22H2 - November 2026 Security Update (KB5131096)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-11-10&lt;/p&gt;&lt;p&gt;Build: 10.0.19045.7846&lt;/p&gt;&lt;p&gt;CVEs addressed: 555&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-111497&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5131096"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5131096#windows-10-22h2</guid>
+      <pubDate>Mon, 09 Nov 2026 23:59:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 22H2 - October 2026 Out-of-Band (KB5134125)</title>
+      <link>https://support.microsoft.com/help/5134125</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 22H2 - October 2026 Out-of-Band (KB5134125)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-10-26&lt;/p&gt;&lt;p&gt;Build: 10.0.19045.7811&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5134125"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5134125#windows-10-22h2</guid>
+      <pubDate>Sun, 25 Oct 2026 23:59:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 22H2 - October 2026 Security Update (KB5126657)</title>
+      <link>https://support.microsoft.com/help/5126657</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 22H2 - October 2026 Security Update (KB5126657)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-10-13&lt;/p&gt;&lt;p&gt;Build: 10.0.19045.7807&lt;/p&gt;&lt;p&gt;CVEs addressed: 955&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-96951&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5126657"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5126657#windows-10-22h2</guid>
+      <pubDate>Mon, 12 Oct 2026 23:59:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 22H2 - September 2026 Out-of-Band (KB5129236)</title>
+      <link>https://support.microsoft.com/help/5129236</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 22H2 - September 2026 Out-of-Band (KB5129236)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-09-14&lt;/p&gt;&lt;p&gt;Build: 10.0.19045.7727&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5129236"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5129236#windows-10-22h2</guid>
+      <pubDate>Sun, 13 Sep 2026 23:59:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 22H2 - September 2026 Security Update (KB5122878)</title>
+      <link>https://support.microsoft.com/help/5122878</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 22H2 - September 2026 Security Update (KB5122878)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-09-08&lt;/p&gt;&lt;p&gt;Build: 10.0.19045.7725&lt;/p&gt;&lt;p&gt;CVEs addressed: 593&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-85880&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5122878"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5122878#windows-10-22h2</guid>
+      <pubDate>Mon, 07 Sep 2026 23:59:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 22H2 - August 2026 Security Update (KB5120249)</title>
+      <link>https://support.microsoft.com/help/5120249</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 22H2 - August 2026 Security Update (KB5120249)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-08-11&lt;/p&gt;&lt;p&gt;Build: 10.0.19045.7663&lt;/p&gt;&lt;p&gt;CVEs addressed: 160&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-68820&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5120249"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5120249#windows-10-22h2</guid>
+      <pubDate>Mon, 10 Aug 2026 23:59:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 22H2 - July 2026 Security Update (KB5099539)</title>
+      <link>https://support.microsoft.com/help/5099539</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 22H2 - July 2026 Security Update (KB5099539)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-07-14&lt;/p&gt;&lt;p&gt;Build: 10.0.19045.7548&lt;/p&gt;&lt;p&gt;CVEs addressed: 315&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-32202&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5099539"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5099539#windows-10-22h2</guid>
+      <pubDate>Mon, 13 Jul 2026 23:59:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 22H2 - June 2026 Security Update (KB5094127)</title>
+      <link>https://support.microsoft.com/help/5094127</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 22H2 - June 2026 Security Update (KB5094127)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-06-09&lt;/p&gt;&lt;p&gt;Build: 10.0.19045.7417&lt;/p&gt;&lt;p&gt;CVEs addressed: 147&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5094127"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5094127#windows-10-22h2</guid>
+      <pubDate>Mon, 08 Jun 2026 23:59:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 22H2 - May 2026 Security Update (KB5087544)</title>
+      <link>https://support.microsoft.com/help/5087544</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 22H2 - May 2026 Security Update (KB5087544)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-05-12&lt;/p&gt;&lt;p&gt;Build: 10.0.19045.7291&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5087544"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5087544#windows-10-22h2</guid>
+      <pubDate>Mon, 11 May 2026 23:59:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 22H2 - April 2026 Security Update (KB5082200)</title>
+      <link>https://support.microsoft.com/help/5082200</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 22H2 - April 2026 Security Update (KB5082200)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-04-14&lt;/p&gt;&lt;p&gt;Build: 10.0.19045.7184&lt;/p&gt;&lt;p&gt;CVEs addressed: 105&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-33824&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5082200"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5082200#windows-10-22h2</guid>
+      <pubDate>Mon, 13 Apr 2026 23:59:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 22H2 - March 2026 Security Update (KB5078885)</title>
+      <link>https://support.microsoft.com/help/5078885</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 22H2 - March 2026 Security Update (KB5078885)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-03-10&lt;/p&gt;&lt;p&gt;Build: 10.0.19045.7058&lt;/p&gt;&lt;p&gt;CVEs addressed: 43&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5078885"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5078885#windows-10-22h2</guid>
+      <pubDate>Mon, 09 Mar 2026 23:59:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 22H2 - February 2026 Security Update (KB5075912)</title>
+      <link>https://support.microsoft.com/help/5075912</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 22H2 - February 2026 Security Update (KB5075912)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-02-10&lt;/p&gt;&lt;p&gt;Build: 10.0.19045.6937&lt;/p&gt;&lt;p&gt;CVEs addressed: 24&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (5):&lt;/strong&gt; CVE-2026-21510, CVE-2026-21513, CVE-2026-21519, CVE-2026-21525, CVE-2026-21533&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5075912"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5075912#windows-10-22h2</guid>
+      <pubDate>Mon, 09 Feb 2026 23:59:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 22H2 - January 2026 Out-of-Band (KB5078129)</title>
+      <link>https://support.microsoft.com/help/5078129</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 22H2 - January 2026 Out-of-Band (KB5078129)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-24&lt;/p&gt;&lt;p&gt;Build: 10.0.19045.6812&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5078129"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5078129#windows-10-22h2</guid>
+      <pubDate>Fri, 23 Jan 2026 23:59:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 22H2 - January 2026 Out-of-Band (KB5077796)</title>
+      <link>https://support.microsoft.com/help/5077796</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 22H2 - January 2026 Out-of-Band (KB5077796)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-17&lt;/p&gt;&lt;p&gt;Build: 10.0.19045.6811&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5077796"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5077796#windows-10-22h2</guid>
+      <pubDate>Fri, 16 Jan 2026 23:59:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 22H2 - January 2026 Security Update (KB5073724)</title>
+      <link>https://support.microsoft.com/help/5073724</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 22H2 - January 2026 Security Update (KB5073724)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-13&lt;/p&gt;&lt;p&gt;Build: 10.0.19045.6809&lt;/p&gt;&lt;p&gt;CVEs addressed: 72&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-20805&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5073724"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5073724#windows-10-22h2</guid>
+      <pubDate>Mon, 12 Jan 2026 23:59:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 22H2 - Build 19045.6396 (KB5066198)</title>
+      <link>https://support.microsoft.com/help/5066198</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 22H2 - Build 19045.6396 (KB5066198)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2025-09-25&lt;/p&gt;&lt;p&gt;Build: 19045.6396&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5066198"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-22h2:2025-09-25:19045.6396:5066198</guid>
+      <pubDate>Thu, 25 Sep 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 22H2 - Build 19045.6282 (KB5063842)</title>
+      <link>https://support.microsoft.com/help/5063842</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 22H2 - Build 19045.6282 (KB5063842)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2025-08-26&lt;/p&gt;&lt;p&gt;Build: 19045.6282&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5063842"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-22h2:2025-08-26:19045.6282:5063842</guid>
+      <pubDate>Mon, 25 Aug 2025 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 22H2 - Build 19045.6159 (KB5062649)</title>
+      <link>https://support.microsoft.com/help/5062649</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 22H2 - Build 19045.6159 (KB5062649)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2025-07-22&lt;/p&gt;&lt;p&gt;Build: 19045.6159&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5062649"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-22h2:2025-07-22:19045.6159:5062649</guid>
+      <pubDate>Mon, 21 Jul 2025 23:59:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 22H2 - Build 19045.6036 (KB5061087)</title>
+      <link>https://support.microsoft.com/help/5061087</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 22H2 - Build 19045.6036 (KB5061087)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2025-06-24&lt;/p&gt;&lt;p&gt;Build: 19045.6036&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5061087"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-22h2:2025-06-24:19045.6036:5061087</guid>
+      <pubDate>Tue, 24 Jun 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 22H2 - Build 19045.5917 (KB5058481)</title>
+      <link>https://support.microsoft.com/help/5058481</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 22H2 - Build 19045.5917 (KB5058481)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2025-05-28&lt;/p&gt;&lt;p&gt;Build: 19045.5917&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5058481"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-22h2:2025-05-28:19045.5917:5058481</guid>
+      <pubDate>Tue, 27 May 2025 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 22H2 - Build 19045.5796 (KB5055612)</title>
+      <link>https://support.microsoft.com/help/5055612</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 22H2 - Build 19045.5796 (KB5055612)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2025-04-22&lt;/p&gt;&lt;p&gt;Build: 19045.5796&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5055612"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-22h2:2025-04-22:19045.5796:5055612</guid>
+      <pubDate>Mon, 21 Apr 2025 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 22H2 - Build 19045.5679 (KB5053643)</title>
+      <link>https://support.microsoft.com/help/5053643</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 22H2 - Build 19045.5679 (KB5053643)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2025-03-25&lt;/p&gt;&lt;p&gt;Build: 19045.5679&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5053643"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-22h2:2025-03-25:19045.5679:5053643</guid>
+      <pubDate>Mon, 24 Mar 2025 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 22H2 - Build 19045.5555 (KB5052077)</title>
+      <link>https://support.microsoft.com/help/5052077</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 22H2 - Build 19045.5555 (KB5052077)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2025-02-25&lt;/p&gt;&lt;p&gt;Build: 19045.5555&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5052077"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-22h2:2025-02-25:19045.5555:5052077</guid>
+      <pubDate>Mon, 24 Feb 2025 23:59:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 22H2 - Build 19045.5440 (KB5050081)</title>
+      <link>https://support.microsoft.com/help/5050081</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 22H2 - Build 19045.5440 (KB5050081)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2025-01-28&lt;/p&gt;&lt;p&gt;Build: 19045.5440&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5050081"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-22h2:2025-01-28:19045.5440:5050081</guid>
+      <pubDate>Mon, 27 Jan 2025 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 22H2 - Build 19045.5198 (KB5046714)</title>
+      <link>https://support.microsoft.com/help/5046714</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 22H2 - Build 19045.5198 (KB5046714)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2024-11-21&lt;/p&gt;&lt;p&gt;Build: 19045.5198&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5046714"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-22h2:2024-11-21:19045.5198:5046714</guid>
+      <pubDate>Wed, 20 Nov 2024 23:59:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 22H2 - Build 19045.5073 (KB5045594)</title>
+      <link>https://support.microsoft.com/help/5045594</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 22H2 - Build 19045.5073 (KB5045594)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2024-10-22&lt;/p&gt;&lt;p&gt;Build: 19045.5073&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5045594"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-22h2:2024-10-22:19045.5073:5045594</guid>
+      <pubDate>Mon, 21 Oct 2024 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 22H2 - Build 19045.4957 (KB5043131)</title>
+      <link>https://support.microsoft.com/help/5043131</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 22H2 - Build 19045.4957 (KB5043131)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2024-09-24&lt;/p&gt;&lt;p&gt;Build: 19045.4957&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5043131"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-22h2:2024-09-24:19045.4957:5043131</guid>
+      <pubDate>Tue, 24 Sep 2024 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 22H2 - Build 19045.4842 (KB5041582)</title>
+      <link>https://support.microsoft.com/help/5041582</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 22H2 - Build 19045.4842 (KB5041582)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2024-08-29&lt;/p&gt;&lt;p&gt;Build: 19045.4842&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5041582"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-22h2:2024-08-29:19045.4842:5041582</guid>
+      <pubDate>Thu, 29 Aug 2024 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 22H2 - Build 19045.4717 (KB5040525)</title>
+      <link>https://support.microsoft.com/help/5040525</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 22H2 - Build 19045.4717 (KB5040525)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2024-07-23&lt;/p&gt;&lt;p&gt;Build: 19045.4717&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5040525"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-22h2:2024-07-23:19045.4717:5040525</guid>
+      <pubDate>Tue, 23 Jul 2024 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 22H2 - Build 19045.4598 (KB5039299)</title>
+      <link>https://support.microsoft.com/help/5039299</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 22H2 - Build 19045.4598 (KB5039299)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2024-06-25&lt;/p&gt;&lt;p&gt;Build: 19045.4598&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5039299"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-22h2:2024-06-25:19045.4598:5039299</guid>
+      <pubDate>Mon, 24 Jun 2024 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 22H2 - Build 19045.4474 (KB5037849)</title>
+      <link>https://support.microsoft.com/help/5037849</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 22H2 - Build 19045.4474 (KB5037849)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2024-05-29&lt;/p&gt;&lt;p&gt;Build: 19045.4474&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5037849"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-22h2:2024-05-29:19045.4474:5037849</guid>
+      <pubDate>Tue, 28 May 2024 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 22H2 - Build 19045.4355 (KB5036979)</title>
+      <link>https://support.microsoft.com/help/5036979</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 22H2 - Build 19045.4355 (KB5036979)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2024-04-23&lt;/p&gt;&lt;p&gt;Build: 19045.4355&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5036979"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-22h2:2024-04-23:19045.4355:5036979</guid>
+      <pubDate>Mon, 22 Apr 2024 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 22H2 - Build 19045.4239 (KB5035941)</title>
+      <link>https://support.microsoft.com/help/5035941</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 22H2 - Build 19045.4239 (KB5035941)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2024-03-26&lt;/p&gt;&lt;p&gt;Build: 19045.4239&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5035941"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-22h2:2024-03-26:19045.4239:5035941</guid>
+      <pubDate>Mon, 25 Mar 2024 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 22H2 - Build 19045.4123 (KB5034843)</title>
+      <link>https://support.microsoft.com/help/5034843</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 22H2 - Build 19045.4123 (KB5034843)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2024-02-29&lt;/p&gt;&lt;p&gt;Build: 19045.4123&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5034843"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-22h2:2024-02-29:19045.4123:5034843</guid>
+      <pubDate>Wed, 28 Feb 2024 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 22H2 - Build 19045.3996 (KB5034203)</title>
+      <link>https://support.microsoft.com/help/5034203</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 22H2 - Build 19045.3996 (KB5034203)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2024-01-23&lt;/p&gt;&lt;p&gt;Build: 19045.3996&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5034203"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-22h2:2024-01-23:19045.3996:5034203</guid>
+      <pubDate>Mon, 22 Jan 2024 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 22H2 - Build 19045.3758 (KB5032278)</title>
+      <link>https://support.microsoft.com/help/5032278</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 22H2 - Build 19045.3758 (KB5032278)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2023-11-30&lt;/p&gt;&lt;p&gt;Build: 19045.3758&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5032278"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-22h2:2023-11-30:19045.3758:5032278</guid>
+      <pubDate>Thu, 30 Nov 2023 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 22H2 - Build 19045.3636 (KB5031445)</title>
+      <link>https://support.microsoft.com/help/5031445</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 22H2 - Build 19045.3636 (KB5031445)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2023-10-26&lt;/p&gt;&lt;p&gt;Build: 19045.3636&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5031445"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-22h2:2023-10-26:19045.3636:5031445</guid>
+      <pubDate>Thu, 26 Oct 2023 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 22H2 - Build 19045.3516 (KB5030300)</title>
+      <link>https://support.microsoft.com/help/5030300</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 22H2 - Build 19045.3516 (KB5030300)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2023-09-26&lt;/p&gt;&lt;p&gt;Build: 19045.3516&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5030300"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-22h2:2023-09-26:19045.3516:5030300</guid>
+      <pubDate>Tue, 26 Sep 2023 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 22H2 - Build 19045.3393 (KB5029331)</title>
+      <link>https://support.microsoft.com/help/5029331</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 22H2 - Build 19045.3393 (KB5029331)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2023-08-22&lt;/p&gt;&lt;p&gt;Build: 19045.3393&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5029331"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-22h2:2023-08-22:19045.3393:5029331</guid>
+      <pubDate>Tue, 22 Aug 2023 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 22H2 - Build 19045.3271 (KB5028244)</title>
+      <link>https://support.microsoft.com/help/5028244</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 22H2 - Build 19045.3271 (KB5028244)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2023-07-25&lt;/p&gt;&lt;p&gt;Build: 19045.3271&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5028244"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-22h2:2023-07-25:19045.3271:5028244</guid>
+      <pubDate>Tue, 25 Jul 2023 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 22H2 - Build 19045.3155 (KB5027293)</title>
+      <link>https://support.microsoft.com/help/5027293</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 22H2 - Build 19045.3155 (KB5027293)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2023-06-27&lt;/p&gt;&lt;p&gt;Build: 19045.3155&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5027293"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-22h2:2023-06-27:19045.3155:5027293</guid>
+      <pubDate>Tue, 27 Jun 2023 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 22H2 - Build 19045.3031 (KB5026435)</title>
+      <link>https://support.microsoft.com/help/5026435</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 22H2 - Build 19045.3031 (KB5026435)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2023-05-23&lt;/p&gt;&lt;p&gt;Build: 19045.3031&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5026435"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-22h2:2023-05-23:19045.3031:5026435</guid>
+      <pubDate>Tue, 23 May 2023 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 22H2 - Build 19045.2913 (KB5025297)</title>
+      <link>https://support.microsoft.com/help/5025297</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 22H2 - Build 19045.2913 (KB5025297)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2023-04-25&lt;/p&gt;&lt;p&gt;Build: 19045.2913&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5025297"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-22h2:2023-04-25:19045.2913:5025297</guid>
+      <pubDate>Tue, 25 Apr 2023 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 22H2 - Build 19045.2788 (KB5023773)</title>
+      <link>https://support.microsoft.com/help/5023773</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 22H2 - Build 19045.2788 (KB5023773)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2023-03-21&lt;/p&gt;&lt;p&gt;Build: 19045.2788&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5023773"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-22h2:2023-03-21:19045.2788:5023773</guid>
+      <pubDate>Tue, 21 Mar 2023 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 22H2 - Build 19045.2673 (KB5022906)</title>
+      <link>https://support.microsoft.com/help/5022906</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 22H2 - Build 19045.2673 (KB5022906)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2023-02-21&lt;/p&gt;&lt;p&gt;Build: 19045.2673&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5022906"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-22h2:2023-02-21:19045.2673:5022906</guid>
+      <pubDate>Tue, 21 Feb 2023 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 22H2 - Build 19045.2546 (KB5019275)</title>
+      <link>https://support.microsoft.com/help/5019275</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 22H2 - Build 19045.2546 (KB5019275)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2023-01-19&lt;/p&gt;&lt;p&gt;Build: 19045.2546&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5019275"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-22h2:2023-01-19:19045.2546:5019275</guid>
+      <pubDate>Thu, 19 Jan 2023 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 22H2 - Build 19045.2311 (KB5020030)</title>
+      <link>https://support.microsoft.com/help/5020030</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 22H2 - Build 19045.2311 (KB5020030)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2022-11-15&lt;/p&gt;&lt;p&gt;Build: 19045.2311&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5020030"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-22h2:2022-11-15:19045.2311:5020030</guid>
+      <pubDate>Tue, 15 Nov 2022 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 22H2 - Build 19045.2130</title>
+      <link>https://wofa.jtucker.me.uk/windows-10-22h2.html</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 22H2 - Build 19045.2130&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2022-10-18&lt;/p&gt;&lt;p&gt;Build: 19045.2130&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-22h2:2022-10-18:19045.2130:</guid>
+      <pubDate>Tue, 18 Oct 2022 00:00:00 +0000</pubDate>
+    </item>
+  </channel>
+</rss>

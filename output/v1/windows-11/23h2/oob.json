@@ -1,0 +1,88 @@
+{
+  "Version": "1.0",
+  "OSVersions": [
+    {
+      "OSVersion": "Windows 11 23H2",
+      "Group": "Windows 11",
+      "VersionLabel": "23H2",
+      "IsInsider": false,
+      "SupportEndDate": {
+        "HomePro": "2025-11-11",
+        "EnterpriseEducation": "2026-11-10"
+      },
+      "Latest": {
+        "UpdateName": "Windows 11 23H2 - November 2026 Out-of-Band (KB5136483)",
+        "ProductVersion": "10.0.22631.7714",
+        "ReleaseDate": "2026-11-13",
+        "SecurityInfo": "https://support.microsoft.com/help/5136483",
+        "ActivelyExploitedCVEs": [],
+        "UniqueCVEsCount": 0
+      },
+      "SecurityReleases": [
+        {
+          "UpdateName": "Windows 11 23H2 - November 2026 Out-of-Band (KB5136483)",
+          "ReleaseDate": "2026-11-13",
+          "ProductVersion": "10.0.22631.7714",
+          "SecurityInfo": "https://support.microsoft.com/help/5136483",
+          "CVEs": {},
+          "ActivelyExploitedCVEs": [],
+          "UniqueCVEsCount": 0,
+          "DaysSincePreviousRelease": 3,
+          "Supersedes": null,
+          "PatchTuesdayRelease": false
+        },
+        {
+          "UpdateName": "Windows 11 23H2 - October 2026 Out-of-Band (KB5134130)",
+          "ReleaseDate": "2026-10-26",
+          "ProductVersion": "10.0.22631.7654",
+          "SecurityInfo": "https://support.microsoft.com/help/5134130",
+          "CVEs": {},
+          "ActivelyExploitedCVEs": [],
+          "UniqueCVEsCount": 0,
+          "DaysSincePreviousRelease": 13,
+          "Supersedes": null,
+          "PatchTuesdayRelease": false
+        },
+        {
+          "UpdateName": "Windows 11 23H2 - September 2026 Out-of-Band (KB5129242)",
+          "ReleaseDate": "2026-09-14",
+          "ProductVersion": "10.0.22631.7584",
+          "SecurityInfo": "https://support.microsoft.com/help/5129242",
+          "CVEs": {},
+          "ActivelyExploitedCVEs": [],
+          "UniqueCVEsCount": 0,
+          "DaysSincePreviousRelease": 6,
+          "Supersedes": null,
+          "PatchTuesdayRelease": false
+        },
+        {
+          "UpdateName": "Windows 11 23H2 - January 2026 Out-of-Band (KB5078132)",
+          "ReleaseDate": "2026-01-24",
+          "ProductVersion": "10.0.22631.6495",
+          "SecurityInfo": "https://support.microsoft.com/help/5078132",
+          "CVEs": {},
+          "ActivelyExploitedCVEs": [],
+          "UniqueCVEsCount": 0,
+          "DaysSincePreviousRelease": 7,
+          "Supersedes": null,
+          "PatchTuesdayRelease": false
+        },
+        {
+          "UpdateName": "Windows 11 23H2 - January 2026 Out-of-Band (KB5077797)",
+          "ReleaseDate": "2026-01-17",
+          "ProductVersion": "10.0.22631.6494",
+          "SecurityInfo": "https://support.microsoft.com/help/5077797",
+          "CVEs": {},
+          "ActivelyExploitedCVEs": [],
+          "UniqueCVEsCount": 0,
+          "DaysSincePreviousRelease": 4,
+          "Supersedes": null,
+          "PatchTuesdayRelease": false
+        }
+      ],
+      "NonSecurityReleases": []
+    }
+  ],
+  "UpdateHash": "fc732c61627108c84009e85acc449078c1e3fc7f91242c24fb05a673e215b993",
+  "LastCheck": "2026-12-28T07:48:39.953207+00:00"
+}

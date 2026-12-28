@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>WOFA — Out-of-band updates — Windows 10 21H2</title>
+    <link>https://wofa.jtucker.me.uk/resources.html#oob</link>
+    <description>WOFA — Out-of-band updates — Windows 10 21H2</description>
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <generator>python-feedgen</generator>
+    <language>en</language>
+    <lastBuildDate>Mon, 28 Dec 2026 07:48:43 +0000</lastBuildDate>
+    <item>
+      <title>Windows 10 21H2 - December 2026 Out-of-Band (KB5143583)</title>
+      <link>https://support.microsoft.com/help/5143583</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 21H2 - December 2026 Out-of-Band (KB5143583)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-10&lt;/p&gt;&lt;p&gt;Build: 10.0.19044.7943&lt;/p&gt;&lt;p&gt;CVEs addressed: 1&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-105519&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5143583"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5143583#windows-10-21h2/oob</guid>
+      <pubDate>Wed, 09 Dec 2026 23:59:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 21H2 - November 2026 Out-of-Band (KB5136493)</title>
+      <link>https://support.microsoft.com/help/5136493</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 21H2 - November 2026 Out-of-Band (KB5136493)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-11-13&lt;/p&gt;&lt;p&gt;Build: 10.0.19044.7850&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5136493"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5136493#windows-10-21h2/oob</guid>
+      <pubDate>Thu, 12 Nov 2026 23:59:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 21H2 - October 2026 Out-of-Band (KB5134125)</title>
+      <link>https://support.microsoft.com/help/5134125</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 21H2 - October 2026 Out-of-Band (KB5134125)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-10-26&lt;/p&gt;&lt;p&gt;Build: 10.0.19044.7811&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5134125"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5134125#windows-10-21h2/oob</guid>
+      <pubDate>Sun, 25 Oct 2026 23:59:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 21H2 - September 2026 Out-of-Band (KB5129236)</title>
+      <link>https://support.microsoft.com/help/5129236</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 21H2 - September 2026 Out-of-Band (KB5129236)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-09-14&lt;/p&gt;&lt;p&gt;Build: 10.0.19044.7727&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5129236"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5129236#windows-10-21h2/oob</guid>
+      <pubDate>Sun, 13 Sep 2026 23:59:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 21H2 - January 2026 Out-of-Band (KB5078129)</title>
+      <link>https://support.microsoft.com/help/5078129</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 21H2 - January 2026 Out-of-Band (KB5078129)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-24&lt;/p&gt;&lt;p&gt;Build: 10.0.19044.6812&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5078129"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5078129#windows-10-21h2/oob</guid>
+      <pubDate>Fri, 23 Jan 2026 23:59:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 21H2 - January 2026 Out-of-Band (KB5077796)</title>
+      <link>https://support.microsoft.com/help/5077796</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 21H2 - January 2026 Out-of-Band (KB5077796)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-17&lt;/p&gt;&lt;p&gt;Build: 10.0.19044.6811&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5077796"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5077796#windows-10-21h2/oob</guid>
+      <pubDate>Fri, 16 Jan 2026 23:59:55 +0000</pubDate>
+    </item>
+  </channel>
+</rss>

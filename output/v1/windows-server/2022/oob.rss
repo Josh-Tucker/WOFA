@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>WOFA — Out-of-band updates — Windows Server 2022</title>
+    <link>https://wofa.jtucker.me.uk/resources.html#oob</link>
+    <description>WOFA — Out-of-band updates — Windows Server 2022</description>
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <generator>python-feedgen</generator>
+    <language>en</language>
+    <lastBuildDate>Mon, 28 Dec 2026 07:48:43 +0000</lastBuildDate>
+    <item>
+      <title>Windows Server 2022 - December 2026 Out-of-Band (KB5143584)</title>
+      <link>https://support.microsoft.com/help/5143584</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - December 2026 Out-of-Band (KB5143584)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-10&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.6019&lt;/p&gt;&lt;p&gt;CVEs addressed: 1&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-105519&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5143584"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5143584#windows-server-2022/oob</guid>
+      <pubDate>Wed, 09 Dec 2026 23:59:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2022 - November 2026 Out-of-Band (KB5136487)</title>
+      <link>https://support.microsoft.com/help/5136487</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - November 2026 Out-of-Band (KB5136487)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-11-13&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.5873&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5136487"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5136487#windows-server-2022/oob</guid>
+      <pubDate>Thu, 12 Nov 2026 23:59:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2022 - October 2026 Out-of-Band (KB5134140)</title>
+      <link>https://support.microsoft.com/help/5134140</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - October 2026 Out-of-Band (KB5134140)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-10-26&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.5773&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5134140"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5134140#windows-server-2022/oob</guid>
+      <pubDate>Sun, 25 Oct 2026 23:59:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2022 - September 2026 Out-of-Band (KB5129237)</title>
+      <link>https://support.microsoft.com/help/5129237</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - September 2026 Out-of-Band (KB5129237)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-09-14&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.5631&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5129237"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5129237#windows-server-2022/oob</guid>
+      <pubDate>Sun, 13 Sep 2026 23:59:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2022 - April 2026 Out-of-Band (KB5091575)</title>
+      <link>https://support.microsoft.com/help/5091575</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - April 2026 Out-of-Band (KB5091575)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-04-19&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.5024&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5091575"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5091575#windows-server-2022/oob</guid>
+      <pubDate>Sat, 18 Apr 2026 23:59:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2022 - March 2026 Out-of-Band (KB5082314)</title>
+      <link>https://support.microsoft.com/help/5082314</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - March 2026 Out-of-Band (KB5082314)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-03-02&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.4776&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5082314"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5082314#windows-server-2022/oob</guid>
+      <pubDate>Mon, 02 Mar 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2022 - January 2026 Out-of-Band (KB5078136)</title>
+      <link>https://support.microsoft.com/help/5078136</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - January 2026 Out-of-Band (KB5078136)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-24&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.4651&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5078136"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5078136#windows-server-2022/oob</guid>
+      <pubDate>Fri, 23 Jan 2026 23:59:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2022 - January 2026 Out-of-Band (KB5077800)</title>
+      <link>https://support.microsoft.com/help/5077800</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - January 2026 Out-of-Band (KB5077800)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-17&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.4650&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5077800"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5077800#windows-server-2022/oob</guid>
+      <pubDate>Fri, 16 Jan 2026 23:59:53 +0000</pubDate>
+    </item>
+  </channel>
+</rss>

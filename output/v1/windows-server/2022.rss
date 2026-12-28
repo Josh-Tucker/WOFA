@@ -1,0 +1,257 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>WOFA — Windows Server 2022 updates</title>
+    <link>https://wofa.jtucker.me.uk/windows-server-2022.html</link>
+    <description>Windows release history including monthly updates, out-of-band fixes and previews.</description>
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <generator>python-feedgen</generator>
+    <language>en</language>
+    <lastBuildDate>Mon, 28 Dec 2026 07:48:41 +0000</lastBuildDate>
+    <item>
+      <title>Windows Server 2022 - December 2026 Out-of-Band (KB5143584)</title>
+      <link>https://support.microsoft.com/help/5143584</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - December 2026 Out-of-Band (KB5143584)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-10&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.6019&lt;/p&gt;&lt;p&gt;CVEs addressed: 1&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-105519&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5143584"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5143584#windows-server-2022</guid>
+      <pubDate>Wed, 09 Dec 2026 23:59:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2022 - December 2026 Security Update (KB5133464)</title>
+      <link>https://support.microsoft.com/help/5133464</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - December 2026 Security Update (KB5133464)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-08&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.6016&lt;/p&gt;&lt;p&gt;CVEs addressed: 690&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-145705&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5133464"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5133464#windows-server-2022</guid>
+      <pubDate>Mon, 07 Dec 2026 23:59:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2022 - November 2026 Out-of-Band (KB5136487)</title>
+      <link>https://support.microsoft.com/help/5136487</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - November 2026 Out-of-Band (KB5136487)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-11-13&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.5873&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5136487"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5136487#windows-server-2022</guid>
+      <pubDate>Thu, 12 Nov 2026 23:59:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2022 - November 2026 Security Update (KB5131090)</title>
+      <link>https://support.microsoft.com/help/5131090</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - November 2026 Security Update (KB5131090)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-11-10&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.5870&lt;/p&gt;&lt;p&gt;CVEs addressed: 601&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-111497&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5131090"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5131090#windows-server-2022</guid>
+      <pubDate>Mon, 09 Nov 2026 23:59:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2022 - October 2026 Out-of-Band (KB5134140)</title>
+      <link>https://support.microsoft.com/help/5134140</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - October 2026 Out-of-Band (KB5134140)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-10-26&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.5773&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5134140"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5134140#windows-server-2022</guid>
+      <pubDate>Sun, 25 Oct 2026 23:59:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2022 - October 2026 Security Update (KB5126655)</title>
+      <link>https://support.microsoft.com/help/5126655</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - October 2026 Security Update (KB5126655)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-10-13&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.5761&lt;/p&gt;&lt;p&gt;CVEs addressed: 1034&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-96951&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5126655"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5126655#windows-server-2022</guid>
+      <pubDate>Mon, 12 Oct 2026 23:59:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2022 - September 2026 Out-of-Band (KB5129237)</title>
+      <link>https://support.microsoft.com/help/5129237</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - September 2026 Out-of-Band (KB5129237)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-09-14&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.5631&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5129237"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5129237#windows-server-2022</guid>
+      <pubDate>Sun, 13 Sep 2026 23:59:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2022 - September 2026 Security Update (KB5122882)</title>
+      <link>https://support.microsoft.com/help/5122882</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - September 2026 Security Update (KB5122882)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-09-08&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.5622&lt;/p&gt;&lt;p&gt;CVEs addressed: 666&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-85880&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5122882"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5122882#windows-server-2022</guid>
+      <pubDate>Mon, 07 Sep 2026 23:59:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2022 - August 2026 Security Update (KB5120242)</title>
+      <link>https://support.microsoft.com/help/5120242</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - August 2026 Security Update (KB5120242)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-08-11&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.5499&lt;/p&gt;&lt;p&gt;CVEs addressed: 195&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-68820&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5120242"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5120242#windows-server-2022</guid>
+      <pubDate>Mon, 10 Aug 2026 23:59:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2022 - July 2026 Security Update (KB5099540)</title>
+      <link>https://support.microsoft.com/help/5099540</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - July 2026 Security Update (KB5099540)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-07-14&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.5386&lt;/p&gt;&lt;p&gt;CVEs addressed: 327&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (2):&lt;/strong&gt; CVE-2026-32202, CVE-2026-56155&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5099540"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5099540#windows-server-2022</guid>
+      <pubDate>Mon, 13 Jul 2026 23:59:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2022 - June 2026 Security Update (KB5094128)</title>
+      <link>https://support.microsoft.com/help/5094128</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - June 2026 Security Update (KB5094128)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-06-09&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.5256&lt;/p&gt;&lt;p&gt;CVEs addressed: 105&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5094128"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5094128#windows-server-2022</guid>
+      <pubDate>Mon, 08 Jun 2026 23:59:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2022 - May 2026 Security Update (KB5087545)</title>
+      <link>https://support.microsoft.com/help/5087545</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - May 2026 Security Update (KB5087545)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-05-12&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.5139&lt;/p&gt;&lt;p&gt;CVEs addressed: 58&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5087545"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5087545#windows-server-2022</guid>
+      <pubDate>Mon, 11 May 2026 23:59:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2022 - April 2026 Out-of-Band (KB5091575)</title>
+      <link>https://support.microsoft.com/help/5091575</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - April 2026 Out-of-Band (KB5091575)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-04-19&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.5024&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5091575"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5091575#windows-server-2022</guid>
+      <pubDate>Sat, 18 Apr 2026 23:59:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2022 - April 2026 Security Update (KB5082142)</title>
+      <link>https://support.microsoft.com/help/5082142</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - April 2026 Security Update (KB5082142)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-04-14&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.5020&lt;/p&gt;&lt;p&gt;CVEs addressed: 114&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-33824&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5082142"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5082142#windows-server-2022</guid>
+      <pubDate>Mon, 13 Apr 2026 23:59:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2022 - March 2026 Security Update (KB5078766)</title>
+      <link>https://support.microsoft.com/help/5078766</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - March 2026 Security Update (KB5078766)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-03-10&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.4893&lt;/p&gt;&lt;p&gt;CVEs addressed: 40&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5078766"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5078766#windows-server-2022</guid>
+      <pubDate>Mon, 09 Mar 2026 23:59:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2022 - March 2026 Out-of-Band (KB5082314)</title>
+      <link>https://support.microsoft.com/help/5082314</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - March 2026 Out-of-Band (KB5082314)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-03-02&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.4776&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5082314"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5082314#windows-server-2022</guid>
+      <pubDate>Mon, 02 Mar 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2022 - February 2026 Security Update (KB5075906)</title>
+      <link>https://support.microsoft.com/help/5075906</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - February 2026 Security Update (KB5075906)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-02-10&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.4773&lt;/p&gt;&lt;p&gt;CVEs addressed: 27&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (5):&lt;/strong&gt; CVE-2026-21510, CVE-2026-21513, CVE-2026-21519, CVE-2026-21525, CVE-2026-21533&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5075906"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5075906#windows-server-2022</guid>
+      <pubDate>Mon, 09 Feb 2026 23:59:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2022 - January 2026 Out-of-Band (KB5078136)</title>
+      <link>https://support.microsoft.com/help/5078136</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - January 2026 Out-of-Band (KB5078136)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-24&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.4651&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5078136"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5078136#windows-server-2022</guid>
+      <pubDate>Fri, 23 Jan 2026 23:59:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2022 - January 2026 Out-of-Band (KB5077800)</title>
+      <link>https://support.microsoft.com/help/5077800</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - January 2026 Out-of-Band (KB5077800)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-17&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.4650&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5077800"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5077800#windows-server-2022</guid>
+      <pubDate>Fri, 16 Jan 2026 23:59:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2022 - January 2026 Security Update (KB5073457)</title>
+      <link>https://support.microsoft.com/help/5073457</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - January 2026 Security Update (KB5073457)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-13&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.4648&lt;/p&gt;&lt;p&gt;CVEs addressed: 77&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-20805&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5073457"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5073457#windows-server-2022</guid>
+      <pubDate>Mon, 12 Jan 2026 23:59:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2022 - Build 20348.1311 (KB5020032)</title>
+      <link>https://support.microsoft.com/help/5020032</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2022 - Build 20348.1311 (KB5020032)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2022-11-22&lt;/p&gt;&lt;p&gt;Build: 20348.1311&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5020032"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2022:2022-11-22:20348.1311:5020032</guid>
+      <pubDate>Tue, 22 Nov 2022 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2022 - Build 20348.1194 (KB5018485)</title>
+      <link>https://support.microsoft.com/help/5018485</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2022 - Build 20348.1194 (KB5018485)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2022-10-25&lt;/p&gt;&lt;p&gt;Build: 20348.1194&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5018485"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2022:2022-10-25:20348.1194:5018485</guid>
+      <pubDate>Mon, 24 Oct 2022 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2022 - Build 20348.1070 (KB5017381)</title>
+      <link>https://support.microsoft.com/help/5017381</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2022 - Build 20348.1070 (KB5017381)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2022-09-20&lt;/p&gt;&lt;p&gt;Build: 20348.1070&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5017381"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2022:2022-09-20:20348.1070:5017381</guid>
+      <pubDate>Mon, 19 Sep 2022 23:59:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2022 - Build 20348.946 (KB5016693)</title>
+      <link>https://support.microsoft.com/help/5016693</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2022 - Build 20348.946 (KB5016693)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2022-08-16&lt;/p&gt;&lt;p&gt;Build: 20348.946&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5016693"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2022:2022-08-16:20348.946:5016693</guid>
+      <pubDate>Tue, 16 Aug 2022 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2022 - Build 20348.859 (KB5015879)</title>
+      <link>https://support.microsoft.com/help/5015879</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2022 - Build 20348.859 (KB5015879)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2022-07-19&lt;/p&gt;&lt;p&gt;Build: 20348.859&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5015879"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2022:2022-07-19:20348.859:5015879</guid>
+      <pubDate>Tue, 19 Jul 2022 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2022 - Build 20348.803 (KB5014665)</title>
+      <link>https://support.microsoft.com/help/5014665</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2022 - Build 20348.803 (KB5014665)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2022-06-23&lt;/p&gt;&lt;p&gt;Build: 20348.803&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5014665"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2022:2022-06-23:20348.803:5014665</guid>
+      <pubDate>Wed, 22 Jun 2022 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2022 - Build 20348.740 (KB5014021)</title>
+      <link>https://support.microsoft.com/help/5014021</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2022 - Build 20348.740 (KB5014021)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2022-05-24&lt;/p&gt;&lt;p&gt;Build: 20348.740&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5014021"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2022:2022-05-24:20348.740:5014021</guid>
+      <pubDate>Mon, 23 May 2022 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2022 - Build 20348.681 (KB5012637)</title>
+      <link>https://support.microsoft.com/help/5012637</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2022 - Build 20348.681 (KB5012637)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2022-04-25&lt;/p&gt;&lt;p&gt;Build: 20348.681&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5012637"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2022:2022-04-25:20348.681:5012637</guid>
+      <pubDate>Sun, 24 Apr 2022 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2022 - Build 20348.617 (KB5011558)</title>
+      <link>https://support.microsoft.com/help/5011558</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2022 - Build 20348.617 (KB5011558)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2022-03-22&lt;/p&gt;&lt;p&gt;Build: 20348.617&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5011558"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2022:2022-03-22:20348.617:5011558</guid>
+      <pubDate>Mon, 21 Mar 2022 23:59:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2022 - Build 20348.558 (KB5010421)</title>
+      <link>https://support.microsoft.com/help/5010421</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2022 - Build 20348.558 (KB5010421)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2022-02-15&lt;/p&gt;&lt;p&gt;Build: 20348.558&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5010421"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2022:2022-02-15:20348.558:5010421</guid>
+      <pubDate>Mon, 14 Feb 2022 23:59:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2022 - Build 20348.502 (KB5009608)</title>
+      <link>https://support.microsoft.com/help/5009608</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2022 - Build 20348.502 (KB5009608)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2022-01-25&lt;/p&gt;&lt;p&gt;Build: 20348.502&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5009608"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2022:2022-01-25:20348.502:5009608</guid>
+      <pubDate>Mon, 24 Jan 2022 23:59:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2022 - Build 20348.380 (KB5007254)</title>
+      <link>https://support.microsoft.com/help/5007254</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2022 - Build 20348.380 (KB5007254)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2021-11-22&lt;/p&gt;&lt;p&gt;Build: 20348.380&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5007254"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2022:2021-11-22:20348.380:5007254</guid>
+      <pubDate>Sun, 21 Nov 2021 23:59:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2022 - Build 20348.320 (KB5006745)</title>
+      <link>https://support.microsoft.com/help/5006745</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2022 - Build 20348.320 (KB5006745)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2021-10-26&lt;/p&gt;&lt;p&gt;Build: 20348.320&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5006745"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2022:2021-10-26:20348.320:5006745</guid>
+      <pubDate>Tue, 26 Oct 2021 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2022 - Build 20348.261 (KB5005619)</title>
+      <link>https://support.microsoft.com/help/5005619</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2022 - Build 20348.261 (KB5005619)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2021-09-27&lt;/p&gt;&lt;p&gt;Build: 20348.261&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5005619"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2022:2021-09-27:20348.261:5005619</guid>
+      <pubDate>Mon, 27 Sep 2021 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2022 - Build 20348.202 (KB5005104)</title>
+      <link>https://support.microsoft.com/help/5005104</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2022 - Build 20348.202 (KB5005104)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2021-08-26&lt;/p&gt;&lt;p&gt;Build: 20348.202&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5005104"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2022:2021-08-26:20348.202:5005104</guid>
+      <pubDate>Wed, 25 Aug 2021 23:59:59 +0000</pubDate>
+    </item>
+  </channel>
+</rss>

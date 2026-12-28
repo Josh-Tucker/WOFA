@@ -1,0 +1,579 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>WOFA — Out-of-band updates — All Windows versions</title>
+    <link>https://wofa.jtucker.me.uk/resources.html#oob</link>
+    <description>WOFA — Out-of-band updates — All Windows versions</description>
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <generator>python-feedgen</generator>
+    <language>en</language>
+    <lastBuildDate>Mon, 28 Dec 2026 07:48:43 +0000</lastBuildDate>
+    <item>
+      <title>Windows 11 26H2 - December 2026 Out-of-Band (KB5143899)</title>
+      <link>https://support.microsoft.com/help/5143899</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 26H2 - December 2026 Out-of-Band (KB5143899)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-11&lt;/p&gt;&lt;p&gt;Build: 10.0.26300.10253&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5143899"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5143899#windows-11-26h2/oob</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 11 26H1 - December 2026 Out-of-Band (KB5143901)</title>
+      <link>https://support.microsoft.com/help/5143901</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 26H1 - December 2026 Out-of-Band (KB5143901)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-11&lt;/p&gt;&lt;p&gt;Build: 10.0.28000.3784&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5143901"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5143901#windows-11-26h1/oob</guid>
+      <pubDate>Thu, 10 Dec 2026 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 11 25H2 - December 2026 Out-of-Band (KB5143899)</title>
+      <link>https://support.microsoft.com/help/5143899</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 25H2 - December 2026 Out-of-Band (KB5143899)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-11&lt;/p&gt;&lt;p&gt;Build: 10.0.26200.10253&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5143899"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5143899#windows-11-25h2/oob</guid>
+      <pubDate>Thu, 10 Dec 2026 23:59:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 11 24H2 - December 2026 Out-of-Band (KB5143899)</title>
+      <link>https://support.microsoft.com/help/5143899</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 24H2 - December 2026 Out-of-Band (KB5143899)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-11&lt;/p&gt;&lt;p&gt;Build: 10.0.26100.10253&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5143899"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5143899#windows-11-24h2/oob</guid>
+      <pubDate>Thu, 10 Dec 2026 23:59:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 11 26H2 - December 2026 Out-of-Band (KB5143579)</title>
+      <link>https://support.microsoft.com/help/5143579</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 26H2 - December 2026 Out-of-Band (KB5143579)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-10&lt;/p&gt;&lt;p&gt;Build: 10.0.26300.10251&lt;/p&gt;&lt;p&gt;CVEs addressed: 1&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-105519&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5143579"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5143579#windows-11-26h2/oob</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 11 26H1 - December 2026 Out-of-Band (KB5143578)</title>
+      <link>https://support.microsoft.com/help/5143578</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 26H1 - December 2026 Out-of-Band (KB5143578)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-10&lt;/p&gt;&lt;p&gt;Build: 10.0.28000.3782&lt;/p&gt;&lt;p&gt;CVEs addressed: 1&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-105519&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5143578"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5143578#windows-11-26h1/oob</guid>
+      <pubDate>Wed, 09 Dec 2026 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 11 25H2 - December 2026 Out-of-Band (KB5143579)</title>
+      <link>https://support.microsoft.com/help/5143579</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 25H2 - December 2026 Out-of-Band (KB5143579)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-10&lt;/p&gt;&lt;p&gt;Build: 10.0.26200.10251&lt;/p&gt;&lt;p&gt;CVEs addressed: 1&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-105519&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5143579"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5143579#windows-11-25h2/oob</guid>
+      <pubDate>Wed, 09 Dec 2026 23:59:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 11 24H2 - December 2026 Out-of-Band (KB5143579)</title>
+      <link>https://support.microsoft.com/help/5143579</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 24H2 - December 2026 Out-of-Band (KB5143579)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-10&lt;/p&gt;&lt;p&gt;Build: 10.0.26100.10251&lt;/p&gt;&lt;p&gt;CVEs addressed: 1&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-105519&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5143579"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5143579#windows-11-24h2/oob</guid>
+      <pubDate>Wed, 09 Dec 2026 23:59:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 1809 - December 2026 Out-of-Band (KB5143582)</title>
+      <link>https://support.microsoft.com/help/5143582</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 1809 - December 2026 Out-of-Band (KB5143582)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-10&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.9625&lt;/p&gt;&lt;p&gt;CVEs addressed: 1&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-105519&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5143582"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5143582#windows-10-1809/oob</guid>
+      <pubDate>Wed, 09 Dec 2026 23:59:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 1607 - December 2026 Out-of-Band (KB5143581)</title>
+      <link>https://support.microsoft.com/help/5143581</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 1607 - December 2026 Out-of-Band (KB5143581)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-10&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.9784&lt;/p&gt;&lt;p&gt;CVEs addressed: 1&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-105519&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5143581"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5143581#windows-10-1607/oob</guid>
+      <pubDate>Wed, 09 Dec 2026 23:59:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 22H2 - December 2026 Out-of-Band (KB5143583)</title>
+      <link>https://support.microsoft.com/help/5143583</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 22H2 - December 2026 Out-of-Band (KB5143583)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-10&lt;/p&gt;&lt;p&gt;Build: 10.0.19045.7943&lt;/p&gt;&lt;p&gt;CVEs addressed: 1&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-105519&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5143583"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5143583#windows-10-22h2/oob</guid>
+      <pubDate>Wed, 09 Dec 2026 23:59:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 21H2 - December 2026 Out-of-Band (KB5143583)</title>
+      <link>https://support.microsoft.com/help/5143583</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 21H2 - December 2026 Out-of-Band (KB5143583)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-10&lt;/p&gt;&lt;p&gt;Build: 10.0.19044.7943&lt;/p&gt;&lt;p&gt;CVEs addressed: 1&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-105519&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5143583"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5143583#windows-10-21h2/oob</guid>
+      <pubDate>Wed, 09 Dec 2026 23:59:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2025 - December 2026 Out-of-Band (KB5143580)</title>
+      <link>https://support.microsoft.com/help/5143580</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2025 - December 2026 Out-of-Band (KB5143580)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-10&lt;/p&gt;&lt;p&gt;Build: 10.0.26100.34034&lt;/p&gt;&lt;p&gt;CVEs addressed: 1&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-105519&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5143580"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5143580#windows-server-2025/oob</guid>
+      <pubDate>Wed, 09 Dec 2026 23:59:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2022 - December 2026 Out-of-Band (KB5143584)</title>
+      <link>https://support.microsoft.com/help/5143584</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - December 2026 Out-of-Band (KB5143584)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-10&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.6019&lt;/p&gt;&lt;p&gt;CVEs addressed: 1&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-105519&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5143584"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5143584#windows-server-2022/oob</guid>
+      <pubDate>Wed, 09 Dec 2026 23:59:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2019 - December 2026 Out-of-Band (KB5143582)</title>
+      <link>https://support.microsoft.com/help/5143582</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2019 - December 2026 Out-of-Band (KB5143582)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-10&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.9625&lt;/p&gt;&lt;p&gt;CVEs addressed: 1&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-105519&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5143582"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5143582#windows-server-2019/oob</guid>
+      <pubDate>Wed, 09 Dec 2026 23:59:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2016 - December 2026 Out-of-Band (KB5143581)</title>
+      <link>https://support.microsoft.com/help/5143581</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2016 - December 2026 Out-of-Band (KB5143581)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-10&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.9784&lt;/p&gt;&lt;p&gt;CVEs addressed: 1&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-105519&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5143581"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5143581#windows-server-2016/oob</guid>
+      <pubDate>Wed, 09 Dec 2026 23:59:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 11 23H2 - November 2026 Out-of-Band (KB5136483)</title>
+      <link>https://support.microsoft.com/help/5136483</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 23H2 - November 2026 Out-of-Band (KB5136483)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-11-13&lt;/p&gt;&lt;p&gt;Build: 10.0.22631.7714&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5136483"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5136483#windows-11-23h2/oob</guid>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 1809 - November 2026 Out-of-Band (KB5136490)</title>
+      <link>https://support.microsoft.com/help/5136490</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 1809 - November 2026 Out-of-Band (KB5136490)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-11-13&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.9488&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5136490"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5136490#windows-10-1809/oob</guid>
+      <pubDate>Thu, 12 Nov 2026 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 22H2 - November 2026 Out-of-Band (KB5136493)</title>
+      <link>https://support.microsoft.com/help/5136493</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 22H2 - November 2026 Out-of-Band (KB5136493)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-11-13&lt;/p&gt;&lt;p&gt;Build: 10.0.19045.7850&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5136493"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5136493#windows-10-22h2/oob</guid>
+      <pubDate>Thu, 12 Nov 2026 23:59:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 21H2 - November 2026 Out-of-Band (KB5136493)</title>
+      <link>https://support.microsoft.com/help/5136493</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 21H2 - November 2026 Out-of-Band (KB5136493)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-11-13&lt;/p&gt;&lt;p&gt;Build: 10.0.19044.7850&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5136493"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5136493#windows-10-21h2/oob</guid>
+      <pubDate>Thu, 12 Nov 2026 23:59:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2025 - November 2026 Out-of-Band (KB5136489)</title>
+      <link>https://support.microsoft.com/help/5136489</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2025 - November 2026 Out-of-Band (KB5136489)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-11-13&lt;/p&gt;&lt;p&gt;Build: 10.0.26100.33828&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5136489"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5136489#windows-server-2025/oob</guid>
+      <pubDate>Thu, 12 Nov 2026 23:59:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2022 - November 2026 Out-of-Band (KB5136487)</title>
+      <link>https://support.microsoft.com/help/5136487</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - November 2026 Out-of-Band (KB5136487)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-11-13&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.5873&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5136487"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5136487#windows-server-2022/oob</guid>
+      <pubDate>Thu, 12 Nov 2026 23:59:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2019 - November 2026 Out-of-Band (KB5136490)</title>
+      <link>https://support.microsoft.com/help/5136490</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2019 - November 2026 Out-of-Band (KB5136490)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-11-13&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.9488&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5136490"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5136490#windows-server-2019/oob</guid>
+      <pubDate>Thu, 12 Nov 2026 23:59:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2012 - November 2026 Out-of-Band (KB5135580)</title>
+      <link>https://support.microsoft.com/help/5135580</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2012 - November 2026 Out-of-Band (KB5135580)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-11-06&lt;/p&gt;&lt;p&gt;Build: 6.2.9200.26439&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5135580"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5135580#windows-server-2012/oob</guid>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 11 26H2 - October 2026 Out-of-Band (KB5134133)</title>
+      <link>https://support.microsoft.com/help/5134133</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 26H2 - October 2026 Out-of-Band (KB5134133)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-10-26&lt;/p&gt;&lt;p&gt;Build: 10.0.26300.9725&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5134133"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5134133#windows-11-26h2/oob</guid>
+      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 11 26H1 - October 2026 Out-of-Band (KB5134134)</title>
+      <link>https://support.microsoft.com/help/5134134</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 26H1 - October 2026 Out-of-Band (KB5134134)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-10-26&lt;/p&gt;&lt;p&gt;Build: 10.0.28000.3237&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5134134"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5134134#windows-11-26h1/oob</guid>
+      <pubDate>Sun, 25 Oct 2026 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 11 25H2 - October 2026 Out-of-Band (KB5134133)</title>
+      <link>https://support.microsoft.com/help/5134133</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 25H2 - October 2026 Out-of-Band (KB5134133)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-10-26&lt;/p&gt;&lt;p&gt;Build: 10.0.26200.9725&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5134133"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5134133#windows-11-25h2/oob</guid>
+      <pubDate>Sun, 25 Oct 2026 23:59:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 11 24H2 - October 2026 Out-of-Band (KB5134133)</title>
+      <link>https://support.microsoft.com/help/5134133</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 24H2 - October 2026 Out-of-Band (KB5134133)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-10-26&lt;/p&gt;&lt;p&gt;Build: 10.0.26100.9725&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5134133"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5134133#windows-11-24h2/oob</guid>
+      <pubDate>Sun, 25 Oct 2026 23:59:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 11 23H2 - October 2026 Out-of-Band (KB5134130)</title>
+      <link>https://support.microsoft.com/help/5134130</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 23H2 - October 2026 Out-of-Band (KB5134130)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-10-26&lt;/p&gt;&lt;p&gt;Build: 10.0.22631.7654&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5134130"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5134130#windows-11-23h2/oob</guid>
+      <pubDate>Sun, 25 Oct 2026 23:59:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 1809 - October 2026 Out-of-Band (KB5134124)</title>
+      <link>https://support.microsoft.com/help/5134124</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 1809 - October 2026 Out-of-Band (KB5134124)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-10-26&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.9378&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5134124"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5134124#windows-10-1809/oob</guid>
+      <pubDate>Sun, 25 Oct 2026 23:59:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 1607 - October 2026 Out-of-Band (KB5134123)</title>
+      <link>https://support.microsoft.com/help/5134123</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 1607 - October 2026 Out-of-Band (KB5134123)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-10-26&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.9615&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5134123"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5134123#windows-10-1607/oob</guid>
+      <pubDate>Sun, 25 Oct 2026 23:59:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 22H2 - October 2026 Out-of-Band (KB5134125)</title>
+      <link>https://support.microsoft.com/help/5134125</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 22H2 - October 2026 Out-of-Band (KB5134125)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-10-26&lt;/p&gt;&lt;p&gt;Build: 10.0.19045.7811&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5134125"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5134125#windows-10-22h2/oob</guid>
+      <pubDate>Sun, 25 Oct 2026 23:59:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 21H2 - October 2026 Out-of-Band (KB5134125)</title>
+      <link>https://support.microsoft.com/help/5134125</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 21H2 - October 2026 Out-of-Band (KB5134125)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-10-26&lt;/p&gt;&lt;p&gt;Build: 10.0.19044.7811&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5134125"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5134125#windows-10-21h2/oob</guid>
+      <pubDate>Sun, 25 Oct 2026 23:59:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2025 - October 2026 Out-of-Band (KB5134137)</title>
+      <link>https://support.microsoft.com/help/5134137</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2025 - October 2026 Out-of-Band (KB5134137)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-10-26&lt;/p&gt;&lt;p&gt;Build: 10.0.26100.33674&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5134137"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5134137#windows-server-2025/oob</guid>
+      <pubDate>Sun, 25 Oct 2026 23:59:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2022 - October 2026 Out-of-Band (KB5134140)</title>
+      <link>https://support.microsoft.com/help/5134140</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - October 2026 Out-of-Band (KB5134140)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-10-26&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.5773&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5134140"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5134140#windows-server-2022/oob</guid>
+      <pubDate>Sun, 25 Oct 2026 23:59:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2019 - October 2026 Out-of-Band (KB5134124)</title>
+      <link>https://support.microsoft.com/help/5134124</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2019 - October 2026 Out-of-Band (KB5134124)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-10-26&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.9378&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5134124"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5134124#windows-server-2019/oob</guid>
+      <pubDate>Sun, 25 Oct 2026 23:59:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2016 - October 2026 Out-of-Band (KB5134123)</title>
+      <link>https://support.microsoft.com/help/5134123</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2016 - October 2026 Out-of-Band (KB5134123)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-10-26&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.9615&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5134123"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5134123#windows-server-2016/oob</guid>
+      <pubDate>Sun, 25 Oct 2026 23:59:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 11 26H1 - September 2026 Out-of-Band (KB5129194)</title>
+      <link>https://support.microsoft.com/help/5129194</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 26H1 - September 2026 Out-of-Band (KB5129194)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-09-14&lt;/p&gt;&lt;p&gt;Build: 10.0.28000.2956&lt;/p&gt;&lt;p&gt;CVEs addressed: 2&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5129194"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5129194#windows-11-26h1/oob</guid>
+      <pubDate>Mon, 14 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 11 25H2 - September 2026 Out-of-Band (KB5129195)</title>
+      <link>https://support.microsoft.com/help/5129195</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 25H2 - September 2026 Out-of-Band (KB5129195)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-09-14&lt;/p&gt;&lt;p&gt;Build: 10.0.26200.9457&lt;/p&gt;&lt;p&gt;CVEs addressed: 1&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5129195"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5129195#windows-11-25h2/oob</guid>
+      <pubDate>Sun, 13 Sep 2026 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 11 24H2 - September 2026 Out-of-Band (KB5129195)</title>
+      <link>https://support.microsoft.com/help/5129195</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 24H2 - September 2026 Out-of-Band (KB5129195)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-09-14&lt;/p&gt;&lt;p&gt;Build: 10.0.26100.9457&lt;/p&gt;&lt;p&gt;CVEs addressed: 1&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5129195"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5129195#windows-11-24h2/oob</guid>
+      <pubDate>Sun, 13 Sep 2026 23:59:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 11 23H2 - September 2026 Out-of-Band (KB5129242)</title>
+      <link>https://support.microsoft.com/help/5129242</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 23H2 - September 2026 Out-of-Band (KB5129242)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-09-14&lt;/p&gt;&lt;p&gt;Build: 10.0.22631.7584&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5129242"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5129242#windows-11-23h2/oob</guid>
+      <pubDate>Sun, 13 Sep 2026 23:59:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 1809 - September 2026 Out-of-Band (KB5129238)</title>
+      <link>https://support.microsoft.com/help/5129238</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 1809 - September 2026 Out-of-Band (KB5129238)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-09-14&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.9247&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5129238"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5129238#windows-10-1809/oob</guid>
+      <pubDate>Sun, 13 Sep 2026 23:59:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 1607 - September 2026 Out-of-Band (KB5129239)</title>
+      <link>https://support.microsoft.com/help/5129239</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 1607 - September 2026 Out-of-Band (KB5129239)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-09-14&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.9514&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5129239"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5129239#windows-10-1607/oob</guid>
+      <pubDate>Sun, 13 Sep 2026 23:59:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 22H2 - September 2026 Out-of-Band (KB5129236)</title>
+      <link>https://support.microsoft.com/help/5129236</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 22H2 - September 2026 Out-of-Band (KB5129236)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-09-14&lt;/p&gt;&lt;p&gt;Build: 10.0.19045.7727&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5129236"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5129236#windows-10-22h2/oob</guid>
+      <pubDate>Sun, 13 Sep 2026 23:59:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 21H2 - September 2026 Out-of-Band (KB5129236)</title>
+      <link>https://support.microsoft.com/help/5129236</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 21H2 - September 2026 Out-of-Band (KB5129236)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-09-14&lt;/p&gt;&lt;p&gt;Build: 10.0.19044.7727&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5129236"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5129236#windows-10-21h2/oob</guid>
+      <pubDate>Sun, 13 Sep 2026 23:59:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2025 - September 2026 Out-of-Band (KB5129235)</title>
+      <link>https://support.microsoft.com/help/5129235</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2025 - September 2026 Out-of-Band (KB5129235)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-09-14&lt;/p&gt;&lt;p&gt;Build: 10.0.26100.33451&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5129235"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5129235#windows-server-2025/oob</guid>
+      <pubDate>Sun, 13 Sep 2026 23:59:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2022 - September 2026 Out-of-Band (KB5129237)</title>
+      <link>https://support.microsoft.com/help/5129237</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - September 2026 Out-of-Band (KB5129237)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-09-14&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.5631&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5129237"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5129237#windows-server-2022/oob</guid>
+      <pubDate>Sun, 13 Sep 2026 23:59:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2019 - September 2026 Out-of-Band (KB5129238)</title>
+      <link>https://support.microsoft.com/help/5129238</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2019 - September 2026 Out-of-Band (KB5129238)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-09-14&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.9247&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5129238"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5129238#windows-server-2019/oob</guid>
+      <pubDate>Sun, 13 Sep 2026 23:59:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2016 - September 2026 Out-of-Band (KB5129239)</title>
+      <link>https://support.microsoft.com/help/5129239</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2016 - September 2026 Out-of-Band (KB5129239)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-09-14&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.9514&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5129239"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5129239#windows-server-2016/oob</guid>
+      <pubDate>Sun, 13 Sep 2026 23:59:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2012 - September 2026 Out-of-Band (KB5129244)</title>
+      <link>https://support.microsoft.com/help/5129244</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2012 - September 2026 Out-of-Band (KB5129244)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-09-14&lt;/p&gt;&lt;p&gt;Build: 6.2.9200.26351&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5129244"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5129244#windows-server-2012/oob</guid>
+      <pubDate>Sun, 13 Sep 2026 23:59:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 11 25H2 - July 2026 Out-of-Band (KB5121767)</title>
+      <link>https://support.microsoft.com/help/5121767</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 25H2 - July 2026 Out-of-Band (KB5121767)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-07-18&lt;/p&gt;&lt;p&gt;Build: 10.0.26200.8894&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5121767"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5121767#windows-11-25h2/oob</guid>
+      <pubDate>Sat, 18 Jul 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 11 24H2 - July 2026 Out-of-Band (KB5121767)</title>
+      <link>https://support.microsoft.com/help/5121767</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 24H2 - July 2026 Out-of-Band (KB5121767)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-07-18&lt;/p&gt;&lt;p&gt;Build: 10.0.26100.8894&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5121767"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5121767#windows-11-24h2/oob</guid>
+      <pubDate>Fri, 17 Jul 2026 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 1809 - April 2026 Out-of-Band (KB5091573)</title>
+      <link>https://support.microsoft.com/help/5091573</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 1809 - April 2026 Out-of-Band (KB5091573)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-04-19&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.8647&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5091573"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5091573#windows-10-1809/oob</guid>
+      <pubDate>Sun, 19 Apr 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 1607 - April 2026 Out-of-Band (KB5091572)</title>
+      <link>https://support.microsoft.com/help/5091572</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 1607 - April 2026 Out-of-Band (KB5091572)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-04-19&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.9062&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5091572"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5091572#windows-10-1607/oob</guid>
+      <pubDate>Sat, 18 Apr 2026 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2025 - April 2026 Out-of-Band (KB5091157)</title>
+      <link>https://support.microsoft.com/help/5091157</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2025 - April 2026 Out-of-Band (KB5091157)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-04-19&lt;/p&gt;&lt;p&gt;Build: 10.0.26100.32698&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5091157"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5091157#windows-server-2025/oob</guid>
+      <pubDate>Sat, 18 Apr 2026 23:59:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2022 - April 2026 Out-of-Band (KB5091575)</title>
+      <link>https://support.microsoft.com/help/5091575</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - April 2026 Out-of-Band (KB5091575)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-04-19&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.5024&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5091575"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5091575#windows-server-2022/oob</guid>
+      <pubDate>Sat, 18 Apr 2026 23:59:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2019 - April 2026 Out-of-Band (KB5091573)</title>
+      <link>https://support.microsoft.com/help/5091573</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2019 - April 2026 Out-of-Band (KB5091573)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-04-19&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.8647&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5091573"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5091573#windows-server-2019/oob</guid>
+      <pubDate>Sat, 18 Apr 2026 23:59:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2016 - April 2026 Out-of-Band (KB5091572)</title>
+      <link>https://support.microsoft.com/help/5091572</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2016 - April 2026 Out-of-Band (KB5091572)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-04-19&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.9062&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5091572"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5091572#windows-server-2016/oob</guid>
+      <pubDate>Sat, 18 Apr 2026 23:59:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 11 25H2 - March 2026 Out-of-Band (KB5086672)</title>
+      <link>https://support.microsoft.com/help/5086672</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 25H2 - March 2026 Out-of-Band (KB5086672)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-03-31&lt;/p&gt;&lt;p&gt;Build: 10.0.26200.8117&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5086672"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5086672#windows-11-25h2/oob</guid>
+      <pubDate>Tue, 31 Mar 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 11 24H2 - March 2026 Out-of-Band (KB5086672)</title>
+      <link>https://support.microsoft.com/help/5086672</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 24H2 - March 2026 Out-of-Band (KB5086672)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-03-31&lt;/p&gt;&lt;p&gt;Build: 10.0.26100.8117&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5086672"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5086672#windows-11-24h2/oob</guid>
+      <pubDate>Mon, 30 Mar 2026 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 11 25H2 - March 2026 Out-of-Band (KB5085516)</title>
+      <link>https://support.microsoft.com/help/5085516</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 25H2 - March 2026 Out-of-Band (KB5085516)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-03-21&lt;/p&gt;&lt;p&gt;Build: 10.0.26200.8039&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5085516"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5085516#windows-11-25h2/oob</guid>
+      <pubDate>Sat, 21 Mar 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 11 24H2 - March 2026 Out-of-Band (KB5085516)</title>
+      <link>https://support.microsoft.com/help/5085516</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 24H2 - March 2026 Out-of-Band (KB5085516)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-03-21&lt;/p&gt;&lt;p&gt;Build: 10.0.26100.8039&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5085516"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5085516#windows-11-24h2/oob</guid>
+      <pubDate>Fri, 20 Mar 2026 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2022 - March 2026 Out-of-Band (KB5082314)</title>
+      <link>https://support.microsoft.com/help/5082314</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - March 2026 Out-of-Band (KB5082314)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-03-02&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.4776&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5082314"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5082314#windows-server-2022/oob</guid>
+      <pubDate>Mon, 02 Mar 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 11 25H2 - January 2026 Out-of-Band (KB5078127)</title>
+      <link>https://support.microsoft.com/help/5078127</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 25H2 - January 2026 Out-of-Band (KB5078127)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-24&lt;/p&gt;&lt;p&gt;Build: 10.0.26200.7628&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5078127"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5078127#windows-11-25h2/oob</guid>
+      <pubDate>Sat, 24 Jan 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 11 24H2 - January 2026 Out-of-Band (KB5078127)</title>
+      <link>https://support.microsoft.com/help/5078127</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 24H2 - January 2026 Out-of-Band (KB5078127)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-24&lt;/p&gt;&lt;p&gt;Build: 10.0.26100.7628&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5078127"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5078127#windows-11-24h2/oob</guid>
+      <pubDate>Fri, 23 Jan 2026 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 11 23H2 - January 2026 Out-of-Band (KB5078132)</title>
+      <link>https://support.microsoft.com/help/5078132</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 23H2 - January 2026 Out-of-Band (KB5078132)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-24&lt;/p&gt;&lt;p&gt;Build: 10.0.22631.6495&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5078132"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5078132#windows-11-23h2/oob</guid>
+      <pubDate>Fri, 23 Jan 2026 23:59:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 1809 - January 2026 Out-of-Band (KB5078131)</title>
+      <link>https://support.microsoft.com/help/5078131</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 1809 - January 2026 Out-of-Band (KB5078131)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-24&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.8281&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5078131"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5078131#windows-10-1809/oob</guid>
+      <pubDate>Fri, 23 Jan 2026 23:59:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 22H2 - January 2026 Out-of-Band (KB5078129)</title>
+      <link>https://support.microsoft.com/help/5078129</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 22H2 - January 2026 Out-of-Band (KB5078129)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-24&lt;/p&gt;&lt;p&gt;Build: 10.0.19045.6812&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5078129"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5078129#windows-10-22h2/oob</guid>
+      <pubDate>Fri, 23 Jan 2026 23:59:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 21H2 - January 2026 Out-of-Band (KB5078129)</title>
+      <link>https://support.microsoft.com/help/5078129</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 21H2 - January 2026 Out-of-Band (KB5078129)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-24&lt;/p&gt;&lt;p&gt;Build: 10.0.19044.6812&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5078129"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5078129#windows-10-21h2/oob</guid>
+      <pubDate>Fri, 23 Jan 2026 23:59:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2025 - January 2026 Out-of-Band (KB5078135)</title>
+      <link>https://support.microsoft.com/help/5078135</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2025 - January 2026 Out-of-Band (KB5078135)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-24&lt;/p&gt;&lt;p&gt;Build: 10.0.26100.32236&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5078135"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5078135#windows-server-2025/oob</guid>
+      <pubDate>Fri, 23 Jan 2026 23:59:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2022 - January 2026 Out-of-Band (KB5078136)</title>
+      <link>https://support.microsoft.com/help/5078136</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - January 2026 Out-of-Band (KB5078136)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-24&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.4651&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5078136"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5078136#windows-server-2022/oob</guid>
+      <pubDate>Fri, 23 Jan 2026 23:59:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2019 - January 2026 Out-of-Band (KB5078131)</title>
+      <link>https://support.microsoft.com/help/5078131</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2019 - January 2026 Out-of-Band (KB5078131)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-24&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.8281&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5078131"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5078131#windows-server-2019/oob</guid>
+      <pubDate>Fri, 23 Jan 2026 23:59:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 11 25H2 - January 2026 Out-of-Band (KB5077744)</title>
+      <link>https://support.microsoft.com/help/5077744</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 25H2 - January 2026 Out-of-Band (KB5077744)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-17&lt;/p&gt;&lt;p&gt;Build: 10.0.26200.7627&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5077744"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5077744#windows-11-25h2/oob</guid>
+      <pubDate>Sat, 17 Jan 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 11 24H2 - January 2026 Out-of-Band (KB5077744)</title>
+      <link>https://support.microsoft.com/help/5077744</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 24H2 - January 2026 Out-of-Band (KB5077744)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-17&lt;/p&gt;&lt;p&gt;Build: 10.0.26100.7627&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5077744"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5077744#windows-11-24h2/oob</guid>
+      <pubDate>Fri, 16 Jan 2026 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 11 23H2 - January 2026 Out-of-Band (KB5077797)</title>
+      <link>https://support.microsoft.com/help/5077797</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 23H2 - January 2026 Out-of-Band (KB5077797)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-17&lt;/p&gt;&lt;p&gt;Build: 10.0.22631.6494&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5077797"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5077797#windows-11-23h2/oob</guid>
+      <pubDate>Fri, 16 Jan 2026 23:59:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 1809 - January 2026 Out-of-Band (KB5077795)</title>
+      <link>https://support.microsoft.com/help/5077795</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 1809 - January 2026 Out-of-Band (KB5077795)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-17&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.8280&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5077795"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5077795#windows-10-1809/oob</guid>
+      <pubDate>Fri, 16 Jan 2026 23:59:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 22H2 - January 2026 Out-of-Band (KB5077796)</title>
+      <link>https://support.microsoft.com/help/5077796</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 22H2 - January 2026 Out-of-Band (KB5077796)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-17&lt;/p&gt;&lt;p&gt;Build: 10.0.19045.6811&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5077796"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5077796#windows-10-22h2/oob</guid>
+      <pubDate>Fri, 16 Jan 2026 23:59:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 21H2 - January 2026 Out-of-Band (KB5077796)</title>
+      <link>https://support.microsoft.com/help/5077796</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 21H2 - January 2026 Out-of-Band (KB5077796)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-17&lt;/p&gt;&lt;p&gt;Build: 10.0.19044.6811&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5077796"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5077796#windows-10-21h2/oob</guid>
+      <pubDate>Fri, 16 Jan 2026 23:59:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2025 - January 2026 Out-of-Band (KB5077793)</title>
+      <link>https://support.microsoft.com/help/5077793</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2025 - January 2026 Out-of-Band (KB5077793)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-17&lt;/p&gt;&lt;p&gt;Build: 10.0.26100.32234&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5077793"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5077793#windows-server-2025/oob</guid>
+      <pubDate>Fri, 16 Jan 2026 23:59:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2022 - January 2026 Out-of-Band (KB5077800)</title>
+      <link>https://support.microsoft.com/help/5077800</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - January 2026 Out-of-Band (KB5077800)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-17&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.4650&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5077800"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5077800#windows-server-2022/oob</guid>
+      <pubDate>Fri, 16 Jan 2026 23:59:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2019 - January 2026 Out-of-Band (KB5077795)</title>
+      <link>https://support.microsoft.com/help/5077795</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2019 - January 2026 Out-of-Band (KB5077795)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-17&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.8280&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5077795"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5077795#windows-server-2019/oob</guid>
+      <pubDate>Fri, 16 Jan 2026 23:59:52 +0000</pubDate>
+    </item>
+  </channel>
+</rss>

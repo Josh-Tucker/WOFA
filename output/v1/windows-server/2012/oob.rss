@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>WOFA — Out-of-band updates — Windows Server 2012</title>
+    <link>https://wofa.jtucker.me.uk/resources.html#oob</link>
+    <description>WOFA — Out-of-band updates — Windows Server 2012</description>
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <generator>python-feedgen</generator>
+    <language>en</language>
+    <lastBuildDate>Mon, 28 Dec 2026 07:48:43 +0000</lastBuildDate>
+    <item>
+      <title>Windows Server 2012 - November 2026 Out-of-Band (KB5135580)</title>
+      <link>https://support.microsoft.com/help/5135580</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2012 - November 2026 Out-of-Band (KB5135580)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-11-06&lt;/p&gt;&lt;p&gt;Build: 6.2.9200.26439&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5135580"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5135580#windows-server-2012/oob</guid>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2012 - September 2026 Out-of-Band (KB5129244)</title>
+      <link>https://support.microsoft.com/help/5129244</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2012 - September 2026 Out-of-Band (KB5129244)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-09-14&lt;/p&gt;&lt;p&gt;Build: 6.2.9200.26351&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5129244"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5129244#windows-server-2012/oob</guid>
+      <pubDate>Sun, 13 Sep 2026 23:59:48 +0000</pubDate>
+    </item>
+  </channel>
+</rss>

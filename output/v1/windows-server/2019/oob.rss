@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>WOFA — Out-of-band updates — Windows Server 2019</title>
+    <link>https://wofa.jtucker.me.uk/resources.html#oob</link>
+    <description>WOFA — Out-of-band updates — Windows Server 2019</description>
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <generator>python-feedgen</generator>
+    <language>en</language>
+    <lastBuildDate>Mon, 28 Dec 2026 07:48:43 +0000</lastBuildDate>
+    <item>
+      <title>Windows Server 2019 - December 2026 Out-of-Band (KB5143582)</title>
+      <link>https://support.microsoft.com/help/5143582</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2019 - December 2026 Out-of-Band (KB5143582)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-10&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.9625&lt;/p&gt;&lt;p&gt;CVEs addressed: 1&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-105519&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5143582"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5143582#windows-server-2019/oob</guid>
+      <pubDate>Wed, 09 Dec 2026 23:59:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2019 - November 2026 Out-of-Band (KB5136490)</title>
+      <link>https://support.microsoft.com/help/5136490</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2019 - November 2026 Out-of-Band (KB5136490)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-11-13&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.9488&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5136490"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5136490#windows-server-2019/oob</guid>
+      <pubDate>Thu, 12 Nov 2026 23:59:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2019 - October 2026 Out-of-Band (KB5134124)</title>
+      <link>https://support.microsoft.com/help/5134124</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2019 - October 2026 Out-of-Band (KB5134124)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-10-26&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.9378&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5134124"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5134124#windows-server-2019/oob</guid>
+      <pubDate>Sun, 25 Oct 2026 23:59:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2019 - September 2026 Out-of-Band (KB5129238)</title>
+      <link>https://support.microsoft.com/help/5129238</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2019 - September 2026 Out-of-Band (KB5129238)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-09-14&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.9247&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5129238"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5129238#windows-server-2019/oob</guid>
+      <pubDate>Sun, 13 Sep 2026 23:59:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2019 - April 2026 Out-of-Band (KB5091573)</title>
+      <link>https://support.microsoft.com/help/5091573</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2019 - April 2026 Out-of-Band (KB5091573)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-04-19&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.8647&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5091573"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5091573#windows-server-2019/oob</guid>
+      <pubDate>Sat, 18 Apr 2026 23:59:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2019 - January 2026 Out-of-Band (KB5078131)</title>
+      <link>https://support.microsoft.com/help/5078131</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2019 - January 2026 Out-of-Band (KB5078131)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-24&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.8281&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5078131"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5078131#windows-server-2019/oob</guid>
+      <pubDate>Fri, 23 Jan 2026 23:59:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2019 - January 2026 Out-of-Band (KB5077795)</title>
+      <link>https://support.microsoft.com/help/5077795</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2019 - January 2026 Out-of-Band (KB5077795)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-17&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.8280&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5077795"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5077795#windows-server-2019/oob</guid>
+      <pubDate>Fri, 16 Jan 2026 23:59:52 +0000</pubDate>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,101 @@
+{
+  "Version": "1.0",
+  "OSVersions": [
+    {
+      "OSVersion": "Windows 11 26H1",
+      "Group": "Windows 11",
+      "VersionLabel": "26H1",
+      "IsInsider": false,
+      "SupportEndDate": {
+        "HomePro": "2028-03-14",
+        "EnterpriseEducation": "2029-03-13"
+      },
+      "Latest": {
+        "UpdateName": "Windows 11 26H1 - December 2026 Out-of-Band (KB5143901)",
+        "ProductVersion": "10.0.28000.3784",
+        "ReleaseDate": "2026-12-11",
+        "SecurityInfo": "https://support.microsoft.com/help/5143901",
+        "ActivelyExploitedCVEs": [],
+        "UniqueCVEsCount": 0
+      },
+      "SecurityReleases": [
+        {
+          "UpdateName": "Windows 11 26H1 - December 2026 Out-of-Band (KB5143901)",
+          "ReleaseDate": "2026-12-11",
+          "ProductVersion": "10.0.28000.3784",
+          "SecurityInfo": "https://support.microsoft.com/help/5143901",
+          "CVEs": {},
+          "ActivelyExploitedCVEs": [],
+          "UniqueCVEsCount": 0,
+          "DaysSincePreviousRelease": 1,
+          "Supersedes": null,
+          "PatchTuesdayRelease": false
+        },
+        {
+          "UpdateName": "Windows 11 26H1 - December 2026 Out-of-Band (KB5143578)",
+          "ReleaseDate": "2026-12-10",
+          "ProductVersion": "10.0.28000.3782",
+          "SecurityInfo": "https://support.microsoft.com/help/5143578",
+          "CVEs": {
+            "CVE-2026-105519": {
+              "severity": "Critical",
+              "cvss_score": 8.1,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
+            }
+          },
+          "ActivelyExploitedCVEs": [
+            "CVE-2026-105519"
+          ],
+          "UniqueCVEsCount": 1,
+          "DaysSincePreviousRelease": 2,
+          "Supersedes": "5135564",
+          "PatchTuesdayRelease": false
+        },
+        {
+          "UpdateName": "Windows 11 26H1 - October 2026 Out-of-Band (KB5134134)",
+          "ReleaseDate": "2026-10-26",
+          "ProductVersion": "10.0.28000.3237",
+          "SecurityInfo": "https://support.microsoft.com/help/5134134",
+          "CVEs": {},
+          "ActivelyExploitedCVEs": [],
+          "UniqueCVEsCount": 0,
+          "DaysSincePreviousRelease": 13,
+          "Supersedes": null,
+          "PatchTuesdayRelease": false
+        },
+        {
+          "UpdateName": "Windows 11 26H1 - September 2026 Out-of-Band (KB5129194)",
+          "ReleaseDate": "2026-09-14",
+          "ProductVersion": "10.0.28000.2956",
+          "SecurityInfo": "https://support.microsoft.com/help/5129194",
+          "CVEs": {
+            "CVE-2026-85921": {
+              "severity": "Critical",
+              "cvss_score": 8.2,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85921"
+            },
+            "CVE-2026-62721": {
+              "severity": "Important",
+              "cvss_score": 7.8,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62721"
+            }
+          },
+          "ActivelyExploitedCVEs": [],
+          "UniqueCVEsCount": 2,
+          "DaysSincePreviousRelease": 6,
+          "Supersedes": "5124012",
+          "PatchTuesdayRelease": false
+        }
+      ],
+      "NonSecurityReleases": []
+    }
+  ],
+  "UpdateHash": "2c51b1b2ed42a8200f037311b52f408d14e1e3309f7bef139d5cf923038c94b1",
+  "LastCheck": "2026-12-28T07:48:39.953207+00:00"
+}

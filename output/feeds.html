@@ -1,0 +1,1023 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="business">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feed directory | WOFA</title>
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="favicon-180x180.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="favicon-192x192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="favicon-512x512.png">
+  <link rel="icon" type="image/svg+xml" sizes="any" href="favicon.svg">
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4/dist/full.min.css" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="theme.css">
+  <script>
+    // Apply saved theme before Alpine loads to avoid flash
+    (function() {
+      var t = localStorage.getItem('wofa-theme') || 'business';
+      if (t === 'cupcake') t = 'cupcake'; // migrate old preference
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+  
+</head>
+<body class="min-h-screen">
+
+<div class="drawer min-h-screen"
+     x-data="{ dark: localStorage.getItem('wofa-theme') !== 'cupcake' }"
+     x-init="$watch('dark', v => { var t = v ? 'business' : 'cupcake'; document.documentElement.setAttribute('data-theme', t); localStorage.setItem('wofa-theme', t); })">
+  <input id="nav-drawer" type="checkbox" class="drawer-toggle">
+
+  <div class="drawer-content flex flex-col min-h-screen">
+
+    <!-- Navbar -->
+    <header class="navbar bg-base-200 border-b border-base-300 px-4 min-h-14">
+
+      <!-- Mobile: hamburger -->
+      <div class="navbar-start lg:hidden">
+        <label for="nav-drawer" class="btn btn-ghost btn-sm btn-square">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </label>
+      </div>
+
+      <!-- Logo -->
+      <div class="navbar-start hidden lg:flex lg:w-auto shrink-0">
+        <a class="font-bold text-base mr-2 hover:no-underline" href="index.html">
+          <img src="wofa.svg" alt="WOFA" width="58" height="16">
+        </a>
+
+        <!-- Desktop nav items -->
+        
+        
+        <div class="relative shrink-0" x-data="{ open: false }" @click.outside="open = false">
+          <button class="btn btn-ghost btn-sm flex-nowrap whitespace-nowrap gap-1.5 text-base-content/60"
+                  @click="open = !open">
+            Windows 11
+            <svg class="w-3 h-3 shrink-0 transition-transform duration-150" :class="{ 'rotate-180': open }"
+                 fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </button>
+          <ul class="absolute top-full left-0 mt-1 z-50 bg-base-200 border border-base-300 rounded-lg shadow-xl p-1.5 min-w-36"
+              x-show="open" x-transition @click="open = false">
+            
+            <li>
+              <a href="windows-11-26h2.html"
+                 class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                        text-base-content/60">
+                26H2
+              </a>
+            </li>
+            
+            <li>
+              <a href="windows-11-26h1.html"
+                 class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                        text-base-content/60">
+                26H1
+              </a>
+            </li>
+            
+            <li>
+              <a href="windows-11-25h2.html"
+                 class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                        text-base-content/60">
+                25H2
+              </a>
+            </li>
+            
+            <li>
+              <a href="windows-11-24h2.html"
+                 class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                        text-base-content/60">
+                24H2
+              </a>
+            </li>
+            
+            <li>
+              <a href="windows-11-23h2.html"
+                 class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                        text-base-content/60">
+                23H2
+              </a>
+            </li>
+            
+          </ul>
+        </div>
+        
+        
+        <div class="relative shrink-0" x-data="{ open: false }" @click.outside="open = false">
+          <button class="btn btn-ghost btn-sm flex-nowrap whitespace-nowrap gap-1.5 text-base-content/60"
+                  @click="open = !open">
+            Windows 10
+            <svg class="w-3 h-3 shrink-0 transition-transform duration-150" :class="{ 'rotate-180': open }"
+                 fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </button>
+          <ul class="absolute top-full left-0 mt-1 z-50 bg-base-200 border border-base-300 rounded-lg shadow-xl p-1.5 min-w-36"
+              x-show="open" x-transition @click="open = false">
+            
+            <li>
+              <a href="windows-10-1809.html"
+                 class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                        text-base-content/60">
+                1809
+              </a>
+            </li>
+            
+            <li>
+              <a href="windows-10-1607.html"
+                 class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                        text-base-content/60">
+                1607
+              </a>
+            </li>
+            
+            <li>
+              <a href="windows-10-22h2.html"
+                 class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                        text-base-content/60">
+                22H2
+              </a>
+            </li>
+            
+            <li>
+              <a href="windows-10-21h2.html"
+                 class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                        text-base-content/60">
+                21H2
+              </a>
+            </li>
+            
+          </ul>
+        </div>
+        
+        
+        <div class="relative shrink-0" x-data="{ open: false }" @click.outside="open = false">
+          <button class="btn btn-ghost btn-sm flex-nowrap whitespace-nowrap gap-1.5 text-base-content/60"
+                  @click="open = !open">
+            Windows Server
+            <svg class="w-3 h-3 shrink-0 transition-transform duration-150" :class="{ 'rotate-180': open }"
+                 fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </button>
+          <ul class="absolute top-full left-0 mt-1 z-50 bg-base-200 border border-base-300 rounded-lg shadow-xl p-1.5 min-w-36"
+              x-show="open" x-transition @click="open = false">
+            
+            <li>
+              <a href="windows-server-2025.html"
+                 class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                        text-base-content/60">
+                2025
+              </a>
+            </li>
+            
+            <li>
+              <a href="windows-server-2022.html"
+                 class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                        text-base-content/60">
+                2022
+              </a>
+            </li>
+            
+            <li>
+              <a href="windows-server-2019.html"
+                 class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                        text-base-content/60">
+                2019
+              </a>
+            </li>
+            
+            <li>
+              <a href="windows-server-2016.html"
+                 class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                        text-base-content/60">
+                2016
+              </a>
+            </li>
+            
+            <li>
+              <a href="windows-server-2012.html"
+                 class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                        text-base-content/60">
+                2012
+              </a>
+            </li>
+            
+          </ul>
+        </div>
+        
+
+        <a href="cve-search.html"
+           class="btn btn-ghost btn-sm text-base-content/60">
+          CVE Search
+        </a>
+        <a href="feeds.html"
+           class="btn btn-ghost btn-sm text-base-content">
+          Feeds
+        </a>
+        <a href="docs.html"
+           class="btn btn-ghost btn-sm text-base-content/60">
+          Documentation
+        </a>
+      </div>
+
+      <!-- Mobile: centred logo -->
+      <div class="navbar-center lg:hidden">
+        <a class="font-bold text-base hover:no-underline" href="index.html">
+          <img src="wofa.svg" alt="WOFA" width="58" height="16">
+        </a>
+      </div>
+
+      <!-- Right side: feed links, timestamp, theme toggle -->
+      <div class="navbar-end gap-1 lg:flex-1">
+        <div class="hidden sm:flex lg:hidden xl:flex items-center gap-1 mr-2">
+          <a href="v1/windows_data_feed.json" class="btn btn-ghost btn-xs text-base-content/50 hover:text-base-content" title="JSON Feed">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+            JSON
+          </a>
+          <a href="windows_release_feed.rss" class="btn btn-ghost btn-xs text-base-content/50 hover:text-base-content" title="RSS Feed">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 5c7.18 0 13 5.82 13 13M6 11a7 7 0 017 7M6 17a1 1 0 110 2 1 1 0 010-2z"/></svg>
+            RSS
+          </a>
+        </div>
+        <span class="text-xs text-base-content/40 mr-3 hidden md:inline lg:hidden 2xl:inline">Updated 28th December 2026, 07:48 UTC</span>
+        <button class="btn btn-ghost btn-sm btn-square" @click="dark = !dark" :title="dark ? 'Switch to light mode' : 'Switch to dark mode'">
+          <svg x-show="dark" class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707M17.657 17.657l-.707-.707M6.343 6.343l-.707-.707M12 8a4 4 0 100 8 4 4 0 000-8z"/>
+          </svg>
+          <svg x-show="!dark" class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/>
+          </svg>
+        </button>
+      </div>
+
+    </header>
+
+    <!-- Page content -->
+    <main class="max-w-5xl mx-auto px-6 py-8 pb-16 w-full flex-1">
+      
+<h1 class="text-2xl sm:text-3xl font-bold tracking-tight mb-2">Feed directory</h1>
+<p class="text-base-content/70">Choose an OS, version and update type to get the JSON and RSS URLs.</p>
+<form id="picker" data-base="https://wofa.jtucker.me.uk/" hidden class="mt-8">
+  <div class="grid md:grid-cols-3 gap-4">
+    <label class="text-sm font-medium">Operating system
+      <select name="family" class="select select-bordered block w-full mt-2">
+        <option value="">All Windows versions</option>
+        
+        <option value="windows-11">Windows 11</option>
+        
+        <option value="windows-10">Windows 10</option>
+        
+        <option value="windows-server">Windows Server</option>
+        
+      </select>
+    </label>
+    <label class="text-sm font-medium">Version
+      <select name="version" class="select select-bordered block w-full mt-2" disabled>
+        <option value="">All versions</option>
+      </select>
+    </label>
+    <label class="text-sm font-medium">Update type
+      <select name="kind" class="select select-bordered block w-full mt-2">
+        <option value="">All updates</option>
+        <option value="kev">CISA KEV</option>
+        <option value="oob">Out-of-band updates</option>
+      </select>
+    </label>
+  </div>
+  <p id="kev-note" hidden class="text-sm text-base-content/70 mt-4">Releases that fix at least one vulnerability in the CISA Known Exploited Vulnerabilities catalog. JSON keeps all CVEs for each patch. Check <code>in_kev</code> for individual matches.</p>
+  <p id="oob-note" hidden class="text-sm text-base-content/70 mt-4">Releases outside the regular patch schedule, including non-security fixes and releases with no mapped CVEs.</p>
+</form>
+
+<div class="mt-8 border-t border-base-300" aria-live="polite">
+  
+  <section data-format="json" class="py-5 border-b border-base-300">
+    <div class="flex items-center gap-3">
+      <h2 class="font-semibold text-lg">JSON feed</h2>
+      <a href="docs-api.html" class="link text-sm text-base-content/70">Reference</a>
+      <button type="button" class="btn btn-ghost btn-sm ml-auto" hidden
+              data-feed-url="https://wofa.jtucker.me.uk/v1/windows_data_feed.json" aria-label="Copy JSON feed URL"><span>Copy URL</span></button>
+    </div>
+    <a href="v1/windows_data_feed.json" class="feed-link inline-block font-mono text-xs sm:text-sm text-info underline underline-offset-4 [overflow-wrap:anywhere] my-2">https://wofa.jtucker.me.uk/v1/windows_data_feed.json</a>
+    <p class="text-sm text-base-content/70">Full release history for the selected versions</p>
+  </section>
+  
+  <section data-format="rss" class="py-5 border-b border-base-300">
+    <div class="flex items-center gap-3">
+      <h2 class="font-semibold text-lg">RSS feed</h2>
+      <a href="docs-rss.html" class="link text-sm text-base-content/70">Reference</a>
+      <button type="button" class="btn btn-ghost btn-sm ml-auto" hidden
+              data-feed-url="https://wofa.jtucker.me.uk/windows_release_feed.rss" aria-label="Copy RSS feed URL"><span>Copy URL</span></button>
+    </div>
+    <a href="windows_release_feed.rss" class="feed-link inline-block font-mono text-xs sm:text-sm text-info underline underline-offset-4 [overflow-wrap:anywhere] my-2">https://wofa.jtucker.me.uk/windows_release_feed.rss</a>
+    <p class="text-sm text-base-content/70">Full release history including previews</p>
+  </section>
+  
+</div>
+
+<details id="directory" class="mt-7 scroll-mt-4">
+  <summary class="cursor-pointer font-medium">Browse all feeds</summary>
+  <div class="mt-4 overflow-auto">
+    <table class="table table-sm">
+      <thead><tr><th>Version</th><th>All updates</th><th>CISA KEV</th><th>Out of band</th></tr></thead>
+      <tbody>
+        
+        
+        <tr data-path="" data-family="" data-version="">
+          <th scope="row">All Windows versions</th>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows_data_feed.json">JSON</a>
+            <a class="link ml-2" href="windows_release_feed.rss">RSS</a>
+          </td>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/kev.json">JSON</a>
+            <a class="link ml-2" href="v1/kev.rss">RSS</a>
+          </td>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/oob.json">JSON</a>
+            <a class="link ml-2" href="v1/oob.rss">RSS</a>
+          </td>
+          
+        </tr>
+        
+        
+        
+        <tr data-path="windows-11" data-family="" data-version="">
+          <th scope="row">Windows 11</th>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-11.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-11.rss">RSS</a>
+          </td>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-11/kev.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-11/kev.rss">RSS</a>
+          </td>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-11/oob.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-11/oob.rss">RSS</a>
+          </td>
+          
+        </tr>
+        
+        
+        
+        <tr data-path="windows-11/26h2" data-family="windows-11" data-version="26H2">
+          <th scope="row">Windows 11 26H2</th>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-11/26h2.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-11/26h2.rss">RSS</a>
+          </td>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-11/26h2/kev.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-11/26h2/kev.rss">RSS</a>
+          </td>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-11/26h2/oob.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-11/26h2/oob.rss">RSS</a>
+          </td>
+          
+        </tr>
+        
+        
+        
+        <tr data-path="windows-11/26h1" data-family="windows-11" data-version="26H1">
+          <th scope="row">Windows 11 26H1</th>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-11/26h1.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-11/26h1.rss">RSS</a>
+          </td>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-11/26h1/kev.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-11/26h1/kev.rss">RSS</a>
+          </td>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-11/26h1/oob.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-11/26h1/oob.rss">RSS</a>
+          </td>
+          
+        </tr>
+        
+        
+        
+        <tr data-path="windows-11/25h2" data-family="windows-11" data-version="25H2">
+          <th scope="row">Windows 11 25H2</th>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-11/25h2.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-11/25h2.rss">RSS</a>
+          </td>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-11/25h2/kev.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-11/25h2/kev.rss">RSS</a>
+          </td>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-11/25h2/oob.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-11/25h2/oob.rss">RSS</a>
+          </td>
+          
+        </tr>
+        
+        
+        
+        <tr data-path="windows-11/24h2" data-family="windows-11" data-version="24H2">
+          <th scope="row">Windows 11 24H2</th>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-11/24h2.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-11/24h2.rss">RSS</a>
+          </td>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-11/24h2/kev.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-11/24h2/kev.rss">RSS</a>
+          </td>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-11/24h2/oob.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-11/24h2/oob.rss">RSS</a>
+          </td>
+          
+        </tr>
+        
+        
+        
+        <tr data-path="windows-11/23h2" data-family="windows-11" data-version="23H2">
+          <th scope="row">Windows 11 23H2</th>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-11/23h2.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-11/23h2.rss">RSS</a>
+          </td>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-11/23h2/kev.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-11/23h2/kev.rss">RSS</a>
+          </td>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-11/23h2/oob.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-11/23h2/oob.rss">RSS</a>
+          </td>
+          
+        </tr>
+        
+        
+        
+        
+        <tr data-path="windows-10" data-family="" data-version="">
+          <th scope="row">Windows 10</th>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-10.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-10.rss">RSS</a>
+          </td>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-10/kev.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-10/kev.rss">RSS</a>
+          </td>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-10/oob.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-10/oob.rss">RSS</a>
+          </td>
+          
+        </tr>
+        
+        
+        
+        <tr data-path="windows-10/1809" data-family="windows-10" data-version="1809">
+          <th scope="row">Windows 10 1809</th>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-10/1809.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-10/1809.rss">RSS</a>
+          </td>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-10/1809/kev.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-10/1809/kev.rss">RSS</a>
+          </td>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-10/1809/oob.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-10/1809/oob.rss">RSS</a>
+          </td>
+          
+        </tr>
+        
+        
+        
+        <tr data-path="windows-10/1607" data-family="windows-10" data-version="1607">
+          <th scope="row">Windows 10 1607</th>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-10/1607.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-10/1607.rss">RSS</a>
+          </td>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-10/1607/kev.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-10/1607/kev.rss">RSS</a>
+          </td>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-10/1607/oob.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-10/1607/oob.rss">RSS</a>
+          </td>
+          
+        </tr>
+        
+        
+        
+        <tr data-path="windows-10/22h2" data-family="windows-10" data-version="22H2">
+          <th scope="row">Windows 10 22H2</th>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-10/22h2.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-10/22h2.rss">RSS</a>
+          </td>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-10/22h2/kev.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-10/22h2/kev.rss">RSS</a>
+          </td>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-10/22h2/oob.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-10/22h2/oob.rss">RSS</a>
+          </td>
+          
+        </tr>
+        
+        
+        
+        <tr data-path="windows-10/21h2" data-family="windows-10" data-version="21H2">
+          <th scope="row">Windows 10 21H2</th>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-10/21h2.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-10/21h2.rss">RSS</a>
+          </td>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-10/21h2/kev.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-10/21h2/kev.rss">RSS</a>
+          </td>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-10/21h2/oob.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-10/21h2/oob.rss">RSS</a>
+          </td>
+          
+        </tr>
+        
+        
+        
+        
+        <tr data-path="windows-server" data-family="" data-version="">
+          <th scope="row">Windows Server</th>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-server.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-server.rss">RSS</a>
+          </td>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-server/kev.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-server/kev.rss">RSS</a>
+          </td>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-server/oob.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-server/oob.rss">RSS</a>
+          </td>
+          
+        </tr>
+        
+        
+        
+        <tr data-path="windows-server/2025" data-family="windows-server" data-version="2025">
+          <th scope="row">Windows Server 2025</th>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-server/2025.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-server/2025.rss">RSS</a>
+          </td>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-server/2025/kev.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-server/2025/kev.rss">RSS</a>
+          </td>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-server/2025/oob.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-server/2025/oob.rss">RSS</a>
+          </td>
+          
+        </tr>
+        
+        
+        
+        <tr data-path="windows-server/2022" data-family="windows-server" data-version="2022">
+          <th scope="row">Windows Server 2022</th>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-server/2022.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-server/2022.rss">RSS</a>
+          </td>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-server/2022/kev.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-server/2022/kev.rss">RSS</a>
+          </td>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-server/2022/oob.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-server/2022/oob.rss">RSS</a>
+          </td>
+          
+        </tr>
+        
+        
+        
+        <tr data-path="windows-server/2019" data-family="windows-server" data-version="2019">
+          <th scope="row">Windows Server 2019</th>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-server/2019.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-server/2019.rss">RSS</a>
+          </td>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-server/2019/kev.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-server/2019/kev.rss">RSS</a>
+          </td>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-server/2019/oob.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-server/2019/oob.rss">RSS</a>
+          </td>
+          
+        </tr>
+        
+        
+        
+        <tr data-path="windows-server/2016" data-family="windows-server" data-version="2016">
+          <th scope="row">Windows Server 2016</th>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-server/2016.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-server/2016.rss">RSS</a>
+          </td>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-server/2016/kev.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-server/2016/kev.rss">RSS</a>
+          </td>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-server/2016/oob.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-server/2016/oob.rss">RSS</a>
+          </td>
+          
+        </tr>
+        
+        
+        
+        <tr data-path="windows-server/2012" data-family="windows-server" data-version="2012">
+          <th scope="row">Windows Server 2012</th>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-server/2012.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-server/2012.rss">RSS</a>
+          </td>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-server/2012/kev.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-server/2012/kev.rss">RSS</a>
+          </td>
+          
+          
+          <td class="whitespace-nowrap">
+            <a class="link" href="v1/windows-server/2012/oob.json">JSON</a>
+            <a class="link ml-2" href="v1/windows-server/2012/oob.rss">RSS</a>
+          </td>
+          
+        </tr>
+        
+        
+        
+      </tbody>
+    </table>
+  </div>
+</details>
+<div class="mt-8 text-sm text-base-content/70">
+  <a class="link" href="v1/cve_index.json">CVE index</a> ·
+  <a class="link" href="metadata.json">Metadata</a> ·
+  <a class="link" href="docs-api.html#schema">Feed schema</a>
+</div>
+<script src="feeds.js"></script>
+<script src="copy-feed.js"></script>
+
+    </main>
+
+    <footer class="border-t border-base-300 py-5 px-6 text-center text-xs text-base-content/40">
+      Windows Organized Feed for Admins &nbsp;·&nbsp;
+      Data from <a href="https://api.msrc.microsoft.com" class="link link-hover">MSRC</a> and
+      <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog" class="link link-hover">CISA KEV</a>
+      &nbsp;·&nbsp;
+      <a href="v1/windows_data_feed.json" class="link link-hover">JSON feed</a> &nbsp;·&nbsp;
+      <a href="windows_release_feed.rss" class="link link-hover">RSS</a>
+      &nbsp;·&nbsp;
+      <a href="https://github.com/Josh-Tucker/WOFA" class="link link-hover">GitHub</a>
+      &nbsp;·&nbsp;
+      Inspired by <a href="https://sofa.macadmins.io" class="link link-hover">SOFA</a>
+    </footer>
+
+  </div><!-- /drawer-content -->
+
+  <!-- Mobile drawer sidebar -->
+  <div class="drawer-side z-50">
+    <label for="nav-drawer" class="drawer-overlay"></label>
+    <nav class="menu bg-base-200 min-h-full w-64 p-4 gap-1">
+
+      <a class="font-bold text-base mb-2 hover:no-underline" href="index.html">
+        <img src="wofa.svg" alt="WOFA" width="58" height="16">
+      </a>
+
+      
+      
+      <div x-data="{ open: false }">
+        <button class="flex items-center justify-between w-full px-3 py-2 rounded-lg text-sm font-medium
+                       text-base-content/60
+                       hover:bg-base-300"
+                @click="open = !open">
+          Windows 11
+          <svg class="w-3 h-3 transition-transform duration-150" :class="{ 'rotate-180': open }"
+               fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/>
+          </svg>
+        </button>
+        <ul x-show="open" class="pl-3 mt-0.5 space-y-0.5">
+          
+          <li>
+            <a href="windows-11-26h2.html"
+               class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                      text-base-content/60">
+              26H2
+            </a>
+          </li>
+          
+          <li>
+            <a href="windows-11-26h1.html"
+               class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                      text-base-content/60">
+              26H1
+            </a>
+          </li>
+          
+          <li>
+            <a href="windows-11-25h2.html"
+               class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                      text-base-content/60">
+              25H2
+            </a>
+          </li>
+          
+          <li>
+            <a href="windows-11-24h2.html"
+               class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                      text-base-content/60">
+              24H2
+            </a>
+          </li>
+          
+          <li>
+            <a href="windows-11-23h2.html"
+               class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                      text-base-content/60">
+              23H2
+            </a>
+          </li>
+          
+        </ul>
+      </div>
+      
+      
+      <div x-data="{ open: false }">
+        <button class="flex items-center justify-between w-full px-3 py-2 rounded-lg text-sm font-medium
+                       text-base-content/60
+                       hover:bg-base-300"
+                @click="open = !open">
+          Windows 10
+          <svg class="w-3 h-3 transition-transform duration-150" :class="{ 'rotate-180': open }"
+               fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/>
+          </svg>
+        </button>
+        <ul x-show="open" class="pl-3 mt-0.5 space-y-0.5">
+          
+          <li>
+            <a href="windows-10-1809.html"
+               class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                      text-base-content/60">
+              1809
+            </a>
+          </li>
+          
+          <li>
+            <a href="windows-10-1607.html"
+               class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                      text-base-content/60">
+              1607
+            </a>
+          </li>
+          
+          <li>
+            <a href="windows-10-22h2.html"
+               class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                      text-base-content/60">
+              22H2
+            </a>
+          </li>
+          
+          <li>
+            <a href="windows-10-21h2.html"
+               class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                      text-base-content/60">
+              21H2
+            </a>
+          </li>
+          
+        </ul>
+      </div>
+      
+      
+      <div x-data="{ open: false }">
+        <button class="flex items-center justify-between w-full px-3 py-2 rounded-lg text-sm font-medium
+                       text-base-content/60
+                       hover:bg-base-300"
+                @click="open = !open">
+          Windows Server
+          <svg class="w-3 h-3 transition-transform duration-150" :class="{ 'rotate-180': open }"
+               fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/>
+          </svg>
+        </button>
+        <ul x-show="open" class="pl-3 mt-0.5 space-y-0.5">
+          
+          <li>
+            <a href="windows-server-2025.html"
+               class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                      text-base-content/60">
+              2025
+            </a>
+          </li>
+          
+          <li>
+            <a href="windows-server-2022.html"
+               class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                      text-base-content/60">
+              2022
+            </a>
+          </li>
+          
+          <li>
+            <a href="windows-server-2019.html"
+               class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                      text-base-content/60">
+              2019
+            </a>
+          </li>
+          
+          <li>
+            <a href="windows-server-2016.html"
+               class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                      text-base-content/60">
+              2016
+            </a>
+          </li>
+          
+          <li>
+            <a href="windows-server-2012.html"
+               class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                      text-base-content/60">
+              2012
+            </a>
+          </li>
+          
+        </ul>
+      </div>
+      
+
+      <a href="cve-search.html"
+         class="px-3 py-2 rounded-lg text-sm font-medium hover:bg-base-300 hover:no-underline
+                text-base-content/60">
+        CVE Search
+      </a>
+      <a href="feeds.html"
+         class="px-3 py-2 rounded-lg text-sm font-medium hover:bg-base-300 hover:no-underline
+                text-base-content">
+        Feeds
+      </a>
+      <a href="docs.html"
+         class="px-3 py-2 rounded-lg text-sm font-medium hover:bg-base-300 hover:no-underline
+                text-base-content/60">
+        Documentation
+      </a>
+
+      <div class="mt-4 pt-4 border-t border-base-300 flex items-center gap-2">
+        <a href="v1/windows_data_feed.json" class="btn btn-ghost btn-xs text-base-content/50 hover:text-base-content" title="JSON Feed">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+          JSON
+        </a>
+        <a href="windows_release_feed.rss" class="btn btn-ghost btn-xs text-base-content/50 hover:text-base-content" title="RSS Feed">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 5c7.18 0 13 5.82 13 13M6 11a7 7 0 017 7M6 17a1 1 0 110 2 1 1 0 010-2z"/></svg>
+          RSS
+        </a>
+      </div>
+
+    </nav>
+  </div><!-- /drawer-side -->
+
+</div><!-- /drawer -->
+
+</body>
+</html>

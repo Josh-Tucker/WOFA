@@ -1,0 +1,866 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>WOFA — CISA KEV — All Windows versions</title>
+    <link>https://wofa.jtucker.me.uk/resources.html#kev</link>
+    <description>WOFA — CISA KEV — All Windows versions</description>
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <generator>python-feedgen</generator>
+    <language>en</language>
+    <lastBuildDate>Mon, 28 Dec 2026 07:48:42 +0000</lastBuildDate>
+    <item>
+      <title>[CISA KEV] Windows 11 26H2 - December 2026 Out-of-Band (KB5143579) — CVE-2026-105519</title>
+      <link>https://support.microsoft.com/help/5143579</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 26H2 - December 2026 Out-of-Band (KB5143579)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-10&lt;/p&gt;&lt;p&gt;Build: 10.0.26300.10251&lt;/p&gt;&lt;p&gt;CVEs addressed: 1&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-105519&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5143579"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5143579#windows-11-26h2/kev</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 11 26H1 - December 2026 Out-of-Band (KB5143578) — CVE-2026-105519</title>
+      <link>https://support.microsoft.com/help/5143578</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 26H1 - December 2026 Out-of-Band (KB5143578)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-10&lt;/p&gt;&lt;p&gt;Build: 10.0.28000.3782&lt;/p&gt;&lt;p&gt;CVEs addressed: 1&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-105519&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5143578"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5143578#windows-11-26h1/kev</guid>
+      <pubDate>Wed, 09 Dec 2026 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 11 25H2 - December 2026 Out-of-Band (KB5143579) — CVE-2026-105519</title>
+      <link>https://support.microsoft.com/help/5143579</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 25H2 - December 2026 Out-of-Band (KB5143579)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-10&lt;/p&gt;&lt;p&gt;Build: 10.0.26200.10251&lt;/p&gt;&lt;p&gt;CVEs addressed: 1&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-105519&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5143579"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5143579#windows-11-25h2/kev</guid>
+      <pubDate>Wed, 09 Dec 2026 23:59:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 11 24H2 - December 2026 Out-of-Band (KB5143579) — CVE-2026-105519</title>
+      <link>https://support.microsoft.com/help/5143579</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 24H2 - December 2026 Out-of-Band (KB5143579)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-10&lt;/p&gt;&lt;p&gt;Build: 10.0.26100.10251&lt;/p&gt;&lt;p&gt;CVEs addressed: 1&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-105519&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5143579"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5143579#windows-11-24h2/kev</guid>
+      <pubDate>Wed, 09 Dec 2026 23:59:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 10 1809 - December 2026 Out-of-Band (KB5143582) — CVE-2026-105519</title>
+      <link>https://support.microsoft.com/help/5143582</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 1809 - December 2026 Out-of-Band (KB5143582)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-10&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.9625&lt;/p&gt;&lt;p&gt;CVEs addressed: 1&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-105519&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5143582"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5143582#windows-10-1809/kev</guid>
+      <pubDate>Wed, 09 Dec 2026 23:59:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 10 1607 - December 2026 Out-of-Band (KB5143581) — CVE-2026-105519</title>
+      <link>https://support.microsoft.com/help/5143581</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 1607 - December 2026 Out-of-Band (KB5143581)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-10&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.9784&lt;/p&gt;&lt;p&gt;CVEs addressed: 1&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-105519&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5143581"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5143581#windows-10-1607/kev</guid>
+      <pubDate>Wed, 09 Dec 2026 23:59:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 10 22H2 - December 2026 Out-of-Band (KB5143583) — CVE-2026-105519</title>
+      <link>https://support.microsoft.com/help/5143583</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 22H2 - December 2026 Out-of-Band (KB5143583)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-10&lt;/p&gt;&lt;p&gt;Build: 10.0.19045.7943&lt;/p&gt;&lt;p&gt;CVEs addressed: 1&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-105519&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5143583"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5143583#windows-10-22h2/kev</guid>
+      <pubDate>Wed, 09 Dec 2026 23:59:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 10 21H2 - December 2026 Out-of-Band (KB5143583) — CVE-2026-105519</title>
+      <link>https://support.microsoft.com/help/5143583</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 21H2 - December 2026 Out-of-Band (KB5143583)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-10&lt;/p&gt;&lt;p&gt;Build: 10.0.19044.7943&lt;/p&gt;&lt;p&gt;CVEs addressed: 1&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-105519&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5143583"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5143583#windows-10-21h2/kev</guid>
+      <pubDate>Wed, 09 Dec 2026 23:59:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2025 - December 2026 Out-of-Band (KB5143580) — CVE-2026-105519</title>
+      <link>https://support.microsoft.com/help/5143580</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2025 - December 2026 Out-of-Band (KB5143580)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-10&lt;/p&gt;&lt;p&gt;Build: 10.0.26100.34034&lt;/p&gt;&lt;p&gt;CVEs addressed: 1&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-105519&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5143580"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5143580#windows-server-2025/kev</guid>
+      <pubDate>Wed, 09 Dec 2026 23:59:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2022 - December 2026 Out-of-Band (KB5143584) — CVE-2026-105519</title>
+      <link>https://support.microsoft.com/help/5143584</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - December 2026 Out-of-Band (KB5143584)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-10&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.6019&lt;/p&gt;&lt;p&gt;CVEs addressed: 1&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-105519&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5143584"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5143584#windows-server-2022/kev</guid>
+      <pubDate>Wed, 09 Dec 2026 23:59:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2019 - December 2026 Out-of-Band (KB5143582) — CVE-2026-105519</title>
+      <link>https://support.microsoft.com/help/5143582</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2019 - December 2026 Out-of-Band (KB5143582)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-10&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.9625&lt;/p&gt;&lt;p&gt;CVEs addressed: 1&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-105519&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5143582"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5143582#windows-server-2019/kev</guid>
+      <pubDate>Wed, 09 Dec 2026 23:59:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2016 - December 2026 Out-of-Band (KB5143581) — CVE-2026-105519</title>
+      <link>https://support.microsoft.com/help/5143581</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2016 - December 2026 Out-of-Band (KB5143581)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-10&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.9784&lt;/p&gt;&lt;p&gt;CVEs addressed: 1&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-105519&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5143581"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5143581#windows-server-2016/kev</guid>
+      <pubDate>Wed, 09 Dec 2026 23:59:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 11 26H2 - December 2026 Security Update (KB5135566) — CVE-2026-145705</title>
+      <link>https://support.microsoft.com/help/5135566</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 26H2 - December 2026 Security Update (KB5135566)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-08&lt;/p&gt;&lt;p&gt;Build: 10.0.26300.10248&lt;/p&gt;&lt;p&gt;CVEs addressed: 722&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-145705&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5135566"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5135566#windows-11-26h2/kev</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 11 26H1 - December 2026 Security Update (KB5135564) — CVE-2026-145705</title>
+      <link>https://support.microsoft.com/help/5135564</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 26H1 - December 2026 Security Update (KB5135564)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-08&lt;/p&gt;&lt;p&gt;Build: 10.0.28000.3779&lt;/p&gt;&lt;p&gt;CVEs addressed: 721&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-145705&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5135564"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5135564#windows-11-26h1/kev</guid>
+      <pubDate>Mon, 07 Dec 2026 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 11 25H2 - December 2026 Security Update (KB5135566) — CVE-2026-145705</title>
+      <link>https://support.microsoft.com/help/5135566</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 25H2 - December 2026 Security Update (KB5135566)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-08&lt;/p&gt;&lt;p&gt;Build: 10.0.26200.10248&lt;/p&gt;&lt;p&gt;CVEs addressed: 722&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-145705&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5135566"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5135566#windows-11-25h2/kev</guid>
+      <pubDate>Mon, 07 Dec 2026 23:59:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 11 24H2 - December 2026 Security Update (KB5135566) — CVE-2026-145705</title>
+      <link>https://support.microsoft.com/help/5135566</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 24H2 - December 2026 Security Update (KB5135566)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-08&lt;/p&gt;&lt;p&gt;Build: 10.0.26100.10248&lt;/p&gt;&lt;p&gt;CVEs addressed: 722&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-145705&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5135566"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5135566#windows-11-24h2/kev</guid>
+      <pubDate>Mon, 07 Dec 2026 23:59:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 10 1809 - December 2026 Security Update (KB5134640) — CVE-2026-145705</title>
+      <link>https://support.microsoft.com/help/5134640</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 1809 - December 2026 Security Update (KB5134640)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-08&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.9623&lt;/p&gt;&lt;p&gt;CVEs addressed: 619&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-145705&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5134640"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5134640#windows-10-1809/kev</guid>
+      <pubDate>Mon, 07 Dec 2026 23:59:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 10 22H2 - December 2026 Security Update (KB5134642) — CVE-2026-145705</title>
+      <link>https://support.microsoft.com/help/5134642</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 22H2 - December 2026 Security Update (KB5134642)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-08&lt;/p&gt;&lt;p&gt;Build: 10.0.19045.7940&lt;/p&gt;&lt;p&gt;CVEs addressed: 644&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-145705&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5134642"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5134642#windows-10-22h2/kev</guid>
+      <pubDate>Mon, 07 Dec 2026 23:59:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 10 21H2 - December 2026 Security Update (KB5134642) — CVE-2026-145705</title>
+      <link>https://support.microsoft.com/help/5134642</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 21H2 - December 2026 Security Update (KB5134642)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-08&lt;/p&gt;&lt;p&gt;Build: 10.0.19044.7940&lt;/p&gt;&lt;p&gt;CVEs addressed: 644&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-145705&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5134642"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5134642#windows-10-21h2/kev</guid>
+      <pubDate>Mon, 07 Dec 2026 23:59:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2025 - December 2026 Security Update (KB5134635) — CVE-2026-145705</title>
+      <link>https://support.microsoft.com/help/5134635</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2025 - December 2026 Security Update (KB5134635)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-08&lt;/p&gt;&lt;p&gt;Build: 10.0.26100.34029&lt;/p&gt;&lt;p&gt;CVEs addressed: 748&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-145705&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5134635"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5134635#windows-server-2025/kev</guid>
+      <pubDate>Mon, 07 Dec 2026 23:59:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2022 - December 2026 Security Update (KB5133464) — CVE-2026-145705</title>
+      <link>https://support.microsoft.com/help/5133464</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - December 2026 Security Update (KB5133464)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-08&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.6016&lt;/p&gt;&lt;p&gt;CVEs addressed: 690&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-145705&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5133464"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5133464#windows-server-2022/kev</guid>
+      <pubDate>Mon, 07 Dec 2026 23:59:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2019 - December 2026 Security Update (KB5134640) — CVE-2026-145705</title>
+      <link>https://support.microsoft.com/help/5134640</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2019 - December 2026 Security Update (KB5134640)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-08&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.9623&lt;/p&gt;&lt;p&gt;CVEs addressed: 653&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-145705&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5134640"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5134640#windows-server-2019/kev</guid>
+      <pubDate>Mon, 07 Dec 2026 23:59:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 11 26H2 - November 2026 Security Update (KB5132061) — CVE-2026-111497</title>
+      <link>https://support.microsoft.com/help/5132061</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 26H2 - November 2026 Security Update (KB5132061)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-11-10&lt;/p&gt;&lt;p&gt;Build: 10.0.26300.9974&lt;/p&gt;&lt;p&gt;CVEs addressed: 604&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-111497&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5132061"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5132061#windows-11-26h2/kev</guid>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 11 26H1 - November 2026 Security Update (KB5132059) — CVE-2026-111497</title>
+      <link>https://support.microsoft.com/help/5132059</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 26H1 - November 2026 Security Update (KB5132059)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-11-10&lt;/p&gt;&lt;p&gt;Build: 10.0.28000.3501&lt;/p&gt;&lt;p&gt;CVEs addressed: 607&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-111497&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5132059"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5132059#windows-11-26h1/kev</guid>
+      <pubDate>Mon, 09 Nov 2026 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 11 25H2 - November 2026 Security Update (KB5132061) — CVE-2026-111497</title>
+      <link>https://support.microsoft.com/help/5132061</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 25H2 - November 2026 Security Update (KB5132061)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-11-10&lt;/p&gt;&lt;p&gt;Build: 10.0.26200.9974&lt;/p&gt;&lt;p&gt;CVEs addressed: 604&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-111497&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5132061"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5132061#windows-11-25h2/kev</guid>
+      <pubDate>Mon, 09 Nov 2026 23:59:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 11 24H2 - November 2026 Security Update (KB5132061) — CVE-2026-111497</title>
+      <link>https://support.microsoft.com/help/5132061</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 24H2 - November 2026 Security Update (KB5132061)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-11-10&lt;/p&gt;&lt;p&gt;Build: 10.0.26100.9974&lt;/p&gt;&lt;p&gt;CVEs addressed: 604&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-111497&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5132061"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5132061#windows-11-24h2/kev</guid>
+      <pubDate>Mon, 09 Nov 2026 23:59:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 11 23H2 - November 2026 Security Update (KB5131087) — CVE-2026-111497</title>
+      <link>https://support.microsoft.com/help/5131087</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 23H2 - November 2026 Security Update (KB5131087)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-11-10&lt;/p&gt;&lt;p&gt;Build: 10.0.22631.7711&lt;/p&gt;&lt;p&gt;CVEs addressed: 584&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-111497&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5131087"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5131087#windows-11-23h2/kev</guid>
+      <pubDate>Mon, 09 Nov 2026 23:59:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 10 1809 - November 2026 Security Update (KB5131085) — CVE-2026-111497</title>
+      <link>https://support.microsoft.com/help/5131085</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 1809 - November 2026 Security Update (KB5131085)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-11-10&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.9487&lt;/p&gt;&lt;p&gt;CVEs addressed: 531&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-111497&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5131085"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5131085#windows-10-1809/kev</guid>
+      <pubDate>Mon, 09 Nov 2026 23:59:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 10 22H2 - November 2026 Security Update (KB5131096) — CVE-2026-111497</title>
+      <link>https://support.microsoft.com/help/5131096</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 22H2 - November 2026 Security Update (KB5131096)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-11-10&lt;/p&gt;&lt;p&gt;Build: 10.0.19045.7846&lt;/p&gt;&lt;p&gt;CVEs addressed: 555&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-111497&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5131096"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5131096#windows-10-22h2/kev</guid>
+      <pubDate>Mon, 09 Nov 2026 23:59:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 10 21H2 - November 2026 Security Update (KB5131096) — CVE-2026-111497</title>
+      <link>https://support.microsoft.com/help/5131096</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 21H2 - November 2026 Security Update (KB5131096)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-11-10&lt;/p&gt;&lt;p&gt;Build: 10.0.19044.7846&lt;/p&gt;&lt;p&gt;CVEs addressed: 555&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-111497&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5131096"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5131096#windows-10-21h2/kev</guid>
+      <pubDate>Mon, 09 Nov 2026 23:59:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2025 - November 2026 Security Update (KB5131080) — CVE-2026-111497</title>
+      <link>https://support.microsoft.com/help/5131080</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2025 - November 2026 Security Update (KB5131080)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-11-10&lt;/p&gt;&lt;p&gt;Build: 10.0.26100.33822&lt;/p&gt;&lt;p&gt;CVEs addressed: 637&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-111497&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5131080"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5131080#windows-server-2025/kev</guid>
+      <pubDate>Mon, 09 Nov 2026 23:59:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2022 - November 2026 Security Update (KB5131090) — CVE-2026-111497</title>
+      <link>https://support.microsoft.com/help/5131090</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - November 2026 Security Update (KB5131090)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-11-10&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.5870&lt;/p&gt;&lt;p&gt;CVEs addressed: 601&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-111497&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5131090"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5131090#windows-server-2022/kev</guid>
+      <pubDate>Mon, 09 Nov 2026 23:59:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2019 - November 2026 Security Update (KB5131085) — CVE-2026-111497</title>
+      <link>https://support.microsoft.com/help/5131085</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2019 - November 2026 Security Update (KB5131085)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-11-10&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.9487&lt;/p&gt;&lt;p&gt;CVEs addressed: 569&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-111497&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5131085"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5131085#windows-server-2019/kev</guid>
+      <pubDate>Mon, 09 Nov 2026 23:59:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 11 26H2 - October 2026 Security Update (KB5127648) — CVE-2026-96951</title>
+      <link>https://support.microsoft.com/help/5127648</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 26H2 - October 2026 Security Update (KB5127648)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-10-13&lt;/p&gt;&lt;p&gt;Build: 10.0.26300.9711&lt;/p&gt;&lt;p&gt;CVEs addressed: 1070&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-96951&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5127648"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5127648#windows-11-26h2/kev</guid>
+      <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 11 26H1 - October 2026 Security Update (KB5127646) — CVE-2026-96951</title>
+      <link>https://support.microsoft.com/help/5127646</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 26H1 - October 2026 Security Update (KB5127646)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-10-13&lt;/p&gt;&lt;p&gt;Build: 10.0.28000.3231&lt;/p&gt;&lt;p&gt;CVEs addressed: 1058&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-96951&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5127646"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5127646#windows-11-26h1/kev</guid>
+      <pubDate>Mon, 12 Oct 2026 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 11 25H2 - October 2026 Security Update (KB5127648) — CVE-2026-96951</title>
+      <link>https://support.microsoft.com/help/5127648</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 25H2 - October 2026 Security Update (KB5127648)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-10-13&lt;/p&gt;&lt;p&gt;Build: 10.0.26200.9711&lt;/p&gt;&lt;p&gt;CVEs addressed: 1070&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-96951&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5127648"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5127648#windows-11-25h2/kev</guid>
+      <pubDate>Mon, 12 Oct 2026 23:59:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 11 24H2 - October 2026 Security Update (KB5127648) — CVE-2026-96951</title>
+      <link>https://support.microsoft.com/help/5127648</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 24H2 - October 2026 Security Update (KB5127648)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-10-13&lt;/p&gt;&lt;p&gt;Build: 10.0.26100.9711&lt;/p&gt;&lt;p&gt;CVEs addressed: 1070&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-96951&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5127648"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5127648#windows-11-24h2/kev</guid>
+      <pubDate>Mon, 12 Oct 2026 23:59:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 11 23H2 - October 2026 Security Update (KB5126653) — CVE-2026-96951</title>
+      <link>https://support.microsoft.com/help/5126653</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 23H2 - October 2026 Security Update (KB5126653)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-10-13&lt;/p&gt;&lt;p&gt;Build: 10.0.22631.7652&lt;/p&gt;&lt;p&gt;CVEs addressed: 1022&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-96951&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5126653"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5126653#windows-11-23h2/kev</guid>
+      <pubDate>Mon, 12 Oct 2026 23:59:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 10 1809 - October 2026 Security Update (KB5126651) — CVE-2026-96951</title>
+      <link>https://support.microsoft.com/help/5126651</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 1809 - October 2026 Security Update (KB5126651)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-10-13&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.9376&lt;/p&gt;&lt;p&gt;CVEs addressed: 947&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-96951&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5126651"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5126651#windows-10-1809/kev</guid>
+      <pubDate>Mon, 12 Oct 2026 23:59:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 10 1607 - October 2026 Security Update (KB5126868) — CVE-2026-96951</title>
+      <link>https://support.microsoft.com/help/5126868</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 1607 - October 2026 Security Update (KB5126868)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-10-13&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.9612&lt;/p&gt;&lt;p&gt;CVEs addressed: 749&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-96951&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5126868"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5126868#windows-10-1607/kev</guid>
+      <pubDate>Mon, 12 Oct 2026 23:59:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 10 22H2 - October 2026 Security Update (KB5126657) — CVE-2026-96951</title>
+      <link>https://support.microsoft.com/help/5126657</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 22H2 - October 2026 Security Update (KB5126657)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-10-13&lt;/p&gt;&lt;p&gt;Build: 10.0.19045.7807&lt;/p&gt;&lt;p&gt;CVEs addressed: 955&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-96951&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5126657"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5126657#windows-10-22h2/kev</guid>
+      <pubDate>Mon, 12 Oct 2026 23:59:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 10 21H2 - October 2026 Security Update (KB5126657) — CVE-2026-96951</title>
+      <link>https://support.microsoft.com/help/5126657</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 21H2 - October 2026 Security Update (KB5126657)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-10-13&lt;/p&gt;&lt;p&gt;Build: 10.0.19044.7807&lt;/p&gt;&lt;p&gt;CVEs addressed: 955&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-96951&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5126657"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5126657#windows-10-21h2/kev</guid>
+      <pubDate>Mon, 12 Oct 2026 23:59:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2025 - October 2026 Security Update (KB5126646) — CVE-2026-96951</title>
+      <link>https://support.microsoft.com/help/5126646</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2025 - October 2026 Security Update (KB5126646)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-10-13&lt;/p&gt;&lt;p&gt;Build: 10.0.26100.33650&lt;/p&gt;&lt;p&gt;CVEs addressed: 1098&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-96951&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5126646"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5126646#windows-server-2025/kev</guid>
+      <pubDate>Mon, 12 Oct 2026 23:59:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2022 - October 2026 Security Update (KB5126655) — CVE-2026-96951</title>
+      <link>https://support.microsoft.com/help/5126655</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - October 2026 Security Update (KB5126655)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-10-13&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.5761&lt;/p&gt;&lt;p&gt;CVEs addressed: 1034&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-96951&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5126655"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5126655#windows-server-2022/kev</guid>
+      <pubDate>Mon, 12 Oct 2026 23:59:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2019 - October 2026 Security Update (KB5126651) — CVE-2026-96951</title>
+      <link>https://support.microsoft.com/help/5126651</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2019 - October 2026 Security Update (KB5126651)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-10-13&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.9376&lt;/p&gt;&lt;p&gt;CVEs addressed: 970&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-96951&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5126651"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5126651#windows-server-2019/kev</guid>
+      <pubDate>Mon, 12 Oct 2026 23:59:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2016 - October 2026 Security Update (KB5126868) — CVE-2026-96951</title>
+      <link>https://support.microsoft.com/help/5126868</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2016 - October 2026 Security Update (KB5126868)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-10-13&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.9612&lt;/p&gt;&lt;p&gt;CVEs addressed: 767&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-96951&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5126868"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5126868#windows-server-2016/kev</guid>
+      <pubDate>Mon, 12 Oct 2026 23:59:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 11 26H1 - September 2026 Security Update (KB5124012) — CVE-2026-81963</title>
+      <link>https://support.microsoft.com/help/5124012</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 26H1 - September 2026 Security Update (KB5124012)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-09-08&lt;/p&gt;&lt;p&gt;Build: 10.0.28000.2954&lt;/p&gt;&lt;p&gt;CVEs addressed: 655&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-81963&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5124012"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5124012#windows-11-26h1/kev</guid>
+      <pubDate>Tue, 08 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 11 25H2 - September 2026 Security Update (KB5124008) — CVE-2026-81963</title>
+      <link>https://support.microsoft.com/help/5124008</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 25H2 - September 2026 Security Update (KB5124008)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-09-08&lt;/p&gt;&lt;p&gt;Build: 10.0.26200.9445&lt;/p&gt;&lt;p&gt;CVEs addressed: 656&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-81963&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5124008"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5124008#windows-11-25h2/kev</guid>
+      <pubDate>Mon, 07 Sep 2026 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 11 24H2 - September 2026 Security Update (KB5124008) — CVE-2026-81963</title>
+      <link>https://support.microsoft.com/help/5124008</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 24H2 - September 2026 Security Update (KB5124008)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-09-08&lt;/p&gt;&lt;p&gt;Build: 10.0.26100.9445&lt;/p&gt;&lt;p&gt;CVEs addressed: 657&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-81963&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5124008"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5124008#windows-11-24h2/kev</guid>
+      <pubDate>Mon, 07 Sep 2026 23:59:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 11 23H2 - September 2026 Security Update (KB5122880) — CVE-2026-81963</title>
+      <link>https://support.microsoft.com/help/5122880</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 23H2 - September 2026 Security Update (KB5122880)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-09-08&lt;/p&gt;&lt;p&gt;Build: 10.0.22631.7582&lt;/p&gt;&lt;p&gt;CVEs addressed: 629&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-81963&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5122880"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5122880#windows-11-23h2/kev</guid>
+      <pubDate>Mon, 07 Sep 2026 23:59:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 10 1809 - September 2026 Security Update (KB5122876) — CVE-2026-85880</title>
+      <link>https://support.microsoft.com/help/5122876</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 1809 - September 2026 Security Update (KB5122876)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-09-08&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.9245&lt;/p&gt;&lt;p&gt;CVEs addressed: 637&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-85880&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5122876"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5122876#windows-10-1809/kev</guid>
+      <pubDate>Mon, 07 Sep 2026 23:59:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 10 1607 - September 2026 Security Update (KB5123099) — CVE-2026-85880</title>
+      <link>https://support.microsoft.com/help/5123099</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 1607 - September 2026 Security Update (KB5123099)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-09-08&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.9512&lt;/p&gt;&lt;p&gt;CVEs addressed: 574&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-85880&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5123099"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5123099#windows-10-1607/kev</guid>
+      <pubDate>Mon, 07 Sep 2026 23:59:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 10 22H2 - September 2026 Security Update (KB5122878) — CVE-2026-85880</title>
+      <link>https://support.microsoft.com/help/5122878</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 22H2 - September 2026 Security Update (KB5122878)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-09-08&lt;/p&gt;&lt;p&gt;Build: 10.0.19045.7725&lt;/p&gt;&lt;p&gt;CVEs addressed: 593&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-85880&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5122878"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5122878#windows-10-22h2/kev</guid>
+      <pubDate>Mon, 07 Sep 2026 23:59:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 10 21H2 - September 2026 Security Update (KB5122878) — CVE-2026-85880</title>
+      <link>https://support.microsoft.com/help/5122878</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 21H2 - September 2026 Security Update (KB5122878)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-09-08&lt;/p&gt;&lt;p&gt;Build: 10.0.19044.7725&lt;/p&gt;&lt;p&gt;CVEs addressed: 593&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-85880&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5122878"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5122878#windows-10-21h2/kev</guid>
+      <pubDate>Mon, 07 Sep 2026 23:59:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2025 - September 2026 Security Update (KB5122871) — CVE-2026-81963</title>
+      <link>https://support.microsoft.com/help/5122871</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2025 - September 2026 Security Update (KB5122871)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-09-08&lt;/p&gt;&lt;p&gt;Build: 10.0.26100.33438&lt;/p&gt;&lt;p&gt;CVEs addressed: 705&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-81963&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5122871"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5122871#windows-server-2025/kev</guid>
+      <pubDate>Mon, 07 Sep 2026 23:59:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2022 - September 2026 Security Update (KB5122882) — CVE-2026-85880</title>
+      <link>https://support.microsoft.com/help/5122882</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - September 2026 Security Update (KB5122882)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-09-08&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.5622&lt;/p&gt;&lt;p&gt;CVEs addressed: 666&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-85880&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5122882"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5122882#windows-server-2022/kev</guid>
+      <pubDate>Mon, 07 Sep 2026 23:59:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2019 - September 2026 Security Update (KB5122876) — CVE-2026-85880</title>
+      <link>https://support.microsoft.com/help/5122876</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2019 - September 2026 Security Update (KB5122876)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-09-08&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.9245&lt;/p&gt;&lt;p&gt;CVEs addressed: 641&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-85880&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5122876"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5122876#windows-server-2019/kev</guid>
+      <pubDate>Mon, 07 Sep 2026 23:59:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2016 - September 2026 Security Update (KB5123099) — CVE-2026-85880</title>
+      <link>https://support.microsoft.com/help/5123099</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2016 - September 2026 Security Update (KB5123099)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-09-08&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.9512&lt;/p&gt;&lt;p&gt;CVEs addressed: 578&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-85880&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5123099"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5123099#windows-server-2016/kev</guid>
+      <pubDate>Mon, 07 Sep 2026 23:59:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2012 - September 2026 Security Update (KB5123065) — CVE-2026-85880</title>
+      <link>https://support.microsoft.com/help/5123065</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2012 - September 2026 Security Update (KB5123065)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-09-08&lt;/p&gt;&lt;p&gt;Build: 6.2.9200.26349&lt;/p&gt;&lt;p&gt;CVEs addressed: 400&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-85880&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5123065"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5123065#windows-server-2012/kev</guid>
+      <pubDate>Mon, 07 Sep 2026 23:59:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 11 26H1 - August 2026 Security Update (KB5121000) — CVE-2026-68820</title>
+      <link>https://support.microsoft.com/help/5121000</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 26H1 - August 2026 Security Update (KB5121000)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-08-11&lt;/p&gt;&lt;p&gt;Build: 10.0.28000.2704&lt;/p&gt;&lt;p&gt;CVEs addressed: 196&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-68820&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5121000"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5121000#windows-11-26h1/kev</guid>
+      <pubDate>Tue, 11 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 11 25H2 - August 2026 Security Update (KB5121003) — CVE-2026-68820</title>
+      <link>https://support.microsoft.com/help/5121003</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 25H2 - August 2026 Security Update (KB5121003)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-08-11&lt;/p&gt;&lt;p&gt;Build: 10.0.26200.9168&lt;/p&gt;&lt;p&gt;CVEs addressed: 195&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-68820&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5121003"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5121003#windows-11-25h2/kev</guid>
+      <pubDate>Mon, 10 Aug 2026 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 11 24H2 - August 2026 Security Update (KB5121003) — CVE-2026-68820</title>
+      <link>https://support.microsoft.com/help/5121003</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 24H2 - August 2026 Security Update (KB5121003)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-08-11&lt;/p&gt;&lt;p&gt;Build: 10.0.26100.9168&lt;/p&gt;&lt;p&gt;CVEs addressed: 195&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-68820&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5121003"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5121003#windows-11-24h2/kev</guid>
+      <pubDate>Mon, 10 Aug 2026 23:59:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 11 23H2 - August 2026 Security Update (KB5120240) — CVE-2026-68820</title>
+      <link>https://support.microsoft.com/help/5120240</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 23H2 - August 2026 Security Update (KB5120240)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-08-11&lt;/p&gt;&lt;p&gt;Build: 10.0.22631.7517&lt;/p&gt;&lt;p&gt;CVEs addressed: 170&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-68820&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5120240"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5120240#windows-11-23h2/kev</guid>
+      <pubDate>Mon, 10 Aug 2026 23:59:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 10 1809 - August 2026 Security Update (KB5120238) — CVE-2026-68820</title>
+      <link>https://support.microsoft.com/help/5120238</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 1809 - August 2026 Security Update (KB5120238)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-08-11&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.9121&lt;/p&gt;&lt;p&gt;CVEs addressed: 162&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-68820&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5120238"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5120238#windows-10-1809/kev</guid>
+      <pubDate>Mon, 10 Aug 2026 23:59:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 10 1607 - August 2026 Security Update (KB5120418) — CVE-2026-68820</title>
+      <link>https://support.microsoft.com/help/5120418</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 1607 - August 2026 Security Update (KB5120418)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-08-11&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.9418&lt;/p&gt;&lt;p&gt;CVEs addressed: 147&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-68820&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5120418"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5120418#windows-10-1607/kev</guid>
+      <pubDate>Mon, 10 Aug 2026 23:59:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 10 22H2 - August 2026 Security Update (KB5120249) — CVE-2026-68820</title>
+      <link>https://support.microsoft.com/help/5120249</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 22H2 - August 2026 Security Update (KB5120249)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-08-11&lt;/p&gt;&lt;p&gt;Build: 10.0.19045.7663&lt;/p&gt;&lt;p&gt;CVEs addressed: 160&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-68820&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5120249"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5120249#windows-10-22h2/kev</guid>
+      <pubDate>Mon, 10 Aug 2026 23:59:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 10 21H2 - August 2026 Security Update (KB5120249) — CVE-2026-68820</title>
+      <link>https://support.microsoft.com/help/5120249</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 21H2 - August 2026 Security Update (KB5120249)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-08-11&lt;/p&gt;&lt;p&gt;Build: 10.0.19044.7663&lt;/p&gt;&lt;p&gt;CVEs addressed: 159&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-68820&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5120249"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5120249#windows-10-21h2/kev</guid>
+      <pubDate>Mon, 10 Aug 2026 23:59:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2025 - August 2026 Security Update (KB5120233) — CVE-2026-68820</title>
+      <link>https://support.microsoft.com/help/5120233</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2025 - August 2026 Security Update (KB5120233)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-08-11&lt;/p&gt;&lt;p&gt;Build: 10.0.26100.33296&lt;/p&gt;&lt;p&gt;CVEs addressed: 216&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-68820&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5120233"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5120233#windows-server-2025/kev</guid>
+      <pubDate>Mon, 10 Aug 2026 23:59:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2022 - August 2026 Security Update (KB5120242) — CVE-2026-68820</title>
+      <link>https://support.microsoft.com/help/5120242</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - August 2026 Security Update (KB5120242)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-08-11&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.5499&lt;/p&gt;&lt;p&gt;CVEs addressed: 195&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-68820&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5120242"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5120242#windows-server-2022/kev</guid>
+      <pubDate>Mon, 10 Aug 2026 23:59:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2019 - August 2026 Security Update (KB5120238) — CVE-2026-68820</title>
+      <link>https://support.microsoft.com/help/5120238</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2019 - August 2026 Security Update (KB5120238)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-08-11&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.9121&lt;/p&gt;&lt;p&gt;CVEs addressed: 183&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-68820&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5120238"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5120238#windows-server-2019/kev</guid>
+      <pubDate>Mon, 10 Aug 2026 23:59:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2016 - August 2026 Security Update (KB5120418) — CVE-2026-68820</title>
+      <link>https://support.microsoft.com/help/5120418</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2016 - August 2026 Security Update (KB5120418)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-08-11&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.9418&lt;/p&gt;&lt;p&gt;CVEs addressed: 165&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-68820&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5120418"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5120418#windows-server-2016/kev</guid>
+      <pubDate>Mon, 10 Aug 2026 23:59:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2012 - August 2026 Security Update (KB5120386) — CVE-2026-68820</title>
+      <link>https://support.microsoft.com/help/5120386</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2012 - August 2026 Security Update (KB5120386)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-08-11&lt;/p&gt;&lt;p&gt;Build: 6.2.9200.26280&lt;/p&gt;&lt;p&gt;CVEs addressed: 139&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-68820&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5120386"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5120386#windows-server-2012/kev</guid>
+      <pubDate>Mon, 10 Aug 2026 23:59:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 11 26H1 - July 2026 Security Update (KB5101649) — CVE-2026-32202</title>
+      <link>https://support.microsoft.com/help/5101649</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 26H1 - July 2026 Security Update (KB5101649)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-07-14&lt;/p&gt;&lt;p&gt;Build: 10.0.28000.2525&lt;/p&gt;&lt;p&gt;CVEs addressed: 384&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-32202&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5101649"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5101649#windows-11-26h1/kev</guid>
+      <pubDate>Tue, 14 Jul 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 11 25H2 - July 2026 Security Update (KB5101650) — CVE-2026-32202</title>
+      <link>https://support.microsoft.com/help/5101650</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 25H2 - July 2026 Security Update (KB5101650)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-07-14&lt;/p&gt;&lt;p&gt;Build: 10.0.26200.8875&lt;/p&gt;&lt;p&gt;CVEs addressed: 381&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-32202&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5101650"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5101650#windows-11-25h2/kev</guid>
+      <pubDate>Mon, 13 Jul 2026 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 11 24H2 - July 2026 Security Update (KB5101650) — CVE-2026-32202</title>
+      <link>https://support.microsoft.com/help/5101650</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 24H2 - July 2026 Security Update (KB5101650)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-07-14&lt;/p&gt;&lt;p&gt;Build: 10.0.26100.8875&lt;/p&gt;&lt;p&gt;CVEs addressed: 381&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-32202&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5101650"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5101650#windows-11-24h2/kev</guid>
+      <pubDate>Mon, 13 Jul 2026 23:59:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 11 23H2 - July 2026 Security Update (KB5099414) — CVE-2026-32202</title>
+      <link>https://support.microsoft.com/help/5099414</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 23H2 - July 2026 Security Update (KB5099414)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-07-14&lt;/p&gt;&lt;p&gt;Build: 10.0.22631.7376&lt;/p&gt;&lt;p&gt;CVEs addressed: 20&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-32202&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5099414"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5099414#windows-11-23h2/kev</guid>
+      <pubDate>Mon, 13 Jul 2026 23:59:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 10 1809 - July 2026 Security Update (KB5099538) — CVE-2026-32202, CVE-2026-56155</title>
+      <link>https://support.microsoft.com/help/5099538</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 1809 - July 2026 Security Update (KB5099538)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-07-14&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.9020&lt;/p&gt;&lt;p&gt;CVEs addressed: 313&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (2):&lt;/strong&gt; CVE-2026-32202, CVE-2026-56155&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5099538"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5099538#windows-10-1809/kev</guid>
+      <pubDate>Mon, 13 Jul 2026 23:59:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 10 1607 - July 2026 Security Update (KB5099535) — CVE-2026-32202, CVE-2026-56155</title>
+      <link>https://support.microsoft.com/help/5099535</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 1607 - July 2026 Security Update (KB5099535)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-07-14&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.9339&lt;/p&gt;&lt;p&gt;CVEs addressed: 250&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (2):&lt;/strong&gt; CVE-2026-32202, CVE-2026-56155&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5099535"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5099535#windows-10-1607/kev</guid>
+      <pubDate>Mon, 13 Jul 2026 23:59:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 10 22H2 - July 2026 Security Update (KB5099539) — CVE-2026-32202</title>
+      <link>https://support.microsoft.com/help/5099539</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 22H2 - July 2026 Security Update (KB5099539)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-07-14&lt;/p&gt;&lt;p&gt;Build: 10.0.19045.7548&lt;/p&gt;&lt;p&gt;CVEs addressed: 315&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-32202&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5099539"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5099539#windows-10-22h2/kev</guid>
+      <pubDate>Mon, 13 Jul 2026 23:59:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 10 21H2 - July 2026 Security Update (KB5099539) — CVE-2026-32202</title>
+      <link>https://support.microsoft.com/help/5099539</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 21H2 - July 2026 Security Update (KB5099539)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-07-14&lt;/p&gt;&lt;p&gt;Build: 10.0.19044.7548&lt;/p&gt;&lt;p&gt;CVEs addressed: 315&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-32202&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5099539"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5099539#windows-10-21h2/kev</guid>
+      <pubDate>Mon, 13 Jul 2026 23:59:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2025 - July 2026 Security Update (KB5099536) — CVE-2026-32202, CVE-2026-56155</title>
+      <link>https://support.microsoft.com/help/5099536</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2025 - July 2026 Security Update (KB5099536)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-07-14&lt;/p&gt;&lt;p&gt;Build: 10.0.26100.33158&lt;/p&gt;&lt;p&gt;CVEs addressed: 390&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (2):&lt;/strong&gt; CVE-2026-32202, CVE-2026-56155&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5099536"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5099536#windows-server-2025/kev</guid>
+      <pubDate>Mon, 13 Jul 2026 23:59:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2022 - July 2026 Security Update (KB5099540) — CVE-2026-32202, CVE-2026-56155</title>
+      <link>https://support.microsoft.com/help/5099540</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - July 2026 Security Update (KB5099540)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-07-14&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.5386&lt;/p&gt;&lt;p&gt;CVEs addressed: 327&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (2):&lt;/strong&gt; CVE-2026-32202, CVE-2026-56155&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5099540"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5099540#windows-server-2022/kev</guid>
+      <pubDate>Mon, 13 Jul 2026 23:59:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2019 - July 2026 Security Update (KB5099538) — CVE-2026-32202, CVE-2026-56155</title>
+      <link>https://support.microsoft.com/help/5099538</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2019 - July 2026 Security Update (KB5099538)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-07-14&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.9020&lt;/p&gt;&lt;p&gt;CVEs addressed: 313&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (2):&lt;/strong&gt; CVE-2026-32202, CVE-2026-56155&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5099538"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5099538#windows-server-2019/kev</guid>
+      <pubDate>Mon, 13 Jul 2026 23:59:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2016 - July 2026 Security Update (KB5099535) — CVE-2026-32202, CVE-2026-56155</title>
+      <link>https://support.microsoft.com/help/5099535</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2016 - July 2026 Security Update (KB5099535)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-07-14&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.9339&lt;/p&gt;&lt;p&gt;CVEs addressed: 250&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (2):&lt;/strong&gt; CVE-2026-32202, CVE-2026-56155&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5099535"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5099535#windows-server-2016/kev</guid>
+      <pubDate>Mon, 13 Jul 2026 23:59:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2012 - July 2026 Security Update (KB5099445) — CVE-2026-32202, CVE-2026-56155</title>
+      <link>https://support.microsoft.com/help/5099445</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2012 - July 2026 Security Update (KB5099445)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-07-14&lt;/p&gt;&lt;p&gt;Build: 6.2.9200.26226&lt;/p&gt;&lt;p&gt;CVEs addressed: 175&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (2):&lt;/strong&gt; CVE-2026-32202, CVE-2026-56155&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5099445"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5099445#windows-server-2012/kev</guid>
+      <pubDate>Mon, 13 Jul 2026 23:59:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 11 26H1 - April 2026 Security Update (KB5083768) — CVE-2026-33824</title>
+      <link>https://support.microsoft.com/help/5083768</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 26H1 - April 2026 Security Update (KB5083768)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-04-14&lt;/p&gt;&lt;p&gt;Build: 10.0.28000.1836&lt;/p&gt;&lt;p&gt;CVEs addressed: 117&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-33824&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5083768"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5083768#windows-11-26h1/kev</guid>
+      <pubDate>Tue, 14 Apr 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 11 25H2 - April 2026 Security Update (KB5083769) — CVE-2026-33824</title>
+      <link>https://support.microsoft.com/help/5083769</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 25H2 - April 2026 Security Update (KB5083769)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-04-14&lt;/p&gt;&lt;p&gt;Build: 10.0.26200.8246&lt;/p&gt;&lt;p&gt;CVEs addressed: 119&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-33824&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5083769"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5083769#windows-11-25h2/kev</guid>
+      <pubDate>Mon, 13 Apr 2026 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 11 24H2 - April 2026 Security Update (KB5083769) — CVE-2026-33824</title>
+      <link>https://support.microsoft.com/help/5083769</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 24H2 - April 2026 Security Update (KB5083769)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-04-14&lt;/p&gt;&lt;p&gt;Build: 10.0.26100.8246&lt;/p&gt;&lt;p&gt;CVEs addressed: 119&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-33824&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5083769"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5083769#windows-11-24h2/kev</guid>
+      <pubDate>Mon, 13 Apr 2026 23:59:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 11 23H2 - April 2026 Security Update (KB5082052) — CVE-2026-33824</title>
+      <link>https://support.microsoft.com/help/5082052</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 23H2 - April 2026 Security Update (KB5082052)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-04-14&lt;/p&gt;&lt;p&gt;Build: 10.0.22631.6936&lt;/p&gt;&lt;p&gt;CVEs addressed: 113&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-33824&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5082052"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5082052#windows-11-23h2/kev</guid>
+      <pubDate>Mon, 13 Apr 2026 23:59:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 10 1809 - April 2026 Security Update (KB5082123) — CVE-2026-33824</title>
+      <link>https://support.microsoft.com/help/5082123</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 1809 - April 2026 Security Update (KB5082123)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-04-14&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.8644&lt;/p&gt;&lt;p&gt;CVEs addressed: 98&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-33824&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5082123"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5082123#windows-10-1809/kev</guid>
+      <pubDate>Mon, 13 Apr 2026 23:59:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 10 1607 - April 2026 Security Update (KB5082198) — CVE-2026-33824</title>
+      <link>https://support.microsoft.com/help/5082198</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 1607 - April 2026 Security Update (KB5082198)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-04-14&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.9060&lt;/p&gt;&lt;p&gt;CVEs addressed: 78&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-33824&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5082198"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5082198#windows-10-1607/kev</guid>
+      <pubDate>Mon, 13 Apr 2026 23:59:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 10 22H2 - April 2026 Security Update (KB5082200) — CVE-2026-33824</title>
+      <link>https://support.microsoft.com/help/5082200</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 22H2 - April 2026 Security Update (KB5082200)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-04-14&lt;/p&gt;&lt;p&gt;Build: 10.0.19045.7184&lt;/p&gt;&lt;p&gt;CVEs addressed: 105&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-33824&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5082200"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5082200#windows-10-22h2/kev</guid>
+      <pubDate>Mon, 13 Apr 2026 23:59:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 10 21H2 - April 2026 Security Update (KB5082200) — CVE-2026-33824</title>
+      <link>https://support.microsoft.com/help/5082200</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 21H2 - April 2026 Security Update (KB5082200)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-04-14&lt;/p&gt;&lt;p&gt;Build: 10.0.19044.7184&lt;/p&gt;&lt;p&gt;CVEs addressed: 105&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-33824&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5082200"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5082200#windows-10-21h2/kev</guid>
+      <pubDate>Mon, 13 Apr 2026 23:59:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2025 - April 2026 Security Update (KB5082063) — CVE-2026-33824</title>
+      <link>https://support.microsoft.com/help/5082063</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2025 - April 2026 Security Update (KB5082063)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-04-14&lt;/p&gt;&lt;p&gt;Build: 10.0.26100.32690&lt;/p&gt;&lt;p&gt;CVEs addressed: 122&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-33824&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5082063"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5082063#windows-server-2025/kev</guid>
+      <pubDate>Mon, 13 Apr 2026 23:59:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2022 - April 2026 Security Update (KB5082142) — CVE-2026-33824</title>
+      <link>https://support.microsoft.com/help/5082142</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - April 2026 Security Update (KB5082142)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-04-14&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.5020&lt;/p&gt;&lt;p&gt;CVEs addressed: 114&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-33824&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5082142"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5082142#windows-server-2022/kev</guid>
+      <pubDate>Mon, 13 Apr 2026 23:59:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2019 - April 2026 Security Update (KB5082123) — CVE-2026-33824</title>
+      <link>https://support.microsoft.com/help/5082123</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2019 - April 2026 Security Update (KB5082123)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-04-14&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.8644&lt;/p&gt;&lt;p&gt;CVEs addressed: 104&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-33824&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5082123"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5082123#windows-server-2019/kev</guid>
+      <pubDate>Mon, 13 Apr 2026 23:59:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2016 - April 2026 Security Update (KB5082198) — CVE-2026-33824</title>
+      <link>https://support.microsoft.com/help/5082198</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2016 - April 2026 Security Update (KB5082198)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-04-14&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.9060&lt;/p&gt;&lt;p&gt;CVEs addressed: 85&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-33824&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5082198"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5082198#windows-server-2016/kev</guid>
+      <pubDate>Mon, 13 Apr 2026 23:59:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 11 26H1 - February 2026 Security Update (KB5077179) — CVE-2026-21510, CVE-2026-21513, CVE-2026-21519, CVE-2026-21525, CVE-2026-21533</title>
+      <link>https://support.microsoft.com/help/5077179</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 26H1 - February 2026 Security Update (KB5077179)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-02-10&lt;/p&gt;&lt;p&gt;Build: 10.0.28000.1575&lt;/p&gt;&lt;p&gt;CVEs addressed: 25&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (5):&lt;/strong&gt; CVE-2026-21510, CVE-2026-21513, CVE-2026-21519, CVE-2026-21525, CVE-2026-21533&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5077179"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5077179#windows-11-26h1/kev</guid>
+      <pubDate>Tue, 10 Feb 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 11 25H2 - February 2026 Security Update (KB5077181) — CVE-2026-21510, CVE-2026-21513, CVE-2026-21519, CVE-2026-21525, CVE-2026-21533</title>
+      <link>https://support.microsoft.com/help/5077181</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 25H2 - February 2026 Security Update (KB5077181)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-02-10&lt;/p&gt;&lt;p&gt;Build: 10.0.26200.7840&lt;/p&gt;&lt;p&gt;CVEs addressed: 26&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (5):&lt;/strong&gt; CVE-2026-21510, CVE-2026-21513, CVE-2026-21519, CVE-2026-21525, CVE-2026-21533&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5077181"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5077181#windows-11-25h2/kev</guid>
+      <pubDate>Mon, 09 Feb 2026 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 11 24H2 - February 2026 Security Update (KB5077181) — CVE-2026-21510, CVE-2026-21513, CVE-2026-21519, CVE-2026-21525, CVE-2026-21533</title>
+      <link>https://support.microsoft.com/help/5077181</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 24H2 - February 2026 Security Update (KB5077181)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-02-10&lt;/p&gt;&lt;p&gt;Build: 10.0.26100.7840&lt;/p&gt;&lt;p&gt;CVEs addressed: 27&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (5):&lt;/strong&gt; CVE-2026-21510, CVE-2026-21513, CVE-2026-21519, CVE-2026-21525, CVE-2026-21533&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5077181"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5077181#windows-11-24h2/kev</guid>
+      <pubDate>Mon, 09 Feb 2026 23:59:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 11 23H2 - February 2026 Security Update (KB5075941) — CVE-2026-21510, CVE-2026-21513, CVE-2026-21519, CVE-2026-21525, CVE-2026-21533</title>
+      <link>https://support.microsoft.com/help/5075941</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 23H2 - February 2026 Security Update (KB5075941)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-02-10&lt;/p&gt;&lt;p&gt;Build: 10.0.22631.6649&lt;/p&gt;&lt;p&gt;CVEs addressed: 26&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (5):&lt;/strong&gt; CVE-2026-21510, CVE-2026-21513, CVE-2026-21519, CVE-2026-21525, CVE-2026-21533&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5075941"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5075941#windows-11-23h2/kev</guid>
+      <pubDate>Mon, 09 Feb 2026 23:59:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 10 1809 - February 2026 Security Update (KB5075904) — CVE-2026-21510, CVE-2026-21513, CVE-2026-21519, CVE-2026-21525, CVE-2026-21533</title>
+      <link>https://support.microsoft.com/help/5075904</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 1809 - February 2026 Security Update (KB5075904)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-02-10&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.8389&lt;/p&gt;&lt;p&gt;CVEs addressed: 22&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (5):&lt;/strong&gt; CVE-2026-21510, CVE-2026-21513, CVE-2026-21519, CVE-2026-21525, CVE-2026-21533&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5075904"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5075904#windows-10-1809/kev</guid>
+      <pubDate>Mon, 09 Feb 2026 23:59:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 10 1607 - February 2026 Security Update (KB5075999) — CVE-2026-21510, CVE-2026-21513, CVE-2026-21519, CVE-2026-21525, CVE-2026-21533</title>
+      <link>https://support.microsoft.com/help/5075999</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 1607 - February 2026 Security Update (KB5075999)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-02-10&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.8868&lt;/p&gt;&lt;p&gt;CVEs addressed: 20&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (5):&lt;/strong&gt; CVE-2026-21510, CVE-2026-21513, CVE-2026-21519, CVE-2026-21525, CVE-2026-21533&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5075999"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5075999#windows-10-1607/kev</guid>
+      <pubDate>Mon, 09 Feb 2026 23:59:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 10 22H2 - February 2026 Security Update (KB5075912) — CVE-2026-21510, CVE-2026-21513, CVE-2026-21519, CVE-2026-21525, CVE-2026-21533</title>
+      <link>https://support.microsoft.com/help/5075912</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 22H2 - February 2026 Security Update (KB5075912)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-02-10&lt;/p&gt;&lt;p&gt;Build: 10.0.19045.6937&lt;/p&gt;&lt;p&gt;CVEs addressed: 24&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (5):&lt;/strong&gt; CVE-2026-21510, CVE-2026-21513, CVE-2026-21519, CVE-2026-21525, CVE-2026-21533&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5075912"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5075912#windows-10-22h2/kev</guid>
+      <pubDate>Mon, 09 Feb 2026 23:59:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 10 21H2 - February 2026 Security Update (KB5075912) — CVE-2026-21510, CVE-2026-21513, CVE-2026-21519, CVE-2026-21525, CVE-2026-21533</title>
+      <link>https://support.microsoft.com/help/5075912</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 21H2 - February 2026 Security Update (KB5075912)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-02-10&lt;/p&gt;&lt;p&gt;Build: 10.0.19044.6937&lt;/p&gt;&lt;p&gt;CVEs addressed: 24&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (5):&lt;/strong&gt; CVE-2026-21510, CVE-2026-21513, CVE-2026-21519, CVE-2026-21525, CVE-2026-21533&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5075912"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5075912#windows-10-21h2/kev</guid>
+      <pubDate>Mon, 09 Feb 2026 23:59:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2025 - February 2026 Security Update (KB5075899) — CVE-2026-21510, CVE-2026-21513, CVE-2026-21519, CVE-2026-21525, CVE-2026-21533</title>
+      <link>https://support.microsoft.com/help/5075899</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2025 - February 2026 Security Update (KB5075899)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-02-10&lt;/p&gt;&lt;p&gt;Build: 10.0.26100.32370&lt;/p&gt;&lt;p&gt;CVEs addressed: 29&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (5):&lt;/strong&gt; CVE-2026-21510, CVE-2026-21513, CVE-2026-21519, CVE-2026-21525, CVE-2026-21533&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5075899"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5075899#windows-server-2025/kev</guid>
+      <pubDate>Mon, 09 Feb 2026 23:59:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2022 - February 2026 Security Update (KB5075906) — CVE-2026-21510, CVE-2026-21513, CVE-2026-21519, CVE-2026-21525, CVE-2026-21533</title>
+      <link>https://support.microsoft.com/help/5075906</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - February 2026 Security Update (KB5075906)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-02-10&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.4773&lt;/p&gt;&lt;p&gt;CVEs addressed: 27&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (5):&lt;/strong&gt; CVE-2026-21510, CVE-2026-21513, CVE-2026-21519, CVE-2026-21525, CVE-2026-21533&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5075906"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5075906#windows-server-2022/kev</guid>
+      <pubDate>Mon, 09 Feb 2026 23:59:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2019 - February 2026 Security Update (KB5075904) — CVE-2026-21510, CVE-2026-21513, CVE-2026-21519, CVE-2026-21525, CVE-2026-21533</title>
+      <link>https://support.microsoft.com/help/5075904</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2019 - February 2026 Security Update (KB5075904)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-02-10&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.8389&lt;/p&gt;&lt;p&gt;CVEs addressed: 24&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (5):&lt;/strong&gt; CVE-2026-21510, CVE-2026-21513, CVE-2026-21519, CVE-2026-21525, CVE-2026-21533&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5075904"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5075904#windows-server-2019/kev</guid>
+      <pubDate>Mon, 09 Feb 2026 23:59:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2016 - February 2026 Security Update (KB5075999) — CVE-2026-21510, CVE-2026-21513, CVE-2026-21519, CVE-2026-21525, CVE-2026-21533</title>
+      <link>https://support.microsoft.com/help/5075999</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2016 - February 2026 Security Update (KB5075999)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-02-10&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.8868&lt;/p&gt;&lt;p&gt;CVEs addressed: 21&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (5):&lt;/strong&gt; CVE-2026-21510, CVE-2026-21513, CVE-2026-21519, CVE-2026-21525, CVE-2026-21533&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5075999"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5075999#windows-server-2016/kev</guid>
+      <pubDate>Mon, 09 Feb 2026 23:59:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2012 - February 2026 Security Update (KB5075971) — CVE-2026-21510, CVE-2026-21513, CVE-2026-21525, CVE-2026-21533</title>
+      <link>https://support.microsoft.com/help/5075971</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2012 - February 2026 Security Update (KB5075971)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-02-10&lt;/p&gt;&lt;p&gt;Build: 6.2.9200.25923&lt;/p&gt;&lt;p&gt;CVEs addressed: 13&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (4):&lt;/strong&gt; CVE-2026-21510, CVE-2026-21513, CVE-2026-21525, CVE-2026-21533&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5075971"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5075971#windows-server-2012/kev</guid>
+      <pubDate>Mon, 09 Feb 2026 23:59:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 11 25H2 - January 2026 Security Update (KB5074109) — CVE-2026-20805</title>
+      <link>https://support.microsoft.com/help/5074109</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 25H2 - January 2026 Security Update (KB5074109)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-13&lt;/p&gt;&lt;p&gt;Build: 10.0.26200.7623&lt;/p&gt;&lt;p&gt;CVEs addressed: 85&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-20805&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5074109"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5074109#windows-11-25h2/kev</guid>
+      <pubDate>Tue, 13 Jan 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 11 24H2 - January 2026 Security Update (KB5074109) — CVE-2026-20805</title>
+      <link>https://support.microsoft.com/help/5074109</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 24H2 - January 2026 Security Update (KB5074109)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-13&lt;/p&gt;&lt;p&gt;Build: 10.0.26100.7623&lt;/p&gt;&lt;p&gt;CVEs addressed: 85&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-20805&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5074109"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5074109#windows-11-24h2/kev</guid>
+      <pubDate>Mon, 12 Jan 2026 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 11 23H2 - January 2026 Security Update (KB5073455) — CVE-2026-20805</title>
+      <link>https://support.microsoft.com/help/5073455</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 23H2 - January 2026 Security Update (KB5073455)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-13&lt;/p&gt;&lt;p&gt;Build: 10.0.22631.6491&lt;/p&gt;&lt;p&gt;CVEs addressed: 79&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-20805&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5073455"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5073455#windows-11-23h2/kev</guid>
+      <pubDate>Mon, 12 Jan 2026 23:59:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 10 1809 - January 2026 Security Update (KB5073723) — CVE-2026-20805</title>
+      <link>https://support.microsoft.com/help/5073723</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 1809 - January 2026 Security Update (KB5073723)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-13&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.8276&lt;/p&gt;&lt;p&gt;CVEs addressed: 69&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-20805&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5073723"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5073723#windows-10-1809/kev</guid>
+      <pubDate>Mon, 12 Jan 2026 23:59:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 10 1607 - January 2026 Security Update (KB5073722) — CVE-2026-20805</title>
+      <link>https://support.microsoft.com/help/5073722</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 1607 - January 2026 Security Update (KB5073722)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-13&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.8783&lt;/p&gt;&lt;p&gt;CVEs addressed: 50&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-20805&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5073722"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5073722#windows-10-1607/kev</guid>
+      <pubDate>Mon, 12 Jan 2026 23:59:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 10 22H2 - January 2026 Security Update (KB5073724) — CVE-2026-20805</title>
+      <link>https://support.microsoft.com/help/5073724</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 22H2 - January 2026 Security Update (KB5073724)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-13&lt;/p&gt;&lt;p&gt;Build: 10.0.19045.6809&lt;/p&gt;&lt;p&gt;CVEs addressed: 72&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-20805&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5073724"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5073724#windows-10-22h2/kev</guid>
+      <pubDate>Mon, 12 Jan 2026 23:59:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 10 21H2 - January 2026 Security Update (KB5073724) — CVE-2026-20805</title>
+      <link>https://support.microsoft.com/help/5073724</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 21H2 - January 2026 Security Update (KB5073724)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-13&lt;/p&gt;&lt;p&gt;Build: 10.0.19044.6809&lt;/p&gt;&lt;p&gt;CVEs addressed: 72&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-20805&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5073724"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5073724#windows-10-21h2/kev</guid>
+      <pubDate>Mon, 12 Jan 2026 23:59:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2025 - January 2026 Security Update (KB5073379) — CVE-2026-20805</title>
+      <link>https://support.microsoft.com/help/5073379</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2025 - January 2026 Security Update (KB5073379)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-13&lt;/p&gt;&lt;p&gt;Build: 10.0.26100.32230&lt;/p&gt;&lt;p&gt;CVEs addressed: 85&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-20805&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5073379"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5073379#windows-server-2025/kev</guid>
+      <pubDate>Mon, 12 Jan 2026 23:59:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2022 - January 2026 Security Update (KB5073457) — CVE-2026-20805</title>
+      <link>https://support.microsoft.com/help/5073457</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - January 2026 Security Update (KB5073457)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-13&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.4648&lt;/p&gt;&lt;p&gt;CVEs addressed: 77&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-20805&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5073457"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5073457#windows-server-2022/kev</guid>
+      <pubDate>Mon, 12 Jan 2026 23:59:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2019 - January 2026 Security Update (KB5073723) — CVE-2026-20805</title>
+      <link>https://support.microsoft.com/help/5073723</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2019 - January 2026 Security Update (KB5073723)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-13&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.8276&lt;/p&gt;&lt;p&gt;CVEs addressed: 71&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-20805&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5073723"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5073723#windows-server-2019/kev</guid>
+      <pubDate>Mon, 12 Jan 2026 23:59:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2016 - January 2026 Security Update (KB5073722) — CVE-2026-20805</title>
+      <link>https://support.microsoft.com/help/5073722</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2016 - January 2026 Security Update (KB5073722)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-13&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.8783&lt;/p&gt;&lt;p&gt;CVEs addressed: 52&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-20805&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5073722"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5073722#windows-server-2016/kev</guid>
+      <pubDate>Mon, 12 Jan 2026 23:59:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2012 - January 2026 Security Update (KB5073698) — CVE-2026-20805</title>
+      <link>https://support.microsoft.com/help/5073698</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2012 - January 2026 Security Update (KB5073698)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-13&lt;/p&gt;&lt;p&gt;Build: 6.2.9200.25868&lt;/p&gt;&lt;p&gt;CVEs addressed: 36&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-20805&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5073698"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5073698#windows-server-2012/kev</guid>
+      <pubDate>Mon, 12 Jan 2026 23:59:49 +0000</pubDate>
+    </item>
+  </channel>
+</rss>

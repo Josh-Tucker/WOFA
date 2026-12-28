@@ -1,0 +1,124 @@
+{
+  "Version": "1.0",
+  "OSVersions": [
+    {
+      "OSVersion": "Windows Server 2025",
+      "Group": "Windows Server",
+      "VersionLabel": "2025",
+      "IsInsider": false,
+      "SupportEndDate": {
+        "HomePro": null,
+        "EnterpriseEducation": "2034-11-14"
+      },
+      "Latest": {
+        "UpdateName": "Windows Server 2025 - December 2026 Out-of-Band (KB5143580)",
+        "ProductVersion": "10.0.26100.34034",
+        "ReleaseDate": "2026-12-10",
+        "SecurityInfo": "https://support.microsoft.com/help/5143580",
+        "ActivelyExploitedCVEs": [
+          "CVE-2026-105519"
+        ],
+        "UniqueCVEsCount": 1
+      },
+      "SecurityReleases": [
+        {
+          "UpdateName": "Windows Server 2025 - December 2026 Out-of-Band (KB5143580)",
+          "ReleaseDate": "2026-12-10",
+          "ProductVersion": "10.0.26100.34034",
+          "SecurityInfo": "https://support.microsoft.com/help/5143580",
+          "CVEs": {
+            "CVE-2026-105519": {
+              "severity": "Critical",
+              "cvss_score": 8.1,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
+            }
+          },
+          "ActivelyExploitedCVEs": [
+            "CVE-2026-105519"
+          ],
+          "UniqueCVEsCount": 1,
+          "DaysSincePreviousRelease": 2,
+          "Supersedes": "5134635",
+          "PatchTuesdayRelease": false
+        },
+        {
+          "UpdateName": "Windows Server 2025 - November 2026 Out-of-Band (KB5136489)",
+          "ReleaseDate": "2026-11-13",
+          "ProductVersion": "10.0.26100.33828",
+          "SecurityInfo": "https://support.microsoft.com/help/5136489",
+          "CVEs": {},
+          "ActivelyExploitedCVEs": [],
+          "UniqueCVEsCount": 0,
+          "DaysSincePreviousRelease": 3,
+          "Supersedes": null,
+          "PatchTuesdayRelease": false
+        },
+        {
+          "UpdateName": "Windows Server 2025 - October 2026 Out-of-Band (KB5134137)",
+          "ReleaseDate": "2026-10-26",
+          "ProductVersion": "10.0.26100.33674",
+          "SecurityInfo": "https://support.microsoft.com/help/5134137",
+          "CVEs": {},
+          "ActivelyExploitedCVEs": [],
+          "UniqueCVEsCount": 0,
+          "DaysSincePreviousRelease": 13,
+          "Supersedes": null,
+          "PatchTuesdayRelease": false
+        },
+        {
+          "UpdateName": "Windows Server 2025 - September 2026 Out-of-Band (KB5129235)",
+          "ReleaseDate": "2026-09-14",
+          "ProductVersion": "10.0.26100.33451",
+          "SecurityInfo": "https://support.microsoft.com/help/5129235",
+          "CVEs": {},
+          "ActivelyExploitedCVEs": [],
+          "UniqueCVEsCount": 0,
+          "DaysSincePreviousRelease": 6,
+          "Supersedes": null,
+          "PatchTuesdayRelease": false
+        },
+        {
+          "UpdateName": "Windows Server 2025 - April 2026 Out-of-Band (KB5091157)",
+          "ReleaseDate": "2026-04-19",
+          "ProductVersion": "10.0.26100.32698",
+          "SecurityInfo": "https://support.microsoft.com/help/5091157",
+          "CVEs": {},
+          "ActivelyExploitedCVEs": [],
+          "UniqueCVEsCount": 0,
+          "DaysSincePreviousRelease": 5,
+          "Supersedes": null,
+          "PatchTuesdayRelease": false
+        },
+        {
+          "UpdateName": "Windows Server 2025 - January 2026 Out-of-Band (KB5078135)",
+          "ReleaseDate": "2026-01-24",
+          "ProductVersion": "10.0.26100.32236",
+          "SecurityInfo": "https://support.microsoft.com/help/5078135",
+          "CVEs": {},
+          "ActivelyExploitedCVEs": [],
+          "UniqueCVEsCount": 0,
+          "DaysSincePreviousRelease": 7,
+          "Supersedes": null,
+          "PatchTuesdayRelease": false
+        },
+        {
+          "UpdateName": "Windows Server 2025 - January 2026 Out-of-Band (KB5077793)",
+          "ReleaseDate": "2026-01-17",
+          "ProductVersion": "10.0.26100.32234",
+          "SecurityInfo": "https://support.microsoft.com/help/5077793",
+          "CVEs": {},
+          "ActivelyExploitedCVEs": [],
+          "UniqueCVEsCount": 0,
+          "DaysSincePreviousRelease": 4,
+          "Supersedes": null,
+          "PatchTuesdayRelease": false
+        }
+      ],
+      "NonSecurityReleases": []
+    }
+  ],
+  "UpdateHash": "5b869f624fc704aeffdb7cbf15b2adc88ef5e0f78fb1daf6147821e43babfe65",
+  "LastCheck": "2026-12-28T07:48:39.953207+00:00"
+}

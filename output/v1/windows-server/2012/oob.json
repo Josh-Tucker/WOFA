@@ -1,0 +1,52 @@
+{
+  "Version": "1.0",
+  "OSVersions": [
+    {
+      "OSVersion": "Windows Server 2012",
+      "Group": "Windows Server",
+      "VersionLabel": "2012",
+      "IsInsider": false,
+      "SupportEndDate": {
+        "HomePro": null,
+        "EnterpriseEducation": "2023-10-10"
+      },
+      "Latest": {
+        "UpdateName": "Windows Server 2012 - November 2026 Out-of-Band (KB5135580)",
+        "ProductVersion": "6.2.9200.26439",
+        "ReleaseDate": "2026-11-06",
+        "SecurityInfo": "https://support.microsoft.com/help/5135580",
+        "ActivelyExploitedCVEs": [],
+        "UniqueCVEsCount": 0
+      },
+      "SecurityReleases": [
+        {
+          "UpdateName": "Windows Server 2012 - November 2026 Out-of-Band (KB5135580)",
+          "ReleaseDate": "2026-11-06",
+          "ProductVersion": "6.2.9200.26439",
+          "SecurityInfo": "https://support.microsoft.com/help/5135580",
+          "CVEs": {},
+          "ActivelyExploitedCVEs": [],
+          "UniqueCVEsCount": 0,
+          "DaysSincePreviousRelease": 24,
+          "Supersedes": null,
+          "PatchTuesdayRelease": false
+        },
+        {
+          "UpdateName": "Windows Server 2012 - September 2026 Out-of-Band (KB5129244)",
+          "ReleaseDate": "2026-09-14",
+          "ProductVersion": "6.2.9200.26351",
+          "SecurityInfo": "https://support.microsoft.com/help/5129244",
+          "CVEs": {},
+          "ActivelyExploitedCVEs": [],
+          "UniqueCVEsCount": 0,
+          "DaysSincePreviousRelease": 6,
+          "Supersedes": null,
+          "PatchTuesdayRelease": false
+        }
+      ],
+      "NonSecurityReleases": []
+    }
+  ],
+  "UpdateHash": "020e24f10e9ab012a991902bd9bc04ecc7a8bc8911ba92bea95ecfba7c998dfb",
+  "LastCheck": "2026-12-28T07:48:39.953207+00:00"
+}
