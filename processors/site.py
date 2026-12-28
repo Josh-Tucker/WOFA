@@ -29,6 +29,7 @@ OUTPUT_DIR = Path(config.OUTPUT_DIR)
 DOC_SECTIONS = {
     "Documentation": {"start": "Getting started"},
     "Reference": {"api": "JSON API", "rss": "RSS"},
+    "Notification guides": {"teams": "Microsoft Teams", "slack": "Slack"},
     "Usage examples": {"curl": "curl + jq", "python": "Python", "powershell": "PowerShell"},
     "About the data": {"sources": "Data sources", "resources": "External resources"},
 }

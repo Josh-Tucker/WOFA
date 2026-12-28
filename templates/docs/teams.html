@@ -1,0 +1,48 @@
+{% extends "docs/layout.html" %}
+{% block article %}
+<div class="space-y-7 text-sm leading-relaxed">
+  <p class="text-base text-base-content/70">Use Power Automate to post each new RSS item to a Teams channel.
+    Start with a test channel where you can post messages.</p>
+  {% include "docs/_notification_feed.html" %}
+
+  <section class="space-y-3">
+    <h2 id="rss-trigger" class="text-lg font-semibold">Create the RSS trigger</h2>
+    <ol class="list-decimal pl-5 space-y-2">
+      <li>Sign in to <a href="https://make.powerautomate.com/" class="link">Power Automate</a> with your work account.
+        Under <strong>My flows</strong>, choose <strong>New flow → Automated cloud flow</strong>.</li>
+      <li>Name the flow, search for <strong>RSS</strong>, select <strong>When a feed item is published</strong> and create the flow.</li>
+      <li>Open the trigger and paste the RSS URL. Use the publication date to detect new items.
+        WOFA supplies <code>pubDate</code> and omits the optional <code>updated</code> tag.</li>
+    </ol>
+  </section>
+
+  <section class="space-y-3">
+    <h2 id="channel-post" class="text-lg font-semibold">Post to a Teams channel</h2>
+    <ol class="list-decimal pl-5 space-y-2">
+      <li>Below the trigger, select <strong>+</strong> and add the Microsoft Teams action
+        <strong>Post a message in a chat or channel</strong>. Sign in if prompted.</li>
+      <li>Set <strong>Post as</strong> to <strong>Flow bot</strong> and <strong>Post in</strong> to
+        <strong>Channel</strong>. Select your team and test channel.</li>
+      <li>In <strong>Message</strong>, use the lightning bolt to insert the RSS trigger’s
+        <strong>Feed title</strong> and <strong>Primary feed link</strong> on separate lines.
+        Add <strong>Feed summary</strong> for build and CVE details where available.</li>
+      <li>Save the flow. In Teams, open the channel’s notification settings and enable notifications
+        for new posts or messages if you want a personal alert.</li>
+    </ol>
+  </section>
+
+  <section class="space-y-3">
+    <h2 id="verify" class="text-lg font-semibold">Check delivery</h2>
+    <p>After the next matching release, check the flow’s run history and compare the channel post with the RSS item.
+      If the run failed, check the Teams connection and the selected channel.
+      If it succeeded but you saw no banner, check your personal channel settings.</p>
+    <p>Power Automate checks RSS at most once every 30 minutes. Its trigger can skip items with the same
+      publication time. WOFA uses patch dates, so several versions can share a timestamp.
+      Use a separate feed per version to reduce that risk.</p>
+    <p class="text-base-content/70">Microsoft documentation ·
+      <a class="link" href="https://learn.microsoft.com/en-us/connectors/rss/">RSS trigger limits</a> ·
+      <a class="link" href="https://learn.microsoft.com/en-us/power-automate/teams/send-a-message-in-teams">Teams action</a> ·
+      <a class="link" href="https://support.microsoft.com/en-us/teams/teams-channels/manage-channel-notifications-in-microsoft-teams">Channel notifications</a></p>
+  </section>
+</div>
+{% endblock %}

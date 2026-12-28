@@ -1,0 +1,41 @@
+{% extends "docs/layout.html" %}
+{% block article %}
+<div class="space-y-7 text-sm leading-relaxed">
+  <p class="text-base text-base-content/70">Use Slack’s RSS app to post updates to a channel.
+    Start with a test channel so you can check the volume before subscribing your team.</p>
+  {% include "docs/_notification_feed.html" %}
+
+  <section class="space-y-3">
+    <h2 id="install" class="text-lg font-semibold">Add the first feed</h2>
+    <ol class="list-decimal pl-5 space-y-2">
+      <li>Open the <a class="link" href="https://slack.com/marketplace/A0F81R7U7-rss">RSS app in Slack Marketplace</a>.
+        If it’s already installed, use the command below instead.</li>
+      <li>Choose <strong>Add to Slack</strong>, then <strong>Add RSS integration</strong>.
+        If your workspace requires approval, ask a workspace admin to approve the app.</li>
+      <li>Paste your WOFA RSS URL into <strong>Feed URL</strong>, choose the channel and select
+        <strong>Subscribe to this feed</strong>.</li>
+    </ol>
+  </section>
+
+  <section class="space-y-3">
+    <h2 id="subscribe" class="text-lg font-semibold">Subscribe from a channel</h2>
+    <p>With the app installed, send this command in the destination channel. Replace the example URL
+      with your chosen feed. Skip this step if you added the same subscription above.</p>
+    <pre><code class="language-plaintext whitespace-pre-wrap break-all">/feed subscribe {{ site_url.rstrip('/') }}/v1/windows-11/24h2/oob.rss</code></pre>
+    <p>For a personal alert, open the channel’s notification menu and select <strong>All new posts</strong>.
+      This applies to every post in that channel.</p>
+  </section>
+
+  <section class="space-y-3">
+    <h2 id="verify" class="text-lg font-semibold">Check or remove a subscription</h2>
+    <p>Run <code>/feed list</code> in the channel and check the URL. After the next matching release,
+      compare the channel post with the RSS item. To unsubscribe, run <code>/feed remove ID</code>
+      using the number from <code>/feed list</code>.</p>
+    <p>Slack bookmarks the date of the last item it retrieved. A patch added later with the same or an older
+      release date can be missed. Check the feed directly when reviewing historical changes.</p>
+    <p class="text-base-content/70">Slack documentation ·
+      <a class="link" href="https://slack.com/help/articles/218688467-Add-RSS-feeds-to-Slack">RSS app and commands</a> ·
+      <a class="link" href="https://slack.com/help/articles/360056534254-Manage-notifications-for-specific-channels-and-direct-messages">Channel notifications</a></p>
+  </section>
+</div>
+{% endblock %}
