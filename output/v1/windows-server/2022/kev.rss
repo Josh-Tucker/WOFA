@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>WOFA — CISA KEV — Windows Server 2022</title>
+    <link>https://wofa.jtucker.me.uk/resources.html#kev</link>
+    <description>WOFA — CISA KEV — Windows Server 2022</description>
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <generator>python-feedgen</generator>
+    <language>en</language>
+    <lastBuildDate>Mon, 28 Dec 2026 07:48:43 +0000</lastBuildDate>
+    <item>
+      <title>[CISA KEV] Windows Server 2022 - December 2026 Out-of-Band (KB5143584) — CVE-2026-105519</title>
+      <link>https://support.microsoft.com/help/5143584</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - December 2026 Out-of-Band (KB5143584)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-10&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.6019&lt;/p&gt;&lt;p&gt;CVEs addressed: 1&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-105519&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5143584"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5143584#windows-server-2022/kev</guid>
+      <pubDate>Wed, 09 Dec 2026 23:59:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2022 - December 2026 Security Update (KB5133464) — CVE-2026-145705</title>
+      <link>https://support.microsoft.com/help/5133464</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - December 2026 Security Update (KB5133464)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-08&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.6016&lt;/p&gt;&lt;p&gt;CVEs addressed: 690&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-145705&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5133464"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5133464#windows-server-2022/kev</guid>
+      <pubDate>Mon, 07 Dec 2026 23:59:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2022 - November 2026 Security Update (KB5131090) — CVE-2026-111497</title>
+      <link>https://support.microsoft.com/help/5131090</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - November 2026 Security Update (KB5131090)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-11-10&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.5870&lt;/p&gt;&lt;p&gt;CVEs addressed: 601&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-111497&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5131090"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5131090#windows-server-2022/kev</guid>
+      <pubDate>Mon, 09 Nov 2026 23:59:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2022 - October 2026 Security Update (KB5126655) — CVE-2026-96951</title>
+      <link>https://support.microsoft.com/help/5126655</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - October 2026 Security Update (KB5126655)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-10-13&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.5761&lt;/p&gt;&lt;p&gt;CVEs addressed: 1034&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-96951&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5126655"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5126655#windows-server-2022/kev</guid>
+      <pubDate>Mon, 12 Oct 2026 23:59:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2022 - September 2026 Security Update (KB5122882) — CVE-2026-85880</title>
+      <link>https://support.microsoft.com/help/5122882</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - September 2026 Security Update (KB5122882)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-09-08&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.5622&lt;/p&gt;&lt;p&gt;CVEs addressed: 666&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-85880&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5122882"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5122882#windows-server-2022/kev</guid>
+      <pubDate>Mon, 07 Sep 2026 23:59:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2022 - August 2026 Security Update (KB5120242) — CVE-2026-68820</title>
+      <link>https://support.microsoft.com/help/5120242</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - August 2026 Security Update (KB5120242)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-08-11&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.5499&lt;/p&gt;&lt;p&gt;CVEs addressed: 195&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-68820&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5120242"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5120242#windows-server-2022/kev</guid>
+      <pubDate>Mon, 10 Aug 2026 23:59:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2022 - July 2026 Security Update (KB5099540) — CVE-2026-32202, CVE-2026-56155</title>
+      <link>https://support.microsoft.com/help/5099540</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - July 2026 Security Update (KB5099540)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-07-14&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.5386&lt;/p&gt;&lt;p&gt;CVEs addressed: 327&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (2):&lt;/strong&gt; CVE-2026-32202, CVE-2026-56155&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5099540"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5099540#windows-server-2022/kev</guid>
+      <pubDate>Mon, 13 Jul 2026 23:59:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2022 - April 2026 Security Update (KB5082142) — CVE-2026-33824</title>
+      <link>https://support.microsoft.com/help/5082142</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - April 2026 Security Update (KB5082142)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-04-14&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.5020&lt;/p&gt;&lt;p&gt;CVEs addressed: 114&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-33824&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5082142"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5082142#windows-server-2022/kev</guid>
+      <pubDate>Mon, 13 Apr 2026 23:59:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2022 - February 2026 Security Update (KB5075906) — CVE-2026-21510, CVE-2026-21513, CVE-2026-21519, CVE-2026-21525, CVE-2026-21533</title>
+      <link>https://support.microsoft.com/help/5075906</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - February 2026 Security Update (KB5075906)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-02-10&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.4773&lt;/p&gt;&lt;p&gt;CVEs addressed: 27&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (5):&lt;/strong&gt; CVE-2026-21510, CVE-2026-21513, CVE-2026-21519, CVE-2026-21525, CVE-2026-21533&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5075906"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5075906#windows-server-2022/kev</guid>
+      <pubDate>Mon, 09 Feb 2026 23:59:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2022 - January 2026 Security Update (KB5073457) — CVE-2026-20805</title>
+      <link>https://support.microsoft.com/help/5073457</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2022 - January 2026 Security Update (KB5073457)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-13&lt;/p&gt;&lt;p&gt;Build: 10.0.20348.4648&lt;/p&gt;&lt;p&gt;CVEs addressed: 77&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-20805&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5073457"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5073457#windows-server-2022/kev</guid>
+      <pubDate>Mon, 12 Jan 2026 23:59:52 +0000</pubDate>
+    </item>
+  </channel>
+</rss>

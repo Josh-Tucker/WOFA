@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>WOFA — Out-of-band updates — Windows Server 2016</title>
+    <link>https://wofa.jtucker.me.uk/resources.html#oob</link>
+    <description>WOFA — Out-of-band updates — Windows Server 2016</description>
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <generator>python-feedgen</generator>
+    <language>en</language>
+    <lastBuildDate>Mon, 28 Dec 2026 07:48:43 +0000</lastBuildDate>
+    <item>
+      <title>Windows Server 2016 - December 2026 Out-of-Band (KB5143581)</title>
+      <link>https://support.microsoft.com/help/5143581</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2016 - December 2026 Out-of-Band (KB5143581)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-10&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.9784&lt;/p&gt;&lt;p&gt;CVEs addressed: 1&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-105519&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5143581"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5143581#windows-server-2016/oob</guid>
+      <pubDate>Wed, 09 Dec 2026 23:59:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2016 - October 2026 Out-of-Band (KB5134123)</title>
+      <link>https://support.microsoft.com/help/5134123</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2016 - October 2026 Out-of-Band (KB5134123)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-10-26&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.9615&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5134123"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5134123#windows-server-2016/oob</guid>
+      <pubDate>Sun, 25 Oct 2026 23:59:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2016 - September 2026 Out-of-Band (KB5129239)</title>
+      <link>https://support.microsoft.com/help/5129239</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2016 - September 2026 Out-of-Band (KB5129239)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-09-14&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.9514&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5129239"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5129239#windows-server-2016/oob</guid>
+      <pubDate>Sun, 13 Sep 2026 23:59:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2016 - April 2026 Out-of-Band (KB5091572)</title>
+      <link>https://support.microsoft.com/help/5091572</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2016 - April 2026 Out-of-Band (KB5091572)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-04-19&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.9062&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5091572"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5091572#windows-server-2016/oob</guid>
+      <pubDate>Sat, 18 Apr 2026 23:59:55 +0000</pubDate>
+    </item>
+  </channel>
+</rss>

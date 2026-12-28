@@ -1,0 +1,136 @@
+{
+  "Version": "1.0",
+  "OSVersions": [
+    {
+      "OSVersion": "Windows Server 2022",
+      "Group": "Windows Server",
+      "VersionLabel": "2022",
+      "IsInsider": false,
+      "SupportEndDate": {
+        "HomePro": null,
+        "EnterpriseEducation": "2031-10-14"
+      },
+      "Latest": {
+        "UpdateName": "Windows Server 2022 - December 2026 Out-of-Band (KB5143584)",
+        "ProductVersion": "10.0.20348.6019",
+        "ReleaseDate": "2026-12-10",
+        "SecurityInfo": "https://support.microsoft.com/help/5143584",
+        "ActivelyExploitedCVEs": [
+          "CVE-2026-105519"
+        ],
+        "UniqueCVEsCount": 1
+      },
+      "SecurityReleases": [
+        {
+          "UpdateName": "Windows Server 2022 - December 2026 Out-of-Band (KB5143584)",
+          "ReleaseDate": "2026-12-10",
+          "ProductVersion": "10.0.20348.6019",
+          "SecurityInfo": "https://support.microsoft.com/help/5143584",
+          "CVEs": {
+            "CVE-2026-105519": {
+              "severity": "Critical",
+              "cvss_score": 8.1,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
+            }
+          },
+          "ActivelyExploitedCVEs": [
+            "CVE-2026-105519"
+          ],
+          "UniqueCVEsCount": 1,
+          "DaysSincePreviousRelease": 2,
+          "Supersedes": "5133464",
+          "PatchTuesdayRelease": false
+        },
+        {
+          "UpdateName": "Windows Server 2022 - November 2026 Out-of-Band (KB5136487)",
+          "ReleaseDate": "2026-11-13",
+          "ProductVersion": "10.0.20348.5873",
+          "SecurityInfo": "https://support.microsoft.com/help/5136487",
+          "CVEs": {},
+          "ActivelyExploitedCVEs": [],
+          "UniqueCVEsCount": 0,
+          "DaysSincePreviousRelease": 3,
+          "Supersedes": null,
+          "PatchTuesdayRelease": false
+        },
+        {
+          "UpdateName": "Windows Server 2022 - October 2026 Out-of-Band (KB5134140)",
+          "ReleaseDate": "2026-10-26",
+          "ProductVersion": "10.0.20348.5773",
+          "SecurityInfo": "https://support.microsoft.com/help/5134140",
+          "CVEs": {},
+          "ActivelyExploitedCVEs": [],
+          "UniqueCVEsCount": 0,
+          "DaysSincePreviousRelease": 13,
+          "Supersedes": null,
+          "PatchTuesdayRelease": false
+        },
+        {
+          "UpdateName": "Windows Server 2022 - September 2026 Out-of-Band (KB5129237)",
+          "ReleaseDate": "2026-09-14",
+          "ProductVersion": "10.0.20348.5631",
+          "SecurityInfo": "https://support.microsoft.com/help/5129237",
+          "CVEs": {},
+          "ActivelyExploitedCVEs": [],
+          "UniqueCVEsCount": 0,
+          "DaysSincePreviousRelease": 6,
+          "Supersedes": null,
+          "PatchTuesdayRelease": false
+        },
+        {
+          "UpdateName": "Windows Server 2022 - April 2026 Out-of-Band (KB5091575)",
+          "ReleaseDate": "2026-04-19",
+          "ProductVersion": "10.0.20348.5024",
+          "SecurityInfo": "https://support.microsoft.com/help/5091575",
+          "CVEs": {},
+          "ActivelyExploitedCVEs": [],
+          "UniqueCVEsCount": 0,
+          "DaysSincePreviousRelease": 5,
+          "Supersedes": null,
+          "PatchTuesdayRelease": false
+        },
+        {
+          "UpdateName": "Windows Server 2022 - March 2026 Out-of-Band (KB5082314)",
+          "ReleaseDate": "2026-03-02",
+          "ProductVersion": "10.0.20348.4776",
+          "SecurityInfo": "https://support.microsoft.com/help/5082314",
+          "CVEs": {},
+          "ActivelyExploitedCVEs": [],
+          "UniqueCVEsCount": 0,
+          "DaysSincePreviousRelease": 20,
+          "Supersedes": null,
+          "PatchTuesdayRelease": false
+        },
+        {
+          "UpdateName": "Windows Server 2022 - January 2026 Out-of-Band (KB5078136)",
+          "ReleaseDate": "2026-01-24",
+          "ProductVersion": "10.0.20348.4651",
+          "SecurityInfo": "https://support.microsoft.com/help/5078136",
+          "CVEs": {},
+          "ActivelyExploitedCVEs": [],
+          "UniqueCVEsCount": 0,
+          "DaysSincePreviousRelease": 7,
+          "Supersedes": null,
+          "PatchTuesdayRelease": false
+        },
+        {
+          "UpdateName": "Windows Server 2022 - January 2026 Out-of-Band (KB5077800)",
+          "ReleaseDate": "2026-01-17",
+          "ProductVersion": "10.0.20348.4650",
+          "SecurityInfo": "https://support.microsoft.com/help/5077800",
+          "CVEs": {},
+          "ActivelyExploitedCVEs": [],
+          "UniqueCVEsCount": 0,
+          "DaysSincePreviousRelease": 4,
+          "Supersedes": null,
+          "PatchTuesdayRelease": false
+        }
+      ],
+      "NonSecurityReleases": []
+    }
+  ],
+  "UpdateHash": "2a38bc036e5f18e9c5accf1feb72564f618080f11db11a354ef7998b5bf3e7fb",
+  "LastCheck": "2026-12-28T07:48:39.953207+00:00"
+}

@@ -1,0 +1,432 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>WOFA — Windows Server 2019 updates</title>
+    <link>https://wofa.jtucker.me.uk/windows-server-2019.html</link>
+    <description>Windows release history including monthly updates, out-of-band fixes and previews.</description>
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <generator>python-feedgen</generator>
+    <language>en</language>
+    <lastBuildDate>Mon, 28 Dec 2026 07:48:41 +0000</lastBuildDate>
+    <item>
+      <title>Windows Server 2019 - December 2026 Out-of-Band (KB5143582)</title>
+      <link>https://support.microsoft.com/help/5143582</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2019 - December 2026 Out-of-Band (KB5143582)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-10&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.9625&lt;/p&gt;&lt;p&gt;CVEs addressed: 1&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-105519&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5143582"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5143582#windows-server-2019</guid>
+      <pubDate>Wed, 09 Dec 2026 23:59:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2019 - December 2026 Security Update (KB5134640)</title>
+      <link>https://support.microsoft.com/help/5134640</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2019 - December 2026 Security Update (KB5134640)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-08&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.9623&lt;/p&gt;&lt;p&gt;CVEs addressed: 653&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-145705&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5134640"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5134640#windows-server-2019</guid>
+      <pubDate>Mon, 07 Dec 2026 23:59:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2019 - November 2026 Out-of-Band (KB5136490)</title>
+      <link>https://support.microsoft.com/help/5136490</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2019 - November 2026 Out-of-Band (KB5136490)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-11-13&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.9488&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5136490"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5136490#windows-server-2019</guid>
+      <pubDate>Thu, 12 Nov 2026 23:59:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2019 - November 2026 Security Update (KB5131085)</title>
+      <link>https://support.microsoft.com/help/5131085</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2019 - November 2026 Security Update (KB5131085)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-11-10&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.9487&lt;/p&gt;&lt;p&gt;CVEs addressed: 569&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-111497&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5131085"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5131085#windows-server-2019</guid>
+      <pubDate>Mon, 09 Nov 2026 23:59:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2019 - October 2026 Out-of-Band (KB5134124)</title>
+      <link>https://support.microsoft.com/help/5134124</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2019 - October 2026 Out-of-Band (KB5134124)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-10-26&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.9378&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5134124"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5134124#windows-server-2019</guid>
+      <pubDate>Sun, 25 Oct 2026 23:59:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2019 - October 2026 Security Update (KB5126651)</title>
+      <link>https://support.microsoft.com/help/5126651</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2019 - October 2026 Security Update (KB5126651)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-10-13&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.9376&lt;/p&gt;&lt;p&gt;CVEs addressed: 970&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-96951&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5126651"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5126651#windows-server-2019</guid>
+      <pubDate>Mon, 12 Oct 2026 23:59:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2019 - September 2026 Out-of-Band (KB5129238)</title>
+      <link>https://support.microsoft.com/help/5129238</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2019 - September 2026 Out-of-Band (KB5129238)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-09-14&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.9247&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5129238"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5129238#windows-server-2019</guid>
+      <pubDate>Sun, 13 Sep 2026 23:59:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2019 - September 2026 Security Update (KB5122876)</title>
+      <link>https://support.microsoft.com/help/5122876</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2019 - September 2026 Security Update (KB5122876)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-09-08&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.9245&lt;/p&gt;&lt;p&gt;CVEs addressed: 641&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-85880&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5122876"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5122876#windows-server-2019</guid>
+      <pubDate>Mon, 07 Sep 2026 23:59:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2019 - August 2026 Security Update (KB5120238)</title>
+      <link>https://support.microsoft.com/help/5120238</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2019 - August 2026 Security Update (KB5120238)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-08-11&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.9121&lt;/p&gt;&lt;p&gt;CVEs addressed: 183&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-68820&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5120238"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5120238#windows-server-2019</guid>
+      <pubDate>Mon, 10 Aug 2026 23:59:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2019 - July 2026 Security Update (KB5099538)</title>
+      <link>https://support.microsoft.com/help/5099538</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2019 - July 2026 Security Update (KB5099538)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-07-14&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.9020&lt;/p&gt;&lt;p&gt;CVEs addressed: 313&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (2):&lt;/strong&gt; CVE-2026-32202, CVE-2026-56155&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5099538"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5099538#windows-server-2019</guid>
+      <pubDate>Mon, 13 Jul 2026 23:59:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2019 - June 2026 Security Update (KB5094123)</title>
+      <link>https://support.microsoft.com/help/5094123</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2019 - June 2026 Security Update (KB5094123)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-06-09&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.8880&lt;/p&gt;&lt;p&gt;CVEs addressed: 89&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5094123"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5094123#windows-server-2019</guid>
+      <pubDate>Mon, 08 Jun 2026 23:59:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2019 - May 2026 Security Update (KB5087538)</title>
+      <link>https://support.microsoft.com/help/5087538</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2019 - May 2026 Security Update (KB5087538)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-05-12&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.8755&lt;/p&gt;&lt;p&gt;CVEs addressed: 55&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5087538"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5087538#windows-server-2019</guid>
+      <pubDate>Mon, 11 May 2026 23:59:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2019 - April 2026 Out-of-Band (KB5091573)</title>
+      <link>https://support.microsoft.com/help/5091573</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2019 - April 2026 Out-of-Band (KB5091573)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-04-19&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.8647&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5091573"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5091573#windows-server-2019</guid>
+      <pubDate>Sat, 18 Apr 2026 23:59:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2019 - April 2026 Security Update (KB5082123)</title>
+      <link>https://support.microsoft.com/help/5082123</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2019 - April 2026 Security Update (KB5082123)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-04-14&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.8644&lt;/p&gt;&lt;p&gt;CVEs addressed: 104&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-33824&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5082123"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5082123#windows-server-2019</guid>
+      <pubDate>Mon, 13 Apr 2026 23:59:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2019 - March 2026 Security Update (KB5078752)</title>
+      <link>https://support.microsoft.com/help/5078752</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2019 - March 2026 Security Update (KB5078752)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-03-10&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.8511&lt;/p&gt;&lt;p&gt;CVEs addressed: 38&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5078752"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5078752#windows-server-2019</guid>
+      <pubDate>Mon, 09 Mar 2026 23:59:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2019 - February 2026 Security Update (KB5075904)</title>
+      <link>https://support.microsoft.com/help/5075904</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2019 - February 2026 Security Update (KB5075904)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-02-10&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.8389&lt;/p&gt;&lt;p&gt;CVEs addressed: 24&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (5):&lt;/strong&gt; CVE-2026-21510, CVE-2026-21513, CVE-2026-21519, CVE-2026-21525, CVE-2026-21533&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5075904"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5075904#windows-server-2019</guid>
+      <pubDate>Mon, 09 Feb 2026 23:59:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2019 - January 2026 Out-of-Band (KB5078131)</title>
+      <link>https://support.microsoft.com/help/5078131</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2019 - January 2026 Out-of-Band (KB5078131)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-24&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.8281&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5078131"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5078131#windows-server-2019</guid>
+      <pubDate>Fri, 23 Jan 2026 23:59:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2019 - January 2026 Out-of-Band (KB5077795)</title>
+      <link>https://support.microsoft.com/help/5077795</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2019 - January 2026 Out-of-Band (KB5077795)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-17&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.8280&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5077795"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5077795#windows-server-2019</guid>
+      <pubDate>Fri, 16 Jan 2026 23:59:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2019 - January 2026 Security Update (KB5073723)</title>
+      <link>https://support.microsoft.com/help/5073723</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2019 - January 2026 Security Update (KB5073723)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-13&lt;/p&gt;&lt;p&gt;Build: 10.0.17763.8276&lt;/p&gt;&lt;p&gt;CVEs addressed: 71&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-20805&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5073723"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5073723#windows-server-2019</guid>
+      <pubDate>Mon, 12 Jan 2026 23:59:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2019 - Build 17763.3469 (KB5017379)</title>
+      <link>https://support.microsoft.com/help/5017379</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2019 - Build 17763.3469 (KB5017379)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2022-09-20&lt;/p&gt;&lt;p&gt;Build: 17763.3469&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5017379"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2019:2022-09-20:17763.3469:5017379</guid>
+      <pubDate>Mon, 19 Sep 2022 23:59:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2019 - Build 17763.3346 (KB5016690)</title>
+      <link>https://support.microsoft.com/help/5016690</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2019 - Build 17763.3346 (KB5016690)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2022-08-23&lt;/p&gt;&lt;p&gt;Build: 17763.3346&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5016690"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2019:2022-08-23:17763.3346:5016690</guid>
+      <pubDate>Mon, 22 Aug 2022 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2019 - Build 17763.3232 (KB5015880)</title>
+      <link>https://support.microsoft.com/help/5015880</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2019 - Build 17763.3232 (KB5015880)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2022-07-21&lt;/p&gt;&lt;p&gt;Build: 17763.3232&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5015880"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2019:2022-07-21:17763.3232:5015880</guid>
+      <pubDate>Wed, 20 Jul 2022 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2019 - Build 17763.3113 (KB5014669)</title>
+      <link>https://support.microsoft.com/help/5014669</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2019 - Build 17763.3113 (KB5014669)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2022-06-23&lt;/p&gt;&lt;p&gt;Build: 17763.3113&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5014669"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2019:2022-06-23:17763.3113:5014669</guid>
+      <pubDate>Wed, 22 Jun 2022 23:59:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2019 - Build 17763.2989 (KB5014022)</title>
+      <link>https://support.microsoft.com/help/5014022</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2019 - Build 17763.2989 (KB5014022)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2022-05-24&lt;/p&gt;&lt;p&gt;Build: 17763.2989&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5014022"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2019:2022-05-24:17763.2989:5014022</guid>
+      <pubDate>Mon, 23 May 2022 23:59:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2019 - Build 17763.2867 (KB5012636)</title>
+      <link>https://support.microsoft.com/help/5012636</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2019 - Build 17763.2867 (KB5012636)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2022-04-21&lt;/p&gt;&lt;p&gt;Build: 17763.2867&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5012636"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2019:2022-04-21:17763.2867:5012636</guid>
+      <pubDate>Wed, 20 Apr 2022 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2019 - Build 17763.2746 (KB5011551)</title>
+      <link>https://support.microsoft.com/help/5011551</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2019 - Build 17763.2746 (KB5011551)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2022-03-22&lt;/p&gt;&lt;p&gt;Build: 17763.2746&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5011551"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2019:2022-03-22:17763.2746:5011551</guid>
+      <pubDate>Mon, 21 Mar 2022 23:59:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2019 - Build 17763.2628 (KB5010427)</title>
+      <link>https://support.microsoft.com/help/5010427</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2019 - Build 17763.2628 (KB5010427)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2022-02-15&lt;/p&gt;&lt;p&gt;Build: 17763.2628&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5010427"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2019:2022-02-15:17763.2628:5010427</guid>
+      <pubDate>Mon, 14 Feb 2022 23:59:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2019 - Build 17763.2510 (KB5009616)</title>
+      <link>https://support.microsoft.com/help/5009616</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2019 - Build 17763.2510 (KB5009616)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2022-01-25&lt;/p&gt;&lt;p&gt;Build: 17763.2510&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5009616"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2019:2022-01-25:17763.2510:5009616</guid>
+      <pubDate>Mon, 24 Jan 2022 23:59:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2019 - Build 17763.2330 (KB5007266)</title>
+      <link>https://support.microsoft.com/help/5007266</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2019 - Build 17763.2330 (KB5007266)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2021-11-22&lt;/p&gt;&lt;p&gt;Build: 17763.2330&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5007266"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2019:2021-11-22:17763.2330:5007266</guid>
+      <pubDate>Sun, 21 Nov 2021 23:59:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2019 - Build 17763.2268 (KB5006744)</title>
+      <link>https://support.microsoft.com/help/5006744</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2019 - Build 17763.2268 (KB5006744)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2021-10-19&lt;/p&gt;&lt;p&gt;Build: 17763.2268&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5006744"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2019:2021-10-19:17763.2268:5006744</guid>
+      <pubDate>Mon, 18 Oct 2021 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2019 - Build 17763.2213 (KB5005625)</title>
+      <link>https://support.microsoft.com/help/5005625</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2019 - Build 17763.2213 (KB5005625)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2021-09-21&lt;/p&gt;&lt;p&gt;Build: 17763.2213&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5005625"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2019:2021-09-21:17763.2213:5005625</guid>
+      <pubDate>Mon, 20 Sep 2021 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2019 - Build 17763.2145 (KB5005102)</title>
+      <link>https://support.microsoft.com/help/5005102</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2019 - Build 17763.2145 (KB5005102)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2021-08-26&lt;/p&gt;&lt;p&gt;Build: 17763.2145&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5005102"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2019:2021-08-26:17763.2145:5005102</guid>
+      <pubDate>Wed, 25 Aug 2021 23:59:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2019 - Build 17763.2090 (KB5004308)</title>
+      <link>https://support.microsoft.com/help/5004308</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2019 - Build 17763.2090 (KB5004308)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2021-07-20&lt;/p&gt;&lt;p&gt;Build: 17763.2090&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5004308"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2019:2021-07-20:17763.2090:5004308</guid>
+      <pubDate>Mon, 19 Jul 2021 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2019 - Build 17763.2028 (KB5003703)</title>
+      <link>https://support.microsoft.com/help/5003703</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2019 - Build 17763.2028 (KB5003703)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2021-06-15&lt;/p&gt;&lt;p&gt;Build: 17763.2028&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5003703"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2019:2021-06-15:17763.2028:5003703</guid>
+      <pubDate>Mon, 14 Jun 2021 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2019 - Build 17763.1971 (KB5003217)</title>
+      <link>https://support.microsoft.com/help/5003217</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2019 - Build 17763.1971 (KB5003217)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2021-05-20&lt;/p&gt;&lt;p&gt;Build: 17763.1971&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5003217"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2019:2021-05-20:17763.1971:5003217</guid>
+      <pubDate>Wed, 19 May 2021 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2019 - Build 17763.1911 (KB5001384)</title>
+      <link>https://support.microsoft.com/help/5001384</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2019 - Build 17763.1911 (KB5001384)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2021-04-22&lt;/p&gt;&lt;p&gt;Build: 17763.1911&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5001384"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2019:2021-04-22:17763.1911:5001384</guid>
+      <pubDate>Wed, 21 Apr 2021 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2019 - Build 17763.1852 (KB5000854)</title>
+      <link>https://support.microsoft.com/help/5000854</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2019 - Build 17763.1852 (KB5000854)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2021-03-25&lt;/p&gt;&lt;p&gt;Build: 17763.1852&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5000854"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2019:2021-03-25:17763.1852:5000854</guid>
+      <pubDate>Wed, 24 Mar 2021 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2019 - Build 17763.1790 (KB4601383)</title>
+      <link>https://support.microsoft.com/help/4601383</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2019 - Build 17763.1790 (KB4601383)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2021-02-16&lt;/p&gt;&lt;p&gt;Build: 17763.1790&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4601383"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2019:2021-02-16:17763.1790:4601383</guid>
+      <pubDate>Mon, 15 Feb 2021 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2019 - Build 17763.1728 (KB4598296)</title>
+      <link>https://support.microsoft.com/help/4598296</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2019 - Build 17763.1728 (KB4598296)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2021-01-21&lt;/p&gt;&lt;p&gt;Build: 17763.1728&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4598296"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2019:2021-01-21:17763.1728:4598296</guid>
+      <pubDate>Wed, 20 Jan 2021 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2019 - Build 17763.1613 (KB4586839)</title>
+      <link>https://support.microsoft.com/help/4586839</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2019 - Build 17763.1613 (KB4586839)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2020-11-19&lt;/p&gt;&lt;p&gt;Build: 17763.1613&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4586839"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2019:2020-11-19:17763.1613:4586839</guid>
+      <pubDate>Wed, 18 Nov 2020 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2019 - Build 17763.1554 (KB4580390)</title>
+      <link>https://support.microsoft.com/help/4580390</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2019 - Build 17763.1554 (KB4580390)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2020-10-20&lt;/p&gt;&lt;p&gt;Build: 17763.1554&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4580390"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2019:2020-10-20:17763.1554:4580390</guid>
+      <pubDate>Mon, 19 Oct 2020 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2019 - Build 17763.1490 (KB4577069)</title>
+      <link>https://support.microsoft.com/help/4577069</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2019 - Build 17763.1490 (KB4577069)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2020-09-16&lt;/p&gt;&lt;p&gt;Build: 17763.1490&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4577069"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2019:2020-09-16:17763.1490:4577069</guid>
+      <pubDate>Tue, 15 Sep 2020 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2019 - Build 17763.1432 (KB4571748)</title>
+      <link>https://support.microsoft.com/help/4571748</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2019 - Build 17763.1432 (KB4571748)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2020-08-20&lt;/p&gt;&lt;p&gt;Build: 17763.1432&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4571748"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2019:2020-08-20:17763.1432:4571748</guid>
+      <pubDate>Wed, 19 Aug 2020 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2019 - Build 17763.1369 (KB4559003)</title>
+      <link>https://support.microsoft.com/help/4559003</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2019 - Build 17763.1369 (KB4559003)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2020-07-21&lt;/p&gt;&lt;p&gt;Build: 17763.1369&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4559003"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2019:2020-07-21:17763.1369:4559003</guid>
+      <pubDate>Mon, 20 Jul 2020 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2019 - Build 17763.1192 (KB4550969)</title>
+      <link>https://support.microsoft.com/help/4550969</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2019 - Build 17763.1192 (KB4550969)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2020-04-21&lt;/p&gt;&lt;p&gt;Build: 17763.1192&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4550969"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2019:2020-04-21:17763.1192:4550969</guid>
+      <pubDate>Mon, 20 Apr 2020 23:59:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2019 - Build 17763.1131 (KB4541331)</title>
+      <link>https://support.microsoft.com/help/4541331</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2019 - Build 17763.1131 (KB4541331)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2020-03-17&lt;/p&gt;&lt;p&gt;Build: 17763.1131&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4541331"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2019:2020-03-17:17763.1131:4541331</guid>
+      <pubDate>Mon, 16 Mar 2020 23:59:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2019 - Build 17763.1075 (KB4537818)</title>
+      <link>https://support.microsoft.com/help/4537818</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2019 - Build 17763.1075 (KB4537818)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2020-02-25&lt;/p&gt;&lt;p&gt;Build: 17763.1075&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4537818"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2019:2020-02-25:17763.1075:4537818</guid>
+      <pubDate>Mon, 24 Feb 2020 23:59:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2019 - Build 17763.1012 (KB4534321)</title>
+      <link>https://support.microsoft.com/help/4534321</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2019 - Build 17763.1012 (KB4534321)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2020-01-23&lt;/p&gt;&lt;p&gt;Build: 17763.1012&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4534321"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2019:2020-01-23:17763.1012:4534321</guid>
+      <pubDate>Wed, 22 Jan 2020 23:59:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2019 - Build 17763.832 (KB4520062)</title>
+      <link>https://support.microsoft.com/help/4520062</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2019 - Build 17763.832 (KB4520062)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2019-10-15&lt;/p&gt;&lt;p&gt;Build: 17763.832&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4520062"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2019:2019-10-15:17763.832:4520062</guid>
+      <pubDate>Mon, 14 Oct 2019 23:59:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2019 - Build 17763.774 (KB4516077)</title>
+      <link>https://support.microsoft.com/help/4516077</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2019 - Build 17763.774 (KB4516077)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2019-09-24&lt;/p&gt;&lt;p&gt;Build: 17763.774&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4516077"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2019:2019-09-24:17763.774:4516077</guid>
+      <pubDate>Mon, 23 Sep 2019 23:59:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2019 - Build 17763.720 (KB4512534)</title>
+      <link>https://support.microsoft.com/help/4512534</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2019 - Build 17763.720 (KB4512534)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2019-08-17&lt;/p&gt;&lt;p&gt;Build: 17763.720&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4512534"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2019:2019-08-17:17763.720:4512534</guid>
+      <pubDate>Fri, 16 Aug 2019 23:59:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2019 - Build 17763.652 (KB4505658)</title>
+      <link>https://support.microsoft.com/help/4505658</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2019 - Build 17763.652 (KB4505658)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2019-07-22&lt;/p&gt;&lt;p&gt;Build: 17763.652&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4505658"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2019:2019-07-22:17763.652:4505658</guid>
+      <pubDate>Sun, 21 Jul 2019 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2019 - Build 17763.592 (KB4501371)</title>
+      <link>https://support.microsoft.com/help/4501371</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2019 - Build 17763.592 (KB4501371)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2019-06-18&lt;/p&gt;&lt;p&gt;Build: 17763.592&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4501371"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2019:2019-06-18:17763.592:4501371</guid>
+      <pubDate>Mon, 17 Jun 2019 23:59:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2019 - Build 17763.529 (KB4497934)</title>
+      <link>https://support.microsoft.com/help/4497934</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2019 - Build 17763.529 (KB4497934)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2019-05-21&lt;/p&gt;&lt;p&gt;Build: 17763.529&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4497934"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2019:2019-05-21:17763.529:4497934</guid>
+      <pubDate>Mon, 20 May 2019 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2019 - Build 17763.475 (KB4495667)</title>
+      <link>https://support.microsoft.com/help/4495667</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2019 - Build 17763.475 (KB4495667)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2019-05-03&lt;/p&gt;&lt;p&gt;Build: 17763.475&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4495667"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2019:2019-05-03:17763.475:4495667</guid>
+      <pubDate>Thu, 02 May 2019 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2019 - Build 17763.404 (KB4490481)</title>
+      <link>https://support.microsoft.com/help/4490481</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2019 - Build 17763.404 (KB4490481)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2019-04-02&lt;/p&gt;&lt;p&gt;Build: 17763.404&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4490481"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2019:2019-04-02:17763.404:4490481</guid>
+      <pubDate>Mon, 01 Apr 2019 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2019 - Build 17763.348 (KB4482887)</title>
+      <link>https://support.microsoft.com/help/4482887</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2019 - Build 17763.348 (KB4482887)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2019-03-01&lt;/p&gt;&lt;p&gt;Build: 17763.348&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4482887"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2019:2019-03-01:17763.348:4482887</guid>
+      <pubDate>Thu, 28 Feb 2019 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2019 - Build 17763.292 (KB4476976)</title>
+      <link>https://support.microsoft.com/help/4476976</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2019 - Build 17763.292 (KB4476976)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2019-01-22&lt;/p&gt;&lt;p&gt;Build: 17763.292&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4476976"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2019:2019-01-22:17763.292:4476976</guid>
+      <pubDate>Mon, 21 Jan 2019 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2019 - Build 17763.168 (KB4469342)</title>
+      <link>https://support.microsoft.com/help/4469342</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2019 - Build 17763.168 (KB4469342)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2018-12-05&lt;/p&gt;&lt;p&gt;Build: 17763.168&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4469342"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2019:2018-12-05:17763.168:4469342</guid>
+      <pubDate>Tue, 04 Dec 2018 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows Server 2019 - Build 17763.107 (KB4464455)</title>
+      <link>https://support.microsoft.com/help/4464455</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows Server 2019 - Build 17763.107 (KB4464455)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2018-11-13&lt;/p&gt;&lt;p&gt;Build: 17763.107&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4464455"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-server-2019:2018-11-13:17763.107:4464455</guid>
+      <pubDate>Mon, 12 Nov 2018 23:59:59 +0000</pubDate>
+    </item>
+  </channel>
+</rss>

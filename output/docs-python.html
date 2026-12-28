@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="business">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Python | WOFA Documentation</title>
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="favicon-180x180.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="favicon-192x192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="favicon-512x512.png">
+  <link rel="icon" type="image/svg+xml" sizes="any" href="favicon.svg">
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4/dist/full.min.css" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="theme.css">
+  <script>
+    // Apply saved theme before Alpine loads to avoid flash
+    (function() {
+      var t = localStorage.getItem('wofa-theme') || 'business';
+      if (t === 'cupcake') t = 'cupcake'; // migrate old preference
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+  
+<link id="hljs-theme" rel="stylesheet" href="">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/languages/powershell.min.js"></script>
+<script>
+  (function () {
+    var DARK  = 'https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css';
+    var LIGHT = 'https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-light.min.css';
+    var el = document.getElementById('hljs-theme');
+
+    function applyTheme() {
+      el.href = document.documentElement.getAttribute('data-theme') === 'cupcake' ? LIGHT : DARK;
+    }
+
+    applyTheme();
+    new MutationObserver(applyTheme).observe(document.documentElement, {
+      attributes: true, attributeFilter: ['data-theme']
+    });
+
+    document.addEventListener('DOMContentLoaded', function () { window.hljs?.highlightAll(); });
+  })();
+</script>
+<script defer src="docs-search.js"></script>
+<style>
+  .docs-article :is(h2, h3) { scroll-margin-top: 1.5rem; }
+  .docs-article :target { color: var(--focus); }
+  #docs-search { width: min(40rem, 94vw); margin: 10vh auto auto; color: inherit; }
+  #docs-search::backdrop { background: rgb(0 0 0 / .55); }
+  #search-results { max-height: 55dvh; overflow-y: auto; overscroll-behavior: contain; }
+  #search-results a { display: block; padding: .75rem 1.25rem; overflow-wrap: anywhere; }
+  #search-results a:hover, #search-results a:focus { background: oklch(var(--b3)); }
+  #search-results small { display: block; color: var(--muted); font-size: .8rem; }
+  #search-results mark { background: transparent; color: var(--focus); font-weight: 600; }
+  body:has(#docs-search[open]) { overflow: hidden; }
+  .docs-nav a { display: block; padding: .32rem .75rem; color: var(--secondary-text); border-left: 2px solid transparent; }
+  .docs-nav a:hover, .docs-nav a[aria-current] { color: var(--focus); }
+  .docs-nav a[aria-current] { border-color: currentColor; font-weight: 600; }
+  .docs-article { overflow-wrap: anywhere; }
+  .docs-article pre { overflow: auto; border-radius: .5rem; font-size: .8rem; line-height: 1.6; }
+  .docs-article pre code { display: block; padding: 1rem; }
+  .docs-article pre code:not(.hljs) { background: oklch(var(--b2)); }
+  .docs-article .table { min-width: 36rem; overflow-wrap: normal; }
+  .docs-article .table td:first-child { overflow-wrap: anywhere; max-width: 14rem; }
+</style>
+
+</head>
+<body class="min-h-screen">
+
+<div class="drawer min-h-screen"
+     x-data="{ dark: localStorage.getItem('wofa-theme') !== 'cupcake' }"
+     x-init="$watch('dark', v => { var t = v ? 'business' : 'cupcake'; document.documentElement.setAttribute('data-theme', t); localStorage.setItem('wofa-theme', t); })">
+  <input id="nav-drawer" type="checkbox" class="drawer-toggle">
+
+  <div class="drawer-content flex flex-col min-h-screen">
+
+    <!-- Navbar -->
+    <header class="navbar bg-base-200 border-b border-base-300 px-4 min-h-14">
+
+      <!-- Mobile: hamburger -->
+      <div class="navbar-start lg:hidden">
+        <label for="nav-drawer" class="btn btn-ghost btn-sm btn-square">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </label>
+      </div>
+
+      <!-- Logo -->
+      <div class="navbar-start hidden lg:flex lg:w-auto shrink-0">
+        <a class="font-bold text-base mr-2 hover:no-underline" href="index.html">
+          <img src="wofa.svg" alt="WOFA" width="58" height="16">
+        </a>
+
+        <!-- Desktop nav items -->
+        
+        
+        <div class="relative shrink-0" x-data="{ open: false }" @click.outside="open = false">
+          <button class="btn btn-ghost btn-sm flex-nowrap whitespace-nowrap gap-1.5 text-base-content/60"
+                  @click="open = !open">
+            Windows 11
+            <svg class="w-3 h-3 shrink-0 transition-transform duration-150" :class="{ 'rotate-180': open }"
+                 fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </button>
+          <ul class="absolute top-full left-0 mt-1 z-50 bg-base-200 border border-base-300 rounded-lg shadow-xl p-1.5 min-w-36"
+              x-show="open" x-transition @click="open = false">
+            
+            <li>
+              <a href="windows-11-26h2.html"
+                 class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                        text-base-content/60">
+                26H2
+              </a>
+            </li>
+            
+            <li>
+              <a href="windows-11-26h1.html"
+                 class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                        text-base-content/60">
+                26H1
+              </a>
+            </li>
+            
+            <li>
+              <a href="windows-11-25h2.html"
+                 class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                        text-base-content/60">
+                25H2
+              </a>
+            </li>
+            
+            <li>
+              <a href="windows-11-24h2.html"
+                 class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                        text-base-content/60">
+                24H2
+              </a>
+            </li>
+            
+            <li>
+              <a href="windows-11-23h2.html"
+                 class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                        text-base-content/60">
+                23H2
+              </a>
+            </li>
+            
+          </ul>
+        </div>
+        
+        
+        <div class="relative shrink-0" x-data="{ open: false }" @click.outside="open = false">
+          <button class="btn btn-ghost btn-sm flex-nowrap whitespace-nowrap gap-1.5 text-base-content/60"
+                  @click="open = !open">
+            Windows 10
+            <svg class="w-3 h-3 shrink-0 transition-transform duration-150" :class="{ 'rotate-180': open }"
+                 fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </button>
+          <ul class="absolute top-full left-0 mt-1 z-50 bg-base-200 border border-base-300 rounded-lg shadow-xl p-1.5 min-w-36"
+              x-show="open" x-transition @click="open = false">
+            
+            <li>
+              <a href="windows-10-1809.html"
+                 class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                        text-base-content/60">
+                1809
+              </a>
+            </li>
+            
+            <li>
+              <a href="windows-10-1607.html"
+                 class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                        text-base-content/60">
+                1607
+              </a>
+            </li>
+            
+            <li>
+              <a href="windows-10-22h2.html"
+                 class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                        text-base-content/60">
+                22H2
+              </a>
+            </li>
+            
+            <li>
+              <a href="windows-10-21h2.html"
+                 class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                        text-base-content/60">
+                21H2
+              </a>
+            </li>
+            
+          </ul>
+        </div>
+        
+        
+        <div class="relative shrink-0" x-data="{ open: false }" @click.outside="open = false">
+          <button class="btn btn-ghost btn-sm flex-nowrap whitespace-nowrap gap-1.5 text-base-content/60"
+                  @click="open = !open">
+            Windows Server
+            <svg class="w-3 h-3 shrink-0 transition-transform duration-150" :class="{ 'rotate-180': open }"
+                 fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </button>
+          <ul class="absolute top-full left-0 mt-1 z-50 bg-base-200 border border-base-300 rounded-lg shadow-xl p-1.5 min-w-36"
+              x-show="open" x-transition @click="open = false">
+            
+            <li>
+              <a href="windows-server-2025.html"
+                 class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                        text-base-content/60">
+                2025
+              </a>
+            </li>
+            
+            <li>
+              <a href="windows-server-2022.html"
+                 class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                        text-base-content/60">
+                2022
+              </a>
+            </li>
+            
+            <li>
+              <a href="windows-server-2019.html"
+                 class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                        text-base-content/60">
+                2019
+              </a>
+            </li>
+            
+            <li>
+              <a href="windows-server-2016.html"
+                 class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                        text-base-content/60">
+                2016
+              </a>
+            </li>
+            
+            <li>
+              <a href="windows-server-2012.html"
+                 class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                        text-base-content/60">
+                2012
+              </a>
+            </li>
+            
+          </ul>
+        </div>
+        
+
+        <a href="cve-search.html"
+           class="btn btn-ghost btn-sm text-base-content/60">
+          CVE Search
+        </a>
+        <a href="feeds.html"
+           class="btn btn-ghost btn-sm text-base-content/60">
+          Feeds
+        </a>
+        <a href="docs.html"
+           class="btn btn-ghost btn-sm text-base-content">
+          Documentation
+        </a>
+      </div>
+
+      <!-- Mobile: centred logo -->
+      <div class="navbar-center lg:hidden">
+        <a class="font-bold text-base hover:no-underline" href="index.html">
+          <img src="wofa.svg" alt="WOFA" width="58" height="16">
+        </a>
+      </div>
+
+      <!-- Right side: feed links, timestamp, theme toggle -->
+      <div class="navbar-end gap-1 lg:flex-1">
+        <div class="hidden sm:flex lg:hidden xl:flex items-center gap-1 mr-2">
+          <a href="v1/windows_data_feed.json" class="btn btn-ghost btn-xs text-base-content/50 hover:text-base-content" title="JSON Feed">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+            JSON
+          </a>
+          <a href="windows_release_feed.rss" class="btn btn-ghost btn-xs text-base-content/50 hover:text-base-content" title="RSS Feed">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 5c7.18 0 13 5.82 13 13M6 11a7 7 0 017 7M6 17a1 1 0 110 2 1 1 0 010-2z"/></svg>
+            RSS
+          </a>
+        </div>
+        <span class="text-xs text-base-content/40 mr-3 hidden md:inline lg:hidden 2xl:inline">Updated 28th December 2026, 07:48 UTC</span>
+        <button class="btn btn-ghost btn-sm btn-square" @click="dark = !dark" :title="dark ? 'Switch to light mode' : 'Switch to dark mode'">
+          <svg x-show="dark" class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707M17.657 17.657l-.707-.707M6.343 6.343l-.707-.707M12 8a4 4 0 100 8 4 4 0 000-8z"/>
+          </svg>
+          <svg x-show="!dark" class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/>
+          </svg>
+        </button>
+      </div>
+
+    </header>
+
+    <!-- Page content -->
+    <main class="max-w-5xl mx-auto px-6 py-8 pb-16 w-full flex-1">
+      
+<dialog id="docs-search" class="bg-base-200 border border-base-300 rounded-lg shadow-xl" aria-label="Search documentation">
+  <form method="dialog" class="flex items-center gap-3 px-4 py-3 border-b border-base-300">
+    <input type="search" autofocus autocomplete="off" placeholder="Search documentation" aria-label="Search documentation"
+           class="bg-transparent min-w-0 flex-1 px-1 py-1">
+    <button class="btn btn-ghost btn-sm" aria-label="Close search">Close</button>
+  </form>
+  <p role="status" class="px-5 py-3 text-sm text-base-content/60"></p>
+  <ul id="search-results" class="text-sm"></ul>
+</dialog>
+<div class="md:grid md:grid-cols-[12rem_minmax(0,1fr)] gap-8">
+  <aside class="hidden md:block sticky top-6 self-start max-h-[90vh] overflow-auto border-r border-base-300">
+    <div class="mb-5">
+<button type="button" data-search-open hidden aria-haspopup="dialog" aria-controls="docs-search"
+        class="btn btn-sm btn-ghost border-base-300 flex-nowrap whitespace-nowrap text-sm font-normal">
+  <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+    <circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/>
+  </svg>
+  Search docs <kbd class="hidden md:inline ml-3 text-base-content/50">/</kbd>
+</button>
+</div>
+    
+<nav aria-label="Documentation" class="docs-nav text-sm">
+  
+  <h2 class="mb-1 px-3 text-xs uppercase tracking-wider font-semibold text-base-content/50 ">Documentation</h2>
+  
+  <a href="docs.html" >Getting started</a>
+  
+  <a href="feeds.html">Feed directory ↗</a>
+  
+  <h2 class="mb-1 px-3 text-xs uppercase tracking-wider font-semibold text-base-content/50 mt-5">Reference</h2>
+  
+  <a href="docs-api.html" >JSON API</a>
+  
+  <a href="docs-rss.html" >RSS</a>
+  
+  
+  
+  <h2 class="mb-1 px-3 text-xs uppercase tracking-wider font-semibold text-base-content/50 mt-5">Notification guides</h2>
+  
+  <a href="docs-teams.html" >Microsoft Teams</a>
+  
+  <a href="docs-slack.html" >Slack</a>
+  
+  
+  
+  <h2 class="mb-1 px-3 text-xs uppercase tracking-wider font-semibold text-base-content/50 mt-5">Usage examples</h2>
+  
+  <a href="docs-curl.html" >curl + jq</a>
+  
+  <a href="docs-python.html" aria-current="page">Python</a>
+  
+  <a href="docs-powershell.html" >PowerShell</a>
+  
+  
+  
+  <h2 class="mb-1 px-3 text-xs uppercase tracking-wider font-semibold text-base-content/50 mt-5">About the data</h2>
+  
+  <a href="docs-sources.html" >Data sources</a>
+  
+  <a href="docs-resources.html" >External resources</a>
+  
+  
+  
+</nav>
+
+  </aside>
+  <div class="md:hidden mb-6 border-b border-base-300 pb-3">
+    <div class="float-right">
+<button type="button" data-search-open hidden aria-haspopup="dialog" aria-controls="docs-search"
+        class="btn btn-sm btn-ghost border-base-300 flex-nowrap whitespace-nowrap text-sm font-normal">
+  <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+    <circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/>
+  </svg>
+  Search docs <kbd class="hidden md:inline ml-3 text-base-content/50">/</kbd>
+</button>
+</div>
+    <details class="py-1.5">
+      <summary class="cursor-pointer text-sm font-semibold">Documentation menu</summary>
+      <div class="pt-4">
+<nav aria-label="Documentation" class="docs-nav text-sm">
+  
+  <h2 class="mb-1 px-3 text-xs uppercase tracking-wider font-semibold text-base-content/50 ">Documentation</h2>
+  
+  <a href="docs.html" >Getting started</a>
+  
+  <a href="feeds.html">Feed directory ↗</a>
+  
+  <h2 class="mb-1 px-3 text-xs uppercase tracking-wider font-semibold text-base-content/50 mt-5">Reference</h2>
+  
+  <a href="docs-api.html" >JSON API</a>
+  
+  <a href="docs-rss.html" >RSS</a>
+  
+  
+  
+  <h2 class="mb-1 px-3 text-xs uppercase tracking-wider font-semibold text-base-content/50 mt-5">Notification guides</h2>
+  
+  <a href="docs-teams.html" >Microsoft Teams</a>
+  
+  <a href="docs-slack.html" >Slack</a>
+  
+  
+  
+  <h2 class="mb-1 px-3 text-xs uppercase tracking-wider font-semibold text-base-content/50 mt-5">Usage examples</h2>
+  
+  <a href="docs-curl.html" >curl + jq</a>
+  
+  <a href="docs-python.html" aria-current="page">Python</a>
+  
+  <a href="docs-powershell.html" >PowerShell</a>
+  
+  
+  
+  <h2 class="mb-1 px-3 text-xs uppercase tracking-wider font-semibold text-base-content/50 mt-5">About the data</h2>
+  
+  <a href="docs-sources.html" >Data sources</a>
+  
+  <a href="docs-resources.html" >External resources</a>
+  
+  
+  
+</nav>
+</div>
+    </details>
+  </div>
+  <article class="docs-article min-w-0">
+    <h1 class="text-2xl sm:text-3xl font-bold tracking-tight mb-5">Python</h1>
+    
+    <div class="flex flex-col gap-4">
+      <div>
+        <h2 id="fetch-the-feed-and-print-exploited-cves-per-os-version" class="text-sm text-base-content/60 mb-2">Fetch the feed and print exploited CVEs per OS version:</h2>
+        <pre><code class="language-python">import requests
+
+FEED_URL = "https://wofa.jtucker.me.uk/v1/windows_data_feed.json"
+
+feed = requests.get(FEED_URL, timeout=30).json()
+
+for os_entry in feed["OSVersions"]:
+    latest = os_entry["Latest"]
+    exploited = latest.get("ActivelyExploitedCVEs", [])
+    print(f"{os_entry['OSVersion']}: {len(exploited)} exploited CVEs")
+    for cve in exploited:
+        print(f"  {cve}")</code></pre>
+      </div>
+      <div>
+        <h2 id="detect-feed-changes-by-polling-the-metadata-hash" class="text-sm text-base-content/60 mb-2">Detect feed changes by polling the metadata hash:</h2>
+        <pre><code class="language-python">import requests, time
+
+METADATA_URL = "https://wofa.jtucker.me.uk/metadata.json"
+
+FEED_URL = "https://wofa.jtucker.me.uk/v1/windows_data_feed.json"
+etag = last_hash = None
+
+while True:
+    headers = {"If-None-Match": etag} if etag else {}
+    response = requests.get(METADATA_URL, headers=headers, timeout=10)
+    response.raise_for_status()
+    if response.status_code != 304:
+        if response.json()["UpdateHash"] != last_hash:
+            download = requests.get(FEED_URL, timeout=60)
+            download.raise_for_status()
+            feed = download.json()
+            # Process the feed before saving its hash.
+            print(f"Feed updated! New hash: {feed['UpdateHash'][:12]}")
+            last_hash = feed["UpdateHash"]
+        etag = response.headers.get("ETag")
+    time.sleep(3600)</code></pre>
+      </div>
+      <div>
+        <h2 id="search-the-cve-index-for-cisa-kev-entries" class="text-sm text-base-content/60 mb-2">Search the CVE index for CISA KEV entries:</h2>
+        <pre><code class="language-python">import requests
+
+INDEX_URL = "https://wofa.jtucker.me.uk/v1/cve_index.json"
+
+index = requests.get(INDEX_URL, timeout=30).json()
+
+kev_cves = {
+    cve_id: data
+    for cve_id, data in index.items()
+    if data.get("in_kev")
+}
+
+print(f"CISA KEV CVEs in current feed: {len(kev_cves)}")
+for cve_id, data in sorted(kev_cves.items()):
+    versions = [a["os"] for a in data["affected"]]
+    print(f"  {cve_id} ({data['severity']}) — {', '.join(set(versions))}")</code></pre>
+      </div>
+    </div>
+
+  </article>
+</div>
+
+    </main>
+
+    <footer class="border-t border-base-300 py-5 px-6 text-center text-xs text-base-content/40">
+      Windows Organized Feed for Admins &nbsp;·&nbsp;
+      Data from <a href="https://api.msrc.microsoft.com" class="link link-hover">MSRC</a> and
+      <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog" class="link link-hover">CISA KEV</a>
+      &nbsp;·&nbsp;
+      <a href="v1/windows_data_feed.json" class="link link-hover">JSON feed</a> &nbsp;·&nbsp;
+      <a href="windows_release_feed.rss" class="link link-hover">RSS</a>
+      &nbsp;·&nbsp;
+      <a href="https://github.com/Josh-Tucker/WOFA" class="link link-hover">GitHub</a>
+      &nbsp;·&nbsp;
+      Inspired by <a href="https://sofa.macadmins.io" class="link link-hover">SOFA</a>
+    </footer>
+
+  </div><!-- /drawer-content -->
+
+  <!-- Mobile drawer sidebar -->
+  <div class="drawer-side z-50">
+    <label for="nav-drawer" class="drawer-overlay"></label>
+    <nav class="menu bg-base-200 min-h-full w-64 p-4 gap-1">
+
+      <a class="font-bold text-base mb-2 hover:no-underline" href="index.html">
+        <img src="wofa.svg" alt="WOFA" width="58" height="16">
+      </a>
+
+      
+      
+      <div x-data="{ open: false }">
+        <button class="flex items-center justify-between w-full px-3 py-2 rounded-lg text-sm font-medium
+                       text-base-content/60
+                       hover:bg-base-300"
+                @click="open = !open">
+          Windows 11
+          <svg class="w-3 h-3 transition-transform duration-150" :class="{ 'rotate-180': open }"
+               fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/>
+          </svg>
+        </button>
+        <ul x-show="open" class="pl-3 mt-0.5 space-y-0.5">
+          
+          <li>
+            <a href="windows-11-26h2.html"
+               class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                      text-base-content/60">
+              26H2
+            </a>
+          </li>
+          
+          <li>
+            <a href="windows-11-26h1.html"
+               class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                      text-base-content/60">
+              26H1
+            </a>
+          </li>
+          
+          <li>
+            <a href="windows-11-25h2.html"
+               class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                      text-base-content/60">
+              25H2
+            </a>
+          </li>
+          
+          <li>
+            <a href="windows-11-24h2.html"
+               class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                      text-base-content/60">
+              24H2
+            </a>
+          </li>
+          
+          <li>
+            <a href="windows-11-23h2.html"
+               class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                      text-base-content/60">
+              23H2
+            </a>
+          </li>
+          
+        </ul>
+      </div>
+      
+      
+      <div x-data="{ open: false }">
+        <button class="flex items-center justify-between w-full px-3 py-2 rounded-lg text-sm font-medium
+                       text-base-content/60
+                       hover:bg-base-300"
+                @click="open = !open">
+          Windows 10
+          <svg class="w-3 h-3 transition-transform duration-150" :class="{ 'rotate-180': open }"
+               fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/>
+          </svg>
+        </button>
+        <ul x-show="open" class="pl-3 mt-0.5 space-y-0.5">
+          
+          <li>
+            <a href="windows-10-1809.html"
+               class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                      text-base-content/60">
+              1809
+            </a>
+          </li>
+          
+          <li>
+            <a href="windows-10-1607.html"
+               class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                      text-base-content/60">
+              1607
+            </a>
+          </li>
+          
+          <li>
+            <a href="windows-10-22h2.html"
+               class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                      text-base-content/60">
+              22H2
+            </a>
+          </li>
+          
+          <li>
+            <a href="windows-10-21h2.html"
+               class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                      text-base-content/60">
+              21H2
+            </a>
+          </li>
+          
+        </ul>
+      </div>
+      
+      
+      <div x-data="{ open: false }">
+        <button class="flex items-center justify-between w-full px-3 py-2 rounded-lg text-sm font-medium
+                       text-base-content/60
+                       hover:bg-base-300"
+                @click="open = !open">
+          Windows Server
+          <svg class="w-3 h-3 transition-transform duration-150" :class="{ 'rotate-180': open }"
+               fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/>
+          </svg>
+        </button>
+        <ul x-show="open" class="pl-3 mt-0.5 space-y-0.5">
+          
+          <li>
+            <a href="windows-server-2025.html"
+               class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                      text-base-content/60">
+              2025
+            </a>
+          </li>
+          
+          <li>
+            <a href="windows-server-2022.html"
+               class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                      text-base-content/60">
+              2022
+            </a>
+          </li>
+          
+          <li>
+            <a href="windows-server-2019.html"
+               class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                      text-base-content/60">
+              2019
+            </a>
+          </li>
+          
+          <li>
+            <a href="windows-server-2016.html"
+               class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                      text-base-content/60">
+              2016
+            </a>
+          </li>
+          
+          <li>
+            <a href="windows-server-2012.html"
+               class="block px-3 py-1.5 rounded-md text-sm hover:bg-base-300 hover:no-underline
+                      text-base-content/60">
+              2012
+            </a>
+          </li>
+          
+        </ul>
+      </div>
+      
+
+      <a href="cve-search.html"
+         class="px-3 py-2 rounded-lg text-sm font-medium hover:bg-base-300 hover:no-underline
+                text-base-content/60">
+        CVE Search
+      </a>
+      <a href="feeds.html"
+         class="px-3 py-2 rounded-lg text-sm font-medium hover:bg-base-300 hover:no-underline
+                text-base-content/60">
+        Feeds
+      </a>
+      <a href="docs.html"
+         class="px-3 py-2 rounded-lg text-sm font-medium hover:bg-base-300 hover:no-underline
+                text-base-content">
+        Documentation
+      </a>
+
+      <div class="mt-4 pt-4 border-t border-base-300 flex items-center gap-2">
+        <a href="v1/windows_data_feed.json" class="btn btn-ghost btn-xs text-base-content/50 hover:text-base-content" title="JSON Feed">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+          JSON
+        </a>
+        <a href="windows_release_feed.rss" class="btn btn-ghost btn-xs text-base-content/50 hover:text-base-content" title="RSS Feed">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 5c7.18 0 13 5.82 13 13M6 11a7 7 0 017 7M6 17a1 1 0 110 2 1 1 0 010-2z"/></svg>
+          RSS
+        </a>
+      </div>
+
+    </nav>
+  </div><!-- /drawer-side -->
+
+</div><!-- /drawer -->
+
+</body>
+</html>

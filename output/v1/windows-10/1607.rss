@@ -1,0 +1,369 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>WOFA — Windows 10 1607 updates</title>
+    <link>https://wofa.jtucker.me.uk/windows-10-1607.html</link>
+    <description>Windows release history including monthly updates, out-of-band fixes and previews.</description>
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <generator>python-feedgen</generator>
+    <language>en</language>
+    <lastBuildDate>Mon, 28 Dec 2026 07:48:41 +0000</lastBuildDate>
+    <item>
+      <title>Windows 10 1607 - December 2026 Out-of-Band (KB5143581)</title>
+      <link>https://support.microsoft.com/help/5143581</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 1607 - December 2026 Out-of-Band (KB5143581)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-10&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.9784&lt;/p&gt;&lt;p&gt;CVEs addressed: 1&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-105519&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5143581"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5143581#windows-10-1607</guid>
+      <pubDate>Wed, 09 Dec 2026 23:59:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 1607 - December 2026 Security Update (KB5134786)</title>
+      <link>https://support.microsoft.com/help/5134786</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 1607 - December 2026 Security Update (KB5134786)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-08&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.9782&lt;/p&gt;&lt;p&gt;CVEs addressed: 539&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5134786"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5134786#windows-10-1607</guid>
+      <pubDate>Mon, 07 Dec 2026 23:59:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 1607 - November 2026 Security Update (KB5131291)</title>
+      <link>https://support.microsoft.com/help/5131291</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 1607 - November 2026 Security Update (KB5131291)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-11-10&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.9688&lt;/p&gt;&lt;p&gt;CVEs addressed: 460&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5131291"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5131291#windows-10-1607</guid>
+      <pubDate>Mon, 09 Nov 2026 23:59:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 1607 - October 2026 Out-of-Band (KB5134123)</title>
+      <link>https://support.microsoft.com/help/5134123</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 1607 - October 2026 Out-of-Band (KB5134123)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-10-26&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.9615&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5134123"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5134123#windows-10-1607</guid>
+      <pubDate>Sun, 25 Oct 2026 23:59:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 1607 - October 2026 Security Update (KB5126868)</title>
+      <link>https://support.microsoft.com/help/5126868</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 1607 - October 2026 Security Update (KB5126868)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-10-13&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.9612&lt;/p&gt;&lt;p&gt;CVEs addressed: 749&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-96951&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5126868"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5126868#windows-10-1607</guid>
+      <pubDate>Mon, 12 Oct 2026 23:59:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 1607 - September 2026 Out-of-Band (KB5129239)</title>
+      <link>https://support.microsoft.com/help/5129239</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 1607 - September 2026 Out-of-Band (KB5129239)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-09-14&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.9514&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5129239"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5129239#windows-10-1607</guid>
+      <pubDate>Sun, 13 Sep 2026 23:59:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 1607 - September 2026 Security Update (KB5123099)</title>
+      <link>https://support.microsoft.com/help/5123099</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 1607 - September 2026 Security Update (KB5123099)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-09-08&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.9512&lt;/p&gt;&lt;p&gt;CVEs addressed: 574&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-85880&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5123099"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5123099#windows-10-1607</guid>
+      <pubDate>Mon, 07 Sep 2026 23:59:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 1607 - August 2026 Security Update (KB5120418)</title>
+      <link>https://support.microsoft.com/help/5120418</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 1607 - August 2026 Security Update (KB5120418)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-08-11&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.9418&lt;/p&gt;&lt;p&gt;CVEs addressed: 147&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-68820&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5120418"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5120418#windows-10-1607</guid>
+      <pubDate>Mon, 10 Aug 2026 23:59:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 1607 - July 2026 Security Update (KB5099535)</title>
+      <link>https://support.microsoft.com/help/5099535</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 1607 - July 2026 Security Update (KB5099535)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-07-14&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.9339&lt;/p&gt;&lt;p&gt;CVEs addressed: 250&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (2):&lt;/strong&gt; CVE-2026-32202, CVE-2026-56155&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5099535"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5099535#windows-10-1607</guid>
+      <pubDate>Mon, 13 Jul 2026 23:59:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 1607 - June 2026 Security Update (KB5094122)</title>
+      <link>https://support.microsoft.com/help/5094122</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 1607 - June 2026 Security Update (KB5094122)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-06-09&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.9234&lt;/p&gt;&lt;p&gt;CVEs addressed: 73&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5094122"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5094122#windows-10-1607</guid>
+      <pubDate>Mon, 08 Jun 2026 23:59:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 1607 - May 2026 Security Update (KB5087537)</title>
+      <link>https://support.microsoft.com/help/5087537</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 1607 - May 2026 Security Update (KB5087537)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-05-12&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.9140&lt;/p&gt;&lt;p&gt;CVEs addressed: 44&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5087537"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5087537#windows-10-1607</guid>
+      <pubDate>Mon, 11 May 2026 23:59:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 1607 - April 2026 Out-of-Band (KB5091572)</title>
+      <link>https://support.microsoft.com/help/5091572</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 1607 - April 2026 Out-of-Band (KB5091572)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-04-19&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.9062&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5091572"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5091572#windows-10-1607</guid>
+      <pubDate>Sat, 18 Apr 2026 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 1607 - April 2026 Security Update (KB5082198)</title>
+      <link>https://support.microsoft.com/help/5082198</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 1607 - April 2026 Security Update (KB5082198)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-04-14&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.9060&lt;/p&gt;&lt;p&gt;CVEs addressed: 78&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-33824&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5082198"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5082198#windows-10-1607</guid>
+      <pubDate>Mon, 13 Apr 2026 23:59:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 1607 - March 2026 Security Update (KB5078938)</title>
+      <link>https://support.microsoft.com/help/5078938</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 1607 - March 2026 Security Update (KB5078938)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-03-10&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.8957&lt;/p&gt;&lt;p&gt;CVEs addressed: 35&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5078938"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5078938#windows-10-1607</guid>
+      <pubDate>Mon, 09 Mar 2026 23:59:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 1607 - February 2026 Security Update (KB5075999)</title>
+      <link>https://support.microsoft.com/help/5075999</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 1607 - February 2026 Security Update (KB5075999)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-02-10&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.8868&lt;/p&gt;&lt;p&gt;CVEs addressed: 20&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (5):&lt;/strong&gt; CVE-2026-21510, CVE-2026-21513, CVE-2026-21519, CVE-2026-21525, CVE-2026-21533&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5075999"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5075999#windows-10-1607</guid>
+      <pubDate>Mon, 09 Feb 2026 23:59:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 10 1607 - January 2026 Security Update (KB5073722)</title>
+      <link>https://support.microsoft.com/help/5073722</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 10 1607 - January 2026 Security Update (KB5073722)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-13&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.8783&lt;/p&gt;&lt;p&gt;CVEs addressed: 50&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-20805&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5073722"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5073722#windows-10-1607</guid>
+      <pubDate>Mon, 12 Jan 2026 23:59:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 1607 - Build 14393.3659 (KB4550947)</title>
+      <link>https://support.microsoft.com/help/4550947</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 1607 - Build 14393.3659 (KB4550947)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2020-04-21&lt;/p&gt;&lt;p&gt;Build: 14393.3659&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4550947"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-1607:2020-04-21:14393.3659:4550947</guid>
+      <pubDate>Mon, 20 Apr 2020 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 1607 - Build 14393.3595 (KB4541329)</title>
+      <link>https://support.microsoft.com/help/4541329</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 1607 - Build 14393.3595 (KB4541329)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2020-03-17&lt;/p&gt;&lt;p&gt;Build: 14393.3595&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4541329"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-1607:2020-03-17:14393.3595:4541329</guid>
+      <pubDate>Mon, 16 Mar 2020 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 1607 - Build 14393.3542 (KB4537806)</title>
+      <link>https://support.microsoft.com/help/4537806</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 1607 - Build 14393.3542 (KB4537806)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2020-02-25&lt;/p&gt;&lt;p&gt;Build: 14393.3542&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4537806"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-1607:2020-02-25:14393.3542:4537806</guid>
+      <pubDate>Mon, 24 Feb 2020 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 1607 - Build 14393.3474 (KB4534307)</title>
+      <link>https://support.microsoft.com/help/4534307</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 1607 - Build 14393.3474 (KB4534307)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2020-01-23&lt;/p&gt;&lt;p&gt;Build: 14393.3474&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4534307"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-1607:2020-01-23:14393.3474:4534307</guid>
+      <pubDate>Wed, 22 Jan 2020 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 1607 - Build 14393.3300 (KB4519979)</title>
+      <link>https://support.microsoft.com/help/4519979</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 1607 - Build 14393.3300 (KB4519979)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2019-10-15&lt;/p&gt;&lt;p&gt;Build: 14393.3300&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4519979"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-1607:2019-10-15:14393.3300:4519979</guid>
+      <pubDate>Mon, 14 Oct 2019 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 1607 - Build 14393.3242 (KB4516061)</title>
+      <link>https://support.microsoft.com/help/4516061</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 1607 - Build 14393.3242 (KB4516061)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2019-09-24&lt;/p&gt;&lt;p&gt;Build: 14393.3242&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4516061"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-1607:2019-09-24:14393.3242:4516061</guid>
+      <pubDate>Mon, 23 Sep 2019 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 1607 - Build 14393.3181 (KB4512495)</title>
+      <link>https://support.microsoft.com/help/4512495</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 1607 - Build 14393.3181 (KB4512495)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2019-08-17&lt;/p&gt;&lt;p&gt;Build: 14393.3181&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4512495"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-1607:2019-08-17:14393.3181:4512495</guid>
+      <pubDate>Fri, 16 Aug 2019 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 1607 - Build 14393.3115 (KB4507459)</title>
+      <link>https://support.microsoft.com/help/4507459</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 1607 - Build 14393.3115 (KB4507459)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2019-07-16&lt;/p&gt;&lt;p&gt;Build: 14393.3115&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4507459"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-1607:2019-07-16:14393.3115:4507459</guid>
+      <pubDate>Tue, 16 Jul 2019 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 1607 - Build 14393.3053 (KB4503294)</title>
+      <link>https://support.microsoft.com/help/4503294</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 1607 - Build 14393.3053 (KB4503294)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2019-06-18&lt;/p&gt;&lt;p&gt;Build: 14393.3053&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4503294"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-1607:2019-06-18:14393.3053:4503294</guid>
+      <pubDate>Mon, 17 Jun 2019 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 1607 - Build 14393.2999 (KB4499177)</title>
+      <link>https://support.microsoft.com/help/4499177</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 1607 - Build 14393.2999 (KB4499177)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2019-05-23&lt;/p&gt;&lt;p&gt;Build: 14393.2999&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4499177"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-1607:2019-05-23:14393.2999:4499177</guid>
+      <pubDate>Thu, 23 May 2019 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 1607 - Build 14393.2941 (KB4493473)</title>
+      <link>https://support.microsoft.com/help/4493473</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 1607 - Build 14393.2941 (KB4493473)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2019-04-25&lt;/p&gt;&lt;p&gt;Build: 14393.2941&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4493473"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-1607:2019-04-25:14393.2941:4493473</guid>
+      <pubDate>Thu, 25 Apr 2019 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 1607 - Build 14393.2879 (KB4489889)</title>
+      <link>https://support.microsoft.com/help/4489889</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 1607 - Build 14393.2879 (KB4489889)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2019-03-19&lt;/p&gt;&lt;p&gt;Build: 14393.2879&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4489889"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-1607:2019-03-19:14393.2879:4489889</guid>
+      <pubDate>Tue, 19 Mar 2019 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 1607 - Build 14393.2828 (KB4487006)</title>
+      <link>https://support.microsoft.com/help/4487006</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 1607 - Build 14393.2828 (KB4487006)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2019-02-19&lt;/p&gt;&lt;p&gt;Build: 14393.2828&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4487006"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-1607:2019-02-19:14393.2828:4487006</guid>
+      <pubDate>Tue, 19 Feb 2019 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 1607 - Build 14393.2759 (KB4480977)</title>
+      <link>https://support.microsoft.com/help/4480977</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 1607 - Build 14393.2759 (KB4480977)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2019-01-17&lt;/p&gt;&lt;p&gt;Build: 14393.2759&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4480977"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-1607:2019-01-17:14393.2759:4480977</guid>
+      <pubDate>Thu, 17 Jan 2019 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 1607 - Build 14393.2639 (KB4467684)</title>
+      <link>https://support.microsoft.com/help/4467684</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 1607 - Build 14393.2639 (KB4467684)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2018-11-27&lt;/p&gt;&lt;p&gt;Build: 14393.2639&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4467684"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-1607:2018-11-27:14393.2639:4467684</guid>
+      <pubDate>Tue, 27 Nov 2018 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 1607 - Build 14393.2580 (KB4462928)</title>
+      <link>https://support.microsoft.com/help/4462928</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 1607 - Build 14393.2580 (KB4462928)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2018-10-18&lt;/p&gt;&lt;p&gt;Build: 14393.2580&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4462928"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-1607:2018-10-18:14393.2580:4462928</guid>
+      <pubDate>Thu, 18 Oct 2018 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 1607 - Build 14393.2515 (KB4457127)</title>
+      <link>https://support.microsoft.com/help/4457127</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 1607 - Build 14393.2515 (KB4457127)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2018-09-20&lt;/p&gt;&lt;p&gt;Build: 14393.2515&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4457127"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-1607:2018-09-20:14393.2515:4457127</guid>
+      <pubDate>Thu, 20 Sep 2018 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 1607 - Build 14393.2457 (KB4343884)</title>
+      <link>https://support.microsoft.com/help/4343884</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 1607 - Build 14393.2457 (KB4343884)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2018-08-30&lt;/p&gt;&lt;p&gt;Build: 14393.2457&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4343884"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-1607:2018-08-30:14393.2457:4343884</guid>
+      <pubDate>Thu, 30 Aug 2018 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 1607 - Build 14393.2395 (KB4338822)</title>
+      <link>https://support.microsoft.com/help/4338822</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 1607 - Build 14393.2395 (KB4338822)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2018-07-24&lt;/p&gt;&lt;p&gt;Build: 14393.2395&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4338822"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-1607:2018-07-24:14393.2395:4338822</guid>
+      <pubDate>Tue, 24 Jul 2018 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 1607 - Build 14393.2339 (KB4284833)</title>
+      <link>https://support.microsoft.com/help/4284833</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 1607 - Build 14393.2339 (KB4284833)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2018-06-21&lt;/p&gt;&lt;p&gt;Build: 14393.2339&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4284833"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-1607:2018-06-21:14393.2339:4284833</guid>
+      <pubDate>Thu, 21 Jun 2018 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 1607 - Build 14393.2273 (KB4103720)</title>
+      <link>https://support.microsoft.com/help/4103720</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 1607 - Build 14393.2273 (KB4103720)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2018-05-17&lt;/p&gt;&lt;p&gt;Build: 14393.2273&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4103720"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-1607:2018-05-17:14393.2273:4103720</guid>
+      <pubDate>Thu, 17 May 2018 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 1607 - Build 14393.2214 (KB4093120)</title>
+      <link>https://support.microsoft.com/help/4093120</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 1607 - Build 14393.2214 (KB4093120)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2018-04-17&lt;/p&gt;&lt;p&gt;Build: 14393.2214&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4093120"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-1607:2018-04-17:14393.2214:4093120</guid>
+      <pubDate>Tue, 17 Apr 2018 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 1607 - Build 14393.2155 (KB4088889)</title>
+      <link>https://support.microsoft.com/help/4088889</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 1607 - Build 14393.2155 (KB4088889)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2018-03-22&lt;/p&gt;&lt;p&gt;Build: 14393.2155&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4088889"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-1607:2018-03-22:14393.2155:4088889</guid>
+      <pubDate>Thu, 22 Mar 2018 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 1607 - Build 14393.2097 (KB4077525)</title>
+      <link>https://support.microsoft.com/help/4077525</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 1607 - Build 14393.2097 (KB4077525)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2018-02-22&lt;/p&gt;&lt;p&gt;Build: 14393.2097&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4077525"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-1607:2018-02-22:14393.2097:4077525</guid>
+      <pubDate>Thu, 22 Feb 2018 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 1607 - Build 14393.2035 (KB4057142)</title>
+      <link>https://support.microsoft.com/help/4057142</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 1607 - Build 14393.2035 (KB4057142)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2018-01-17&lt;/p&gt;&lt;p&gt;Build: 14393.2035&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4057142"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-1607:2018-01-17:14393.2035:4057142</guid>
+      <pubDate>Wed, 17 Jan 2018 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 1607 - Build 14393.1914 (KB4051033)</title>
+      <link>https://support.microsoft.com/help/4051033</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 1607 - Build 14393.1914 (KB4051033)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2017-11-27&lt;/p&gt;&lt;p&gt;Build: 14393.1914&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4051033"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-1607:2017-11-27:14393.1914:4051033</guid>
+      <pubDate>Mon, 27 Nov 2017 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 1607 - Build 14393.1794 (KB4041688)</title>
+      <link>https://support.microsoft.com/help/4041688</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 1607 - Build 14393.1794 (KB4041688)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2017-10-17&lt;/p&gt;&lt;p&gt;Build: 14393.1794&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4041688"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-1607:2017-10-17:14393.1794:4041688</guid>
+      <pubDate>Tue, 17 Oct 2017 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 1607 - Build 14393.1737 (KB4038801)</title>
+      <link>https://support.microsoft.com/help/4038801</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 1607 - Build 14393.1737 (KB4038801)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2017-09-28&lt;/p&gt;&lt;p&gt;Build: 14393.1737&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4038801"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-1607:2017-09-28:14393.1737:4038801</guid>
+      <pubDate>Thu, 28 Sep 2017 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 1607 - Build 14393.1613 (KB4034661)</title>
+      <link>https://support.microsoft.com/help/4034661</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 1607 - Build 14393.1613 (KB4034661)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2017-08-16&lt;/p&gt;&lt;p&gt;Build: 14393.1613&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4034661"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-1607:2017-08-16:14393.1613:4034661</guid>
+      <pubDate>Wed, 16 Aug 2017 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 1607 - Build 14393.1532 (KB4025334)</title>
+      <link>https://support.microsoft.com/help/4025334</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 1607 - Build 14393.1532 (KB4025334)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2017-07-18&lt;/p&gt;&lt;p&gt;Build: 14393.1532&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4025334"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-1607:2017-07-18:14393.1532:4025334</guid>
+      <pubDate>Tue, 18 Jul 2017 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 1607 - Build 14393.1378 (KB4022723)</title>
+      <link>https://support.microsoft.com/help/4022723</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 1607 - Build 14393.1378 (KB4022723)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2017-06-27&lt;/p&gt;&lt;p&gt;Build: 14393.1378&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/4022723"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-1607:2017-06-27:14393.1378:4022723</guid>
+      <pubDate>Tue, 27 Jun 2017 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 1607 - Build 14393.479 (KB3201845)</title>
+      <link>https://support.microsoft.com/help/3201845</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 1607 - Build 14393.479 (KB3201845)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2016-12-09&lt;/p&gt;&lt;p&gt;Build: 14393.479&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/3201845"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-1607:2016-12-09:14393.479:3201845</guid>
+      <pubDate>Fri, 09 Dec 2016 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 1607 - Build 14393.351 (KB3197954)</title>
+      <link>https://support.microsoft.com/help/3197954</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 1607 - Build 14393.351 (KB3197954)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2016-10-27&lt;/p&gt;&lt;p&gt;Build: 14393.351&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/3197954"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-1607:2016-10-27:14393.351:3197954</guid>
+      <pubDate>Thu, 27 Oct 2016 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 1607 - Build 14393.222 (KB3194496)</title>
+      <link>https://support.microsoft.com/help/3194496</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 1607 - Build 14393.222 (KB3194496)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2016-09-29&lt;/p&gt;&lt;p&gt;Build: 14393.222&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/3194496"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-1607:2016-09-29:14393.222:3194496</guid>
+      <pubDate>Thu, 29 Sep 2016 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 10 1607 - Build 14393.82 (KB3176934)</title>
+      <link>https://support.microsoft.com/help/3176934</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 10 1607 - Build 14393.82 (KB3176934)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2016-08-23&lt;/p&gt;&lt;p&gt;Build: 14393.82&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/3176934"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-10-1607:2016-08-23:14393.82:3176934</guid>
+      <pubDate>Tue, 23 Aug 2016 00:00:00 +0000</pubDate>
+    </item>
+  </channel>
+</rss>

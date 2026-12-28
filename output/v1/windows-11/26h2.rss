@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>WOFA — Windows 11 26H2 updates</title>
+    <link>https://wofa.jtucker.me.uk/windows-11-26h2.html</link>
+    <description>Windows release history including monthly updates, out-of-band fixes and previews.</description>
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <generator>python-feedgen</generator>
+    <language>en</language>
+    <lastBuildDate>Mon, 28 Dec 2026 07:48:40 +0000</lastBuildDate>
+    <item>
+      <title>Windows 11 26H2 - December 2026 Out-of-Band (KB5143899)</title>
+      <link>https://support.microsoft.com/help/5143899</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 26H2 - December 2026 Out-of-Band (KB5143899)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-11&lt;/p&gt;&lt;p&gt;Build: 10.0.26300.10253&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5143899"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5143899#windows-11-26h2</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 11 26H2 - December 2026 Out-of-Band (KB5143579)</title>
+      <link>https://support.microsoft.com/help/5143579</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 26H2 - December 2026 Out-of-Band (KB5143579)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-10&lt;/p&gt;&lt;p&gt;Build: 10.0.26300.10251&lt;/p&gt;&lt;p&gt;CVEs addressed: 1&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-105519&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5143579"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5143579#windows-11-26h2</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 11 26H2 - December 2026 Security Update (KB5135566)</title>
+      <link>https://support.microsoft.com/help/5135566</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 26H2 - December 2026 Security Update (KB5135566)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-08&lt;/p&gt;&lt;p&gt;Build: 10.0.26300.10248&lt;/p&gt;&lt;p&gt;CVEs addressed: 722&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-145705&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5135566"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5135566#windows-11-26h2</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 11 26H2 - Build 26300.10075 (KB5132057)</title>
+      <link>https://support.microsoft.com/help/5132057</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 11 26H2 - Build 26300.10075 (KB5132057)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-11-19&lt;/p&gt;&lt;p&gt;Build: 26300.10075&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5132057"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-11-26h2:2026-11-19:26300.10075:5132057</guid>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 11 26H2 - November 2026 Security Update (KB5132061)</title>
+      <link>https://support.microsoft.com/help/5132061</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 26H2 - November 2026 Security Update (KB5132061)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-11-10&lt;/p&gt;&lt;p&gt;Build: 10.0.26300.9974&lt;/p&gt;&lt;p&gt;CVEs addressed: 604&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-111497&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5132061"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5132061#windows-11-26h2</guid>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 11 26H2 - Build 26300.9818 (KB5127936)</title>
+      <link>https://support.microsoft.com/help/5127936</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 11 26H2 - Build 26300.9818 (KB5127936)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-10-28&lt;/p&gt;&lt;p&gt;Build: 26300.9818&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5127936"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-11-26h2:2026-10-28:26300.9818:5127936</guid>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 11 26H2 - October 2026 Out-of-Band (KB5134133)</title>
+      <link>https://support.microsoft.com/help/5134133</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 26H2 - October 2026 Out-of-Band (KB5134133)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-10-26&lt;/p&gt;&lt;p&gt;Build: 10.0.26300.9725&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5134133"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5134133#windows-11-26h2</guid>
+      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 11 26H2 - October 2026 Security Update (KB5127648)</title>
+      <link>https://support.microsoft.com/help/5127648</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 26H2 - October 2026 Security Update (KB5127648)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-10-13&lt;/p&gt;&lt;p&gt;Build: 10.0.26300.9711&lt;/p&gt;&lt;p&gt;CVEs addressed: 1070&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-96951&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5127648"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5127648#windows-11-26h2</guid>
+      <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Non-security preview] Windows 11 26H2 - Build 26300.9550 (KB5124010)</title>
+      <link>https://support.microsoft.com/help/5124010</link>
+      <description>&lt;p&gt;&lt;strong&gt;[Non-security preview] Windows 11 26H2 - Build 26300.9550 (KB5124010)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-09-29&lt;/p&gt;&lt;p&gt;Build: 26300.9550&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5124010"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wofa:preview:windows-11-26h2:2026-09-29:26300.9550:5124010</guid>
+      <pubDate>Tue, 29 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+  </channel>
+</rss>

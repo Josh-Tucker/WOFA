@@ -1,0 +1,17 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [ "UpdateHash", "LastCheck", "OSVersionsTracked", "TotalSecurityReleases", "TotalCVEsTracked", "TotalActivelyExploited" ],
+  "properties": {
+    "UpdateHash": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "LastCheck": { "type": "string", "format": "date-time" },
+    "OSVersionsTracked": { "type": "integer", "minimum": 0 },
+    "TotalSecurityReleases": { "type": "integer", "minimum": 0 },
+    "TotalCVEsTracked": { "type": "integer", "minimum": 0 },
+    "TotalActivelyExploited": { "type": "integer", "minimum": 0 }
+  }
+}

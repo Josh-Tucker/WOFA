@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>WOFA — Out-of-band updates — Windows Server 2025</title>
+    <link>https://wofa.jtucker.me.uk/resources.html#oob</link>
+    <description>WOFA — Out-of-band updates — Windows Server 2025</description>
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <generator>python-feedgen</generator>
+    <language>en</language>
+    <lastBuildDate>Mon, 28 Dec 2026 07:48:43 +0000</lastBuildDate>
+    <item>
+      <title>Windows Server 2025 - December 2026 Out-of-Band (KB5143580)</title>
+      <link>https://support.microsoft.com/help/5143580</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2025 - December 2026 Out-of-Band (KB5143580)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-10&lt;/p&gt;&lt;p&gt;Build: 10.0.26100.34034&lt;/p&gt;&lt;p&gt;CVEs addressed: 1&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-105519&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5143580"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5143580#windows-server-2025/oob</guid>
+      <pubDate>Wed, 09 Dec 2026 23:59:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2025 - November 2026 Out-of-Band (KB5136489)</title>
+      <link>https://support.microsoft.com/help/5136489</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2025 - November 2026 Out-of-Band (KB5136489)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-11-13&lt;/p&gt;&lt;p&gt;Build: 10.0.26100.33828&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5136489"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5136489#windows-server-2025/oob</guid>
+      <pubDate>Thu, 12 Nov 2026 23:59:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2025 - October 2026 Out-of-Band (KB5134137)</title>
+      <link>https://support.microsoft.com/help/5134137</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2025 - October 2026 Out-of-Band (KB5134137)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-10-26&lt;/p&gt;&lt;p&gt;Build: 10.0.26100.33674&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5134137"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5134137#windows-server-2025/oob</guid>
+      <pubDate>Sun, 25 Oct 2026 23:59:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2025 - September 2026 Out-of-Band (KB5129235)</title>
+      <link>https://support.microsoft.com/help/5129235</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2025 - September 2026 Out-of-Band (KB5129235)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-09-14&lt;/p&gt;&lt;p&gt;Build: 10.0.26100.33451&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5129235"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5129235#windows-server-2025/oob</guid>
+      <pubDate>Sun, 13 Sep 2026 23:59:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2025 - April 2026 Out-of-Band (KB5091157)</title>
+      <link>https://support.microsoft.com/help/5091157</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2025 - April 2026 Out-of-Band (KB5091157)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-04-19&lt;/p&gt;&lt;p&gt;Build: 10.0.26100.32698&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5091157"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5091157#windows-server-2025/oob</guid>
+      <pubDate>Sat, 18 Apr 2026 23:59:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2025 - January 2026 Out-of-Band (KB5078135)</title>
+      <link>https://support.microsoft.com/help/5078135</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2025 - January 2026 Out-of-Band (KB5078135)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-24&lt;/p&gt;&lt;p&gt;Build: 10.0.26100.32236&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5078135"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5078135#windows-server-2025/oob</guid>
+      <pubDate>Fri, 23 Jan 2026 23:59:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows Server 2025 - January 2026 Out-of-Band (KB5077793)</title>
+      <link>https://support.microsoft.com/help/5077793</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2025 - January 2026 Out-of-Band (KB5077793)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-17&lt;/p&gt;&lt;p&gt;Build: 10.0.26100.32234&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5077793"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5077793#windows-server-2025/oob</guid>
+      <pubDate>Fri, 16 Jan 2026 23:59:54 +0000</pubDate>
+    </item>
+  </channel>
+</rss>

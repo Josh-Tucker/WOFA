@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>WOFA — Out-of-band updates — Windows 11 23H2</title>
+    <link>https://wofa.jtucker.me.uk/resources.html#oob</link>
+    <description>WOFA — Out-of-band updates — Windows 11 23H2</description>
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <generator>python-feedgen</generator>
+    <language>en</language>
+    <lastBuildDate>Mon, 28 Dec 2026 07:48:43 +0000</lastBuildDate>
+    <item>
+      <title>Windows 11 23H2 - November 2026 Out-of-Band (KB5136483)</title>
+      <link>https://support.microsoft.com/help/5136483</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 23H2 - November 2026 Out-of-Band (KB5136483)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-11-13&lt;/p&gt;&lt;p&gt;Build: 10.0.22631.7714&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5136483"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5136483#windows-11-23h2/oob</guid>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 11 23H2 - October 2026 Out-of-Band (KB5134130)</title>
+      <link>https://support.microsoft.com/help/5134130</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 23H2 - October 2026 Out-of-Band (KB5134130)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-10-26&lt;/p&gt;&lt;p&gt;Build: 10.0.22631.7654&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5134130"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5134130#windows-11-23h2/oob</guid>
+      <pubDate>Sun, 25 Oct 2026 23:59:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 11 23H2 - September 2026 Out-of-Band (KB5129242)</title>
+      <link>https://support.microsoft.com/help/5129242</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 23H2 - September 2026 Out-of-Band (KB5129242)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-09-14&lt;/p&gt;&lt;p&gt;Build: 10.0.22631.7584&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5129242"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5129242#windows-11-23h2/oob</guid>
+      <pubDate>Sun, 13 Sep 2026 23:59:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 11 23H2 - January 2026 Out-of-Band (KB5078132)</title>
+      <link>https://support.microsoft.com/help/5078132</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 23H2 - January 2026 Out-of-Band (KB5078132)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-24&lt;/p&gt;&lt;p&gt;Build: 10.0.22631.6495&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5078132"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5078132#windows-11-23h2/oob</guid>
+      <pubDate>Fri, 23 Jan 2026 23:59:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 11 23H2 - January 2026 Out-of-Band (KB5077797)</title>
+      <link>https://support.microsoft.com/help/5077797</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 23H2 - January 2026 Out-of-Band (KB5077797)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-17&lt;/p&gt;&lt;p&gt;Build: 10.0.22631.6494&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5077797"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5077797#windows-11-23h2/oob</guid>
+      <pubDate>Fri, 16 Jan 2026 23:59:58 +0000</pubDate>
+    </item>
+  </channel>
+</rss>

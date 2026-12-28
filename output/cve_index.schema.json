@@ -1,0 +1,35 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": { "$ref": "#/definitions/entry" },
+  "definitions": {
+    "entry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [ "severity", "cvss_score", "actively_exploited", "in_kev", "affected" ],
+      "properties": {
+        "severity": { "type": [ "string", "null" ] },
+        "cvss_score": { "type": [ "number", "null" ] },
+        "actively_exploited": { "type": "boolean" },
+        "in_kev": { "type": "boolean" },
+        "affected": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/affected" }
+        }
+      }
+    },
+    "affected": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [ "os", "slug", "kb", "release_date", "security_info", "product_version" ],
+      "properties": {
+        "os": { "type": "string" },
+        "slug": { "type": "string" },
+        "kb": { "type": "string" },
+        "release_date": { "type": "string" },
+        "security_info": { "type": "string" },
+        "product_version": { "type": "string" }
+      }
+    }
+  }
+}

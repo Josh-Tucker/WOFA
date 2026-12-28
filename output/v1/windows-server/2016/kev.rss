@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>WOFA — CISA KEV — Windows Server 2016</title>
+    <link>https://wofa.jtucker.me.uk/resources.html#kev</link>
+    <description>WOFA — CISA KEV — Windows Server 2016</description>
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <generator>python-feedgen</generator>
+    <language>en</language>
+    <lastBuildDate>Mon, 28 Dec 2026 07:48:43 +0000</lastBuildDate>
+    <item>
+      <title>[CISA KEV] Windows Server 2016 - December 2026 Out-of-Band (KB5143581) — CVE-2026-105519</title>
+      <link>https://support.microsoft.com/help/5143581</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2016 - December 2026 Out-of-Band (KB5143581)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-10&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.9784&lt;/p&gt;&lt;p&gt;CVEs addressed: 1&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-105519&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5143581"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5143581#windows-server-2016/kev</guid>
+      <pubDate>Wed, 09 Dec 2026 23:59:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2016 - October 2026 Security Update (KB5126868) — CVE-2026-96951</title>
+      <link>https://support.microsoft.com/help/5126868</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2016 - October 2026 Security Update (KB5126868)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-10-13&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.9612&lt;/p&gt;&lt;p&gt;CVEs addressed: 767&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-96951&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5126868"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5126868#windows-server-2016/kev</guid>
+      <pubDate>Mon, 12 Oct 2026 23:59:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2016 - September 2026 Security Update (KB5123099) — CVE-2026-85880</title>
+      <link>https://support.microsoft.com/help/5123099</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2016 - September 2026 Security Update (KB5123099)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-09-08&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.9512&lt;/p&gt;&lt;p&gt;CVEs addressed: 578&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-85880&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5123099"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5123099#windows-server-2016/kev</guid>
+      <pubDate>Mon, 07 Sep 2026 23:59:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2016 - August 2026 Security Update (KB5120418) — CVE-2026-68820</title>
+      <link>https://support.microsoft.com/help/5120418</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2016 - August 2026 Security Update (KB5120418)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-08-11&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.9418&lt;/p&gt;&lt;p&gt;CVEs addressed: 165&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-68820&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5120418"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5120418#windows-server-2016/kev</guid>
+      <pubDate>Mon, 10 Aug 2026 23:59:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2016 - July 2026 Security Update (KB5099535) — CVE-2026-32202, CVE-2026-56155</title>
+      <link>https://support.microsoft.com/help/5099535</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2016 - July 2026 Security Update (KB5099535)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-07-14&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.9339&lt;/p&gt;&lt;p&gt;CVEs addressed: 250&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (2):&lt;/strong&gt; CVE-2026-32202, CVE-2026-56155&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5099535"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5099535#windows-server-2016/kev</guid>
+      <pubDate>Mon, 13 Jul 2026 23:59:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2016 - April 2026 Security Update (KB5082198) — CVE-2026-33824</title>
+      <link>https://support.microsoft.com/help/5082198</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2016 - April 2026 Security Update (KB5082198)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-04-14&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.9060&lt;/p&gt;&lt;p&gt;CVEs addressed: 85&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-33824&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5082198"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5082198#windows-server-2016/kev</guid>
+      <pubDate>Mon, 13 Apr 2026 23:59:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2016 - February 2026 Security Update (KB5075999) — CVE-2026-21510, CVE-2026-21513, CVE-2026-21519, CVE-2026-21525, CVE-2026-21533</title>
+      <link>https://support.microsoft.com/help/5075999</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2016 - February 2026 Security Update (KB5075999)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-02-10&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.8868&lt;/p&gt;&lt;p&gt;CVEs addressed: 21&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (5):&lt;/strong&gt; CVE-2026-21510, CVE-2026-21513, CVE-2026-21519, CVE-2026-21525, CVE-2026-21533&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5075999"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5075999#windows-server-2016/kev</guid>
+      <pubDate>Mon, 09 Feb 2026 23:59:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2016 - January 2026 Security Update (KB5073722) — CVE-2026-20805</title>
+      <link>https://support.microsoft.com/help/5073722</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2016 - January 2026 Security Update (KB5073722)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-13&lt;/p&gt;&lt;p&gt;Build: 10.0.14393.8783&lt;/p&gt;&lt;p&gt;CVEs addressed: 52&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-20805&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5073722"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5073722#windows-server-2016/kev</guid>
+      <pubDate>Mon, 12 Jan 2026 23:59:50 +0000</pubDate>
+    </item>
+  </channel>
+</rss>

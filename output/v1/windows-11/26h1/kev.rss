@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>WOFA — CISA KEV — Windows 11 26H1</title>
+    <link>https://wofa.jtucker.me.uk/resources.html#kev</link>
+    <description>WOFA — CISA KEV — Windows 11 26H1</description>
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <generator>python-feedgen</generator>
+    <language>en</language>
+    <lastBuildDate>Mon, 28 Dec 2026 07:48:42 +0000</lastBuildDate>
+    <item>
+      <title>[CISA KEV] Windows 11 26H1 - December 2026 Out-of-Band (KB5143578) — CVE-2026-105519</title>
+      <link>https://support.microsoft.com/help/5143578</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 26H1 - December 2026 Out-of-Band (KB5143578)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-10&lt;/p&gt;&lt;p&gt;Build: 10.0.28000.3782&lt;/p&gt;&lt;p&gt;CVEs addressed: 1&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-105519&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5143578"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5143578#windows-11-26h1/kev</guid>
+      <pubDate>Wed, 09 Dec 2026 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 11 26H1 - December 2026 Security Update (KB5135564) — CVE-2026-145705</title>
+      <link>https://support.microsoft.com/help/5135564</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 26H1 - December 2026 Security Update (KB5135564)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-08&lt;/p&gt;&lt;p&gt;Build: 10.0.28000.3779&lt;/p&gt;&lt;p&gt;CVEs addressed: 721&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-145705&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5135564"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5135564#windows-11-26h1/kev</guid>
+      <pubDate>Mon, 07 Dec 2026 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 11 26H1 - November 2026 Security Update (KB5132059) — CVE-2026-111497</title>
+      <link>https://support.microsoft.com/help/5132059</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 26H1 - November 2026 Security Update (KB5132059)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-11-10&lt;/p&gt;&lt;p&gt;Build: 10.0.28000.3501&lt;/p&gt;&lt;p&gt;CVEs addressed: 607&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-111497&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5132059"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5132059#windows-11-26h1/kev</guid>
+      <pubDate>Mon, 09 Nov 2026 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 11 26H1 - October 2026 Security Update (KB5127646) — CVE-2026-96951</title>
+      <link>https://support.microsoft.com/help/5127646</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 26H1 - October 2026 Security Update (KB5127646)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-10-13&lt;/p&gt;&lt;p&gt;Build: 10.0.28000.3231&lt;/p&gt;&lt;p&gt;CVEs addressed: 1058&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-96951&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5127646"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5127646#windows-11-26h1/kev</guid>
+      <pubDate>Mon, 12 Oct 2026 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 11 26H1 - September 2026 Security Update (KB5124012) — CVE-2026-81963</title>
+      <link>https://support.microsoft.com/help/5124012</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 26H1 - September 2026 Security Update (KB5124012)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-09-08&lt;/p&gt;&lt;p&gt;Build: 10.0.28000.2954&lt;/p&gt;&lt;p&gt;CVEs addressed: 655&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-81963&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5124012"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5124012#windows-11-26h1/kev</guid>
+      <pubDate>Tue, 08 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 11 26H1 - August 2026 Security Update (KB5121000) — CVE-2026-68820</title>
+      <link>https://support.microsoft.com/help/5121000</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 26H1 - August 2026 Security Update (KB5121000)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-08-11&lt;/p&gt;&lt;p&gt;Build: 10.0.28000.2704&lt;/p&gt;&lt;p&gt;CVEs addressed: 196&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-68820&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5121000"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5121000#windows-11-26h1/kev</guid>
+      <pubDate>Tue, 11 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 11 26H1 - July 2026 Security Update (KB5101649) — CVE-2026-32202</title>
+      <link>https://support.microsoft.com/help/5101649</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 26H1 - July 2026 Security Update (KB5101649)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-07-14&lt;/p&gt;&lt;p&gt;Build: 10.0.28000.2525&lt;/p&gt;&lt;p&gt;CVEs addressed: 384&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-32202&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5101649"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5101649#windows-11-26h1/kev</guid>
+      <pubDate>Tue, 14 Jul 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 11 26H1 - April 2026 Security Update (KB5083768) — CVE-2026-33824</title>
+      <link>https://support.microsoft.com/help/5083768</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 26H1 - April 2026 Security Update (KB5083768)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-04-14&lt;/p&gt;&lt;p&gt;Build: 10.0.28000.1836&lt;/p&gt;&lt;p&gt;CVEs addressed: 117&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-33824&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5083768"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5083768#windows-11-26h1/kev</guid>
+      <pubDate>Tue, 14 Apr 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows 11 26H1 - February 2026 Security Update (KB5077179) — CVE-2026-21510, CVE-2026-21513, CVE-2026-21519, CVE-2026-21525, CVE-2026-21533</title>
+      <link>https://support.microsoft.com/help/5077179</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 26H1 - February 2026 Security Update (KB5077179)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-02-10&lt;/p&gt;&lt;p&gt;Build: 10.0.28000.1575&lt;/p&gt;&lt;p&gt;CVEs addressed: 25&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (5):&lt;/strong&gt; CVE-2026-21510, CVE-2026-21513, CVE-2026-21519, CVE-2026-21525, CVE-2026-21533&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5077179"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5077179#windows-11-26h1/kev</guid>
+      <pubDate>Tue, 10 Feb 2026 00:00:00 +0000</pubDate>
+    </item>
+  </channel>
+</rss>

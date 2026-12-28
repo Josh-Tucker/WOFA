@@ -1,0 +1,88 @@
+{
+  "Version": "1.0",
+  "OSVersions": [
+    {
+      "OSVersion": "Windows 10 1607",
+      "Group": "Windows 10",
+      "VersionLabel": "1607",
+      "IsInsider": false,
+      "SupportEndDate": {
+        "HomePro": "2018-04-10",
+        "EnterpriseEducation": "2019-04-09"
+      },
+      "Latest": {
+        "UpdateName": "Windows 10 1607 - December 2026 Out-of-Band (KB5143581)",
+        "ProductVersion": "10.0.14393.9784",
+        "ReleaseDate": "2026-12-10",
+        "SecurityInfo": "https://support.microsoft.com/help/5143581",
+        "ActivelyExploitedCVEs": [
+          "CVE-2026-105519"
+        ],
+        "UniqueCVEsCount": 1
+      },
+      "SecurityReleases": [
+        {
+          "UpdateName": "Windows 10 1607 - December 2026 Out-of-Band (KB5143581)",
+          "ReleaseDate": "2026-12-10",
+          "ProductVersion": "10.0.14393.9784",
+          "SecurityInfo": "https://support.microsoft.com/help/5143581",
+          "CVEs": {
+            "CVE-2026-105519": {
+              "severity": "Critical",
+              "cvss_score": 8.1,
+              "actively_exploited": true,
+              "in_kev": true,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
+            }
+          },
+          "ActivelyExploitedCVEs": [
+            "CVE-2026-105519"
+          ],
+          "UniqueCVEsCount": 1,
+          "DaysSincePreviousRelease": 2,
+          "Supersedes": "5134786",
+          "PatchTuesdayRelease": false
+        },
+        {
+          "UpdateName": "Windows 10 1607 - October 2026 Out-of-Band (KB5134123)",
+          "ReleaseDate": "2026-10-26",
+          "ProductVersion": "10.0.14393.9615",
+          "SecurityInfo": "https://support.microsoft.com/help/5134123",
+          "CVEs": {},
+          "ActivelyExploitedCVEs": [],
+          "UniqueCVEsCount": 0,
+          "DaysSincePreviousRelease": 13,
+          "Supersedes": null,
+          "PatchTuesdayRelease": false
+        },
+        {
+          "UpdateName": "Windows 10 1607 - September 2026 Out-of-Band (KB5129239)",
+          "ReleaseDate": "2026-09-14",
+          "ProductVersion": "10.0.14393.9514",
+          "SecurityInfo": "https://support.microsoft.com/help/5129239",
+          "CVEs": {},
+          "ActivelyExploitedCVEs": [],
+          "UniqueCVEsCount": 0,
+          "DaysSincePreviousRelease": 6,
+          "Supersedes": null,
+          "PatchTuesdayRelease": false
+        },
+        {
+          "UpdateName": "Windows 10 1607 - April 2026 Out-of-Band (KB5091572)",
+          "ReleaseDate": "2026-04-19",
+          "ProductVersion": "10.0.14393.9062",
+          "SecurityInfo": "https://support.microsoft.com/help/5091572",
+          "CVEs": {},
+          "ActivelyExploitedCVEs": [],
+          "UniqueCVEsCount": 0,
+          "DaysSincePreviousRelease": 5,
+          "Supersedes": null,
+          "PatchTuesdayRelease": false
+        }
+      ],
+      "NonSecurityReleases": []
+    }
+  ],
+  "UpdateHash": "c1ed55398d8eaa4e83479c97bd2d95358c50d6a7e2394c40fd2150eb1c5ea340",
+  "LastCheck": "2026-12-28T07:48:39.953207+00:00"
+}

@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>WOFA — Out-of-band updates — Windows 11 26H1</title>
+    <link>https://wofa.jtucker.me.uk/resources.html#oob</link>
+    <description>WOFA — Out-of-band updates — Windows 11 26H1</description>
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <generator>python-feedgen</generator>
+    <language>en</language>
+    <lastBuildDate>Mon, 28 Dec 2026 07:48:43 +0000</lastBuildDate>
+    <item>
+      <title>Windows 11 26H1 - December 2026 Out-of-Band (KB5143901)</title>
+      <link>https://support.microsoft.com/help/5143901</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 26H1 - December 2026 Out-of-Band (KB5143901)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-11&lt;/p&gt;&lt;p&gt;Build: 10.0.28000.3784&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5143901"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5143901#windows-11-26h1/oob</guid>
+      <pubDate>Thu, 10 Dec 2026 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 11 26H1 - December 2026 Out-of-Band (KB5143578)</title>
+      <link>https://support.microsoft.com/help/5143578</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 26H1 - December 2026 Out-of-Band (KB5143578)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-12-10&lt;/p&gt;&lt;p&gt;Build: 10.0.28000.3782&lt;/p&gt;&lt;p&gt;CVEs addressed: 1&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Actively exploited CVEs (1):&lt;/strong&gt; CVE-2026-105519&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5143578"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5143578#windows-11-26h1/oob</guid>
+      <pubDate>Wed, 09 Dec 2026 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 11 26H1 - October 2026 Out-of-Band (KB5134134)</title>
+      <link>https://support.microsoft.com/help/5134134</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 26H1 - October 2026 Out-of-Band (KB5134134)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-10-26&lt;/p&gt;&lt;p&gt;Build: 10.0.28000.3237&lt;/p&gt;&lt;p&gt;CVEs addressed: 0&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5134134"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5134134#windows-11-26h1/oob</guid>
+      <pubDate>Sun, 25 Oct 2026 23:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>Windows 11 26H1 - September 2026 Out-of-Band (KB5129194)</title>
+      <link>https://support.microsoft.com/help/5129194</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows 11 26H1 - September 2026 Out-of-Band (KB5129194)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-09-14&lt;/p&gt;&lt;p&gt;Build: 10.0.28000.2956&lt;/p&gt;&lt;p&gt;CVEs addressed: 2&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5129194"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5129194#windows-11-26h1/oob</guid>
+      <pubDate>Mon, 14 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+  </channel>
+</rss>

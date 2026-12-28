@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>WOFA — CISA KEV — Windows Server 2012</title>
+    <link>https://wofa.jtucker.me.uk/resources.html#kev</link>
+    <description>WOFA — CISA KEV — Windows Server 2012</description>
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <generator>python-feedgen</generator>
+    <language>en</language>
+    <lastBuildDate>Mon, 28 Dec 2026 07:48:43 +0000</lastBuildDate>
+    <item>
+      <title>[CISA KEV] Windows Server 2012 - September 2026 Security Update (KB5123065) — CVE-2026-85880</title>
+      <link>https://support.microsoft.com/help/5123065</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2012 - September 2026 Security Update (KB5123065)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-09-08&lt;/p&gt;&lt;p&gt;Build: 6.2.9200.26349&lt;/p&gt;&lt;p&gt;CVEs addressed: 400&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-85880&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5123065"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5123065#windows-server-2012/kev</guid>
+      <pubDate>Mon, 07 Sep 2026 23:59:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2012 - August 2026 Security Update (KB5120386) — CVE-2026-68820</title>
+      <link>https://support.microsoft.com/help/5120386</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2012 - August 2026 Security Update (KB5120386)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-08-11&lt;/p&gt;&lt;p&gt;Build: 6.2.9200.26280&lt;/p&gt;&lt;p&gt;CVEs addressed: 139&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-68820&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5120386"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5120386#windows-server-2012/kev</guid>
+      <pubDate>Mon, 10 Aug 2026 23:59:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2012 - July 2026 Security Update (KB5099445) — CVE-2026-32202, CVE-2026-56155</title>
+      <link>https://support.microsoft.com/help/5099445</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2012 - July 2026 Security Update (KB5099445)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-07-14&lt;/p&gt;&lt;p&gt;Build: 6.2.9200.26226&lt;/p&gt;&lt;p&gt;CVEs addressed: 175&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (2):&lt;/strong&gt; CVE-2026-32202, CVE-2026-56155&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5099445"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5099445#windows-server-2012/kev</guid>
+      <pubDate>Mon, 13 Jul 2026 23:59:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2012 - February 2026 Security Update (KB5075971) — CVE-2026-21510, CVE-2026-21513, CVE-2026-21525, CVE-2026-21533</title>
+      <link>https://support.microsoft.com/help/5075971</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2012 - February 2026 Security Update (KB5075971)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-02-10&lt;/p&gt;&lt;p&gt;Build: 6.2.9200.25923&lt;/p&gt;&lt;p&gt;CVEs addressed: 13&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (4):&lt;/strong&gt; CVE-2026-21510, CVE-2026-21513, CVE-2026-21525, CVE-2026-21533&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5075971"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5075971#windows-server-2012/kev</guid>
+      <pubDate>Mon, 09 Feb 2026 23:59:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CISA KEV] Windows Server 2012 - January 2026 Security Update (KB5073698) — CVE-2026-20805</title>
+      <link>https://support.microsoft.com/help/5073698</link>
+      <description>&lt;p&gt;&lt;strong&gt;Windows Server 2012 - January 2026 Security Update (KB5073698)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Released: 2026-01-13&lt;/p&gt;&lt;p&gt;Build: 6.2.9200.25868&lt;/p&gt;&lt;p&gt;CVEs addressed: 36&lt;/p&gt;&lt;p&gt;&lt;strong&gt;CISA KEV (1):&lt;/strong&gt; CVE-2026-20805&lt;/p&gt;&lt;p&gt;&lt;a href="https://support.microsoft.com/help/5073698"&gt;KB article&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://support.microsoft.com/help/5073698#windows-server-2012/kev</guid>
+      <pubDate>Mon, 12 Jan 2026 23:59:49 +0000</pubDate>
+    </item>
+  </channel>
+</rss>

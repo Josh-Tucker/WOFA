@@ -23,6 +23,7 @@
   </script>
   <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
   
+<link rel="alternate" type="application/rss+xml" title="Windows Server 2019 updates" href="v1/windows-server/2019.rss">
 <style>
   .os-page h2 { font-size: 1.125rem; font-weight: 600; }
   .os-page section { margin-top: 1.75rem; }
@@ -256,9 +257,13 @@
            class="btn btn-ghost btn-sm text-base-content/60">
           CVE Search
         </a>
-        <a href="resources.html"
+        <a href="feeds.html"
            class="btn btn-ghost btn-sm text-base-content/60">
-          Resources
+          Feeds
+        </a>
+        <a href="docs.html"
+           class="btn btn-ghost btn-sm text-base-content/60">
+          Documentation
         </a>
       </div>
 
@@ -271,7 +276,7 @@
 
       <!-- Right side: feed links, timestamp, theme toggle -->
       <div class="navbar-end gap-1 lg:flex-1">
-        <div class="hidden sm:flex items-center gap-1 mr-2">
+        <div class="hidden sm:flex lg:hidden xl:flex items-center gap-1 mr-2">
           <a href="v1/windows_data_feed.json" class="btn btn-ghost btn-xs text-base-content/50 hover:text-base-content" title="JSON Feed">
             <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
             JSON
@@ -281,7 +286,7 @@
             RSS
           </a>
         </div>
-        <span class="text-xs text-base-content/40 mr-3 hidden md:inline lg:hidden xl:inline">Updated 28th December 2026, 07:07 UTC</span>
+        <span class="text-xs text-base-content/40 mr-3 hidden md:inline lg:hidden 2xl:inline">Updated 28th December 2026, 07:48 UTC</span>
         <button class="btn btn-ghost btn-sm btn-square" @click="dark = !dark" :title="dark ? 'Switch to light mode' : 'Switch to dark mode'">
           <svg x-show="dark" class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
@@ -305,6 +310,10 @@
   <div class="mt-2 flex items-center flex-wrap gap-x-4 gap-y-1">
     <h1 class="text-2xl sm:text-3xl font-bold tracking-tight">Windows Server 2019</h1>
     
+    <div class="sm:ml-auto flex gap-4 text-sm">
+      <a class="link underline-offset-4" href="v1/windows-server/2019.json">JSON feed</a>
+      <a class="link underline-offset-4" href="v1/windows-server/2019.rss">RSS feed</a>
+    </div>
   </div>
   
 
@@ -13440,10 +13449,15 @@
                 text-base-content/60">
         CVE Search
       </a>
-      <a href="resources.html"
+      <a href="feeds.html"
          class="px-3 py-2 rounded-lg text-sm font-medium hover:bg-base-300 hover:no-underline
                 text-base-content/60">
-        Resources
+        Feeds
+      </a>
+      <a href="docs.html"
+         class="px-3 py-2 rounded-lg text-sm font-medium hover:bg-base-300 hover:no-underline
+                text-base-content/60">
+        Documentation
       </a>
 
       <div class="mt-4 pt-4 border-t border-base-300 flex items-center gap-2">
