@@ -4,6 +4,15 @@ Central configuration for WOFA pipeline.
 
 import os
 
+from dotenv import load_dotenv
+
+load_dotenv()
+
+# PostHog analytics for the pipeline and the generated site (see .env.example).
+# Analytics stay off unless both are set.
+POSTHOG_PROJECT_TOKEN = os.environ.get("POSTHOG_PROJECT_TOKEN", "").strip()
+POSTHOG_HOST = os.environ.get("POSTHOG_HOST", "").strip()
+
 # How many months of MSRC history to include in the feed
 MONTHS_TO_FETCH = 12
 

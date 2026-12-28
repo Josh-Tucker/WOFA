@@ -123,6 +123,22 @@ document.addEventListener('alpine:init', () => {
     loading: true,
     index: {},
     results: [],
+    trackTimer: null,
+    trackedQuery: '',
+
+    // Waits for typing to settle. Only a complete CVE ID is sent, never free text.
+    trackSearch(q) {
+      clearTimeout(this.trackTimer);
+      if (this.loading || q.length < 4 || q === this.trackedQuery) return;
+      this.trackTimer = setTimeout(() => {
+        this.trackedQuery = q;
+        window.posthog?.capture('cve_searched', {
+          cve_id: /^CVE-\d{4}-\d{4,}$/.test(q) ? q : null,
+          query_length: q.length,
+          result_count: this.results.length,
+        });
+      }, 1000);
+    },
 
     async init() {
       const resp = await fetch('v1/cve_index.json');
@@ -139,6 +155,7 @@ document.addEventListener('alpine:init', () => {
     search() {
       const q = this.query.trim().toUpperCase();
       this.pushState();
+      this.trackSearch(q);
       if (!q) { this.results = []; return; }
 
       this.results = Object.entries(this.index)

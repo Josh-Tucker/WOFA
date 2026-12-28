@@ -21,6 +21,8 @@ from pathlib import Path
 
 from fastjsonschema import JsonSchemaException
 
+import analytics  # starts PostHog (exception autocapture) once per run
+from log_export import export_logger
 from processors import api, merge, rss, rss_history, site
 from processors.api import write_json
 
@@ -36,6 +38,7 @@ OUTPUT = Path("output")
 
 def main(*, from_snapshot: bool = False) -> None:
     logger.info("WOFA pipeline starting")
+    export_logger.info("Pipeline run started", extra={"from_snapshot": from_snapshot})
 
     snapshot = OUTPUT / "v1" / "windows_data_feed.json"
     state = OUTPUT / ".rss-history.json"
@@ -87,13 +90,18 @@ def main(*, from_snapshot: bool = False) -> None:
     rss_history.save(state, history)
 
     # Static site
+    site_generated = False
     try:
         site.generate(feed)
+        site_generated = True
     except JsonSchemaException:
         # A breaking CVE index change must block publication.
         raise
     except Exception as exc:
         logger.warning("Site generation failed (non-fatal): %s", exc)
+        export_logger.warning(
+            "Pipeline site generation failed", extra={"error_type": type(exc).__name__}
+        )
 
     logger.info(
         "Pipeline complete — hash=%s  OS versions=%d  CVEs=%d  exploited=%d",
@@ -102,6 +110,30 @@ def main(*, from_snapshot: bool = False) -> None:
         total_cves,
         total_exploited,
     )
+    export_logger.info(
+        "Pipeline run completed",
+        extra={
+            "from_snapshot": from_snapshot,
+            "site_generated": site_generated,
+            "os_versions_tracked": metadata["OSVersionsTracked"],
+            "total_cves_tracked": total_cves,
+            "total_actively_exploited": total_exploited,
+        },
+    )
+
+    # No user behind a pipeline run, so this is a personless event.
+    if analytics.posthog_client:
+        analytics.posthog_client.capture(
+            "pipeline_completed",
+            properties={
+                "from_snapshot": from_snapshot,
+                "site_generated": site_generated,
+                "os_versions_tracked": metadata["OSVersionsTracked"],
+                "total_security_releases": metadata["TotalSecurityReleases"],
+                "total_cves_tracked": total_cves,
+                "total_actively_exploited": total_exploited,
+            },
+        )
 
 
 if __name__ == "__main__":
@@ -113,6 +145,10 @@ if __name__ == "__main__":
         main(from_snapshot=parser.parse_args().from_snapshot)
     except KeyboardInterrupt:
         sys.exit(0)
-    except Exception:
+    except Exception as exc:
         logger.exception("Pipeline failed")
+        export_logger.error("Pipeline run failed", extra={"error_type": type(exc).__name__})
+        # Caught here, so exception autocapture never sees it.
+        if analytics.posthog_client:
+            analytics.posthog_client.capture_exception(exc)
         sys.exit(1)

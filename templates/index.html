@@ -222,6 +222,10 @@
       else url.searchParams.delete('cycle');
       history.pushState(null, '', url);
       showReport();
+      window.posthog?.capture('patch_cycle_selected', {
+        cycle_date: picker.value,
+        is_latest: picker.selectedIndex === 0,
+      });
     });
     window.addEventListener('popstate', showReport);
     showReport();

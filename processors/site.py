@@ -401,6 +401,8 @@ def generate(feed: dict) -> None:
         "nav_groups": nav_groups,
         "last_check": last_check,
         "site_url": config.SITE_URL,
+        "posthog_token": config.POSTHOG_PROJECT_TOKEN,
+        "posthog_host": config.POSTHOG_HOST,
     }
 
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
