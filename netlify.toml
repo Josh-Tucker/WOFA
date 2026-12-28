@@ -1,5 +1,5 @@
 [build]
-  command   = "pip install -r requirements.txt && python pipeline.py"
+  command   = "pip install -r requirements.txt && python pipeline.py --from-snapshot"
   publish   = "output/"
 
 [build.environment]

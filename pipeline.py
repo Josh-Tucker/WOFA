@@ -12,6 +12,8 @@ Usage:
   python pipeline.py
 """
 
+import argparse
+import json
 import logging
 import sys
 from datetime import datetime, timezone
@@ -19,7 +21,7 @@ from pathlib import Path
 
 from fastjsonschema import JsonSchemaException
 
-from processors import api, merge, rss, site
+from processors import api, merge, rss, rss_history, site
 from processors.api import write_json
 
 logging.basicConfig(
@@ -32,19 +34,31 @@ logger = logging.getLogger("wofa.pipeline")
 OUTPUT = Path("output")
 
 
-def main() -> None:
+def main(*, from_snapshot: bool = False) -> None:
     logger.info("WOFA pipeline starting")
 
-    data = merge.build_feed()
-    timestamp = datetime.now(timezone.utc).isoformat()
+    snapshot = OUTPUT / "v1" / "windows_data_feed.json"
+    state = OUTPUT / ".rss-history.json"
+    if from_snapshot:
+        # Netlify rebuilds from the same inputs the scheduled job published.
+        data = json.loads(snapshot.read_bytes())
+        timestamp = data.pop("LastCheck")
+        data.pop("UpdateHash")
+    else:
+        data = merge.build_feed()
+        timestamp = datetime.now(timezone.utc).isoformat()
+    history = rss_history.load(state, snapshot, data)
+    rss_history.discover(history, data, datetime.fromisoformat(timestamp))
     feed = api.stamp_feed(data, timestamp)
     feed_hash = feed["UpdateHash"]
-    write_json(OUTPUT / "v1" / "windows_data_feed.json", feed)
+    write_json(snapshot, feed)
 
     for path, label, entries, alert in api.filtered_feeds(feed):
         subset = api.stamp_feed({**data, "OSVersions": entries}, timestamp)
         write_json(OUTPUT / "v1" / f"{path}.json", subset, schema="windows_data_feed")
-        rss.write_rss(OUTPUT / "v1" / f"{path}.rss", subset, label=label, alert=alert)
+        rss.write_rss(
+            OUTPUT / "v1" / f"{path}.rss", subset, history=history, label=label, alert=alert
+        )
 
     # Metadata summary
     total_cves = sum(
@@ -69,11 +83,8 @@ def main() -> None:
     }
     write_json(OUTPUT / "metadata.json", metadata)
 
-    # RSS
-    try:
-        rss.write_rss(OUTPUT / "windows_release_feed.rss", feed)
-    except Exception as exc:
-        logger.warning("RSS generation failed (non-fatal): %s", exc)
+    rss.write_rss(OUTPUT / "windows_release_feed.rss", feed, history=history)
+    rss_history.save(state, history)
 
     # Static site
     try:
@@ -95,7 +106,11 @@ def main() -> None:
 
 if __name__ == "__main__":
     try:
-        main()
+        parser = argparse.ArgumentParser()
+        parser.add_argument(
+            "--from-snapshot", action="store_true", help="Render without fetching new data"
+        )
+        main(from_snapshot=parser.parse_args().from_snapshot)
     except KeyboardInterrupt:
         sys.exit(0)
     except Exception:

@@ -4,16 +4,15 @@ RSS feed generator.
 Produces an RSS 2.0 feed from the WOFA feed data. Include all matching releases.
 """
 
-import contextlib
 import logging
 import re
-from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 
 from feedgen.feed import FeedGenerator
 
 import config
+from processors import rss_history
 from processors.api import slug
 
 logger = logging.getLogger(__name__)
@@ -25,9 +24,9 @@ FEED_DESCRIPTION = (
 )
 
 
-def write_rss(path: Path, feed: dict, *, label: str = "", alert: str = "") -> None:
+def write_rss(path: Path, feed: dict, *, history: dict, label: str = "", alert: str = "") -> None:
     """Preserve lastBuildDate and HTTP validators across unchanged builds."""
-    content = generate_rss(feed, label=label, alert=alert).encode("utf-8")
+    content = generate_rss(feed, history=history, label=label, alert=alert).encode("utf-8")
     if path.exists():
         date_tag = re.compile(rb"<lastBuildDate>[^<]*</lastBuildDate>")
         if date_tag.sub(b"", path.read_bytes(), count=1) == date_tag.sub(b"", content, count=1):
@@ -36,7 +35,7 @@ def write_rss(path: Path, feed: dict, *, label: str = "", alert: str = "") -> No
     logger.info("Written %s", path)
 
 
-def generate_rss(feed: dict, *, label: str = "", alert: str = "") -> str:
+def generate_rss(feed: dict, *, history: dict, label: str = "", alert: str = "") -> str:
     """Publish the tracked release history newest first, including all matches for alerts."""
     fg = FeedGenerator()
     link = FEED_LINK
@@ -60,14 +59,21 @@ def generate_rss(feed: dict, *, label: str = "", alert: str = "") -> str:
     fg.lastBuildDate(datetime.now(timezone.utc))
 
     items = []
-    for entry in feed["OSVersions"]:
-        items.extend((entry, release, False) for release in entry["SecurityReleases"])
-        if not alert:
-            items.extend((entry, release, True) for release in entry.get("NonSecurityReleases", []))
-    items.sort(key=lambda item: item[1]["ReleaseDate"], reverse=True)
-    links = Counter(r.get("SecurityInfo") for _, r, preview in items if not preview)
+    for entry, release, preview in rss_history.releases(feed):
+        key = rss_history.identity(entry, release, preview)
+        record = history[key]
+        if alert == "kev":
+            for i, event in enumerate(record["kev"]):
+                guid = f"{key}/kev" if not i else f"{key}/kev/{event['published']}"
+                items.append((event["published"], guid, entry, release, event["ids"], False))
+        else:
+            guid = key if label else record["guid"]
+            if alert:
+                guid = f"{guid}/{alert}"
+            items.append((record["published"], guid, entry, release, None, preview))
 
-    for os_entry, release, preview in items:
+    items.sort(key=lambda item: item[0], reverse=True)
+    for published, guid, os_entry, release, ids, preview in items:
         os_name = os_entry["OSVersion"]
         is_insider = os_entry.get("IsInsider", False)
         update_name = release.get("UpdateName", os_name)
@@ -84,20 +90,12 @@ def generate_rss(feed: dict, *, label: str = "", alert: str = "") -> str:
         cve_count = release.get("UniqueCVEsCount", 0)
         product_version = release.get("ProductVersion", "")
 
-        # Parse release date
-        pub_date = None
-        if release_date_str:
-            with contextlib.suppress(ValueError):
-                pub_date = datetime.fromisoformat(release_date_str).replace(tzinfo=timezone.utc)
-
-        # Build description
-        lines = [f"<p><strong>{update_name}</strong></p>"]
+        lines = [f"<p><strong>{update_name}</strong></p>", f"<p>Released: {release_date_str}</p>"]
         if product_version:
             lines.append(f"<p>Build: {product_version}</p>")
         if not preview:
             lines.append(f"<p>CVEs addressed: {cve_count}</p>")
-        if alert == "kev":
-            ids = sorted(key for key, cve in release["CVEs"].items() if cve["in_kev"])
+        if ids:
             lines.append(f"<p><strong>CISA KEV ({len(ids)}):</strong> {', '.join(ids)}</p>")
         elif exploited:
             lines.append(
@@ -111,20 +109,12 @@ def generate_rss(feed: dict, *, label: str = "", alert: str = "") -> str:
 
         fe = fg.add_entry(order="append")
         page = f"{config.SITE_URL.rstrip('/')}/{slug(os_name)}.html"
-        if preview:
-            guid = (
-                f"wofa:preview:{slug(os_name)}:{release_date_str}:{product_version}:{release['KB']}"
-            )
-        else:
-            guid = security_info or f"{FEED_LINK}/{update_name}"
-            # Preserve unique legacy GUIDs and distinguish shared KBs across OS versions.
-            if label or links[security_info] > 1:
-                guid = f"{guid}#{slug(os_name)}"
-        fe.id(f"{guid}/{alert}" if alert else guid)
-        fe.title(f"[CISA KEV] {update_name}" if alert == "kev" else update_name)
+        fe.id(guid)
+        if ids:
+            update_name = f"[CISA KEV] {update_name} — {', '.join(ids)}"
+        fe.title(update_name)
         fe.link(href=security_info or page)
         fe.description("".join(lines))
-        if pub_date:
-            fe.pubDate(pub_date)
+        fe.pubDate(datetime.fromtimestamp(published, timezone.utc))
 
     return fg.rss_str(pretty=True).decode("utf-8")

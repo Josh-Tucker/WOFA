@@ -9,7 +9,7 @@ from unittest.mock import patch
 from fastjsonschema import JsonSchemaException
 
 import pipeline
-from processors import rss
+from processors import rss, rss_history
 from processors.api import write_json
 
 
@@ -85,14 +85,15 @@ class ApiTests(TestCase):
         path = self.output / "feed.rss"
         release = {"ReleaseDate": "2026-01-01", "UniqueCVEsCount": 1}
         feed = {"OSVersions": [{"OSVersion": "Windows 11", "SecurityReleases": [release]}]}
+        history = rss_history.bootstrap(feed)
         with patch.object(rss, "datetime", wraps=datetime) as clock:
             clock.now.return_value = datetime(2026, 1, 1, tzinfo=timezone.utc)
-            rss.write_rss(path, feed)
+            rss.write_rss(path, feed, history=history)
             original = path.read_bytes()
             clock.now.return_value = datetime(2026, 1, 2, tzinfo=timezone.utc)
-            rss.write_rss(path, feed)
+            rss.write_rss(path, feed, history=history)
             self.assertEqual(path.read_bytes(), original)
             release["UniqueCVEsCount"] = 2
-            rss.write_rss(path, feed)
+            rss.write_rss(path, feed, history=history)
             self.assertIn(b"CVEs addressed: 2", path.read_bytes())
             self.assertIn(b"02 Jan 2026", path.read_bytes())

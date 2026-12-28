@@ -36,9 +36,9 @@
     <p>After the next matching release, check the flow’s run history and compare the channel post with the RSS item.
       If the run failed, check the Teams connection and the selected channel.
       If it succeeded but you saw no banner, check your personal channel settings.</p>
-    <p>Power Automate checks RSS at most once every 30 minutes. Its trigger can skip items with the same
-      publication time. WOFA uses patch dates, so several versions can share a timestamp.
-      Use a separate feed per version to reduce that risk.</p>
+    <p>Power Automate checks RSS at most once every 30 minutes. WOFA assigns distinct publication times to
+      items discovered together. Check the release date in the item description for the original patch date.
+      Subscribe to a <a class="link" href="feeds.html#kev">KEV feed</a> to receive later KEV classifications.</p>
     <p class="text-base-content/70">Microsoft documentation ·
       <a class="link" href="https://learn.microsoft.com/en-us/connectors/rss/">RSS trigger limits</a> ·
       <a class="link" href="https://learn.microsoft.com/en-us/power-automate/teams/send-a-message-in-teams">Teams action</a> ·

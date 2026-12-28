@@ -25,7 +25,11 @@
   <h2 id="feeds-by-os-and-version" class="text-lg font-semibold">Feeds by OS and version</h2>
   <a class="link" href="feeds.html#os-feeds">Select an OS and version</a>
   <h2 id="release-alerts" class="text-lg font-semibold">Release alerts</h2>
-  <p>RSS includes all matching releases in the tracked history. RSS dates are patch release dates.</p>
+  <p>RSS includes all matching releases in the tracked history. Each item lists the original Microsoft release date.
+    <code>pubDate</code> records when WOFA first saw the item. Items discovered together get separate timestamps one second apart.
+    Historical items imported before tracking began use approximate times near their release dates.</p>
+  <p>When WOFA finds additional CISA KEV entries for a previously published patch, only KEV feeds publish
+    another item. It lists the newly matched CVEs for that patch. The original item keeps its publication date.</p>
   <p><a class="link" href="feeds.html#kev">CISA KEV</a> · <a class="link" href="feeds.html#oob">Out-of-band updates</a></p>
   <h2 id="checking-for-changes" class="text-lg font-semibold">Checking for changes</h2>
   <p>Save each URL’s <code>ETag</code> and send it back as <code>If-None-Match</code>.

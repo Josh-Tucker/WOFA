@@ -1,5 +1,6 @@
 import json
-from datetime import date
+from datetime import date, datetime, timezone
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest import TestCase
@@ -59,14 +60,14 @@ class FilteredFeedTests(TestCase):
             system("Windows Server", "2025"),
         ]
 
-    def build(self):
+    def build(self, *, from_snapshot=False):
         data = {"Version": "1.0", "OSVersions": self.entries}
         with (
             patch.object(pipeline, "OUTPUT", self.output),
             patch.object(pipeline.merge, "build_feed", return_value=data),
             patch.object(pipeline.site, "generate"),
         ):
-            pipeline.main()
+            pipeline.main(from_snapshot=from_snapshot)
 
     def read(self, path):
         return json.loads((self.output / "v1" / f"{path}.json").read_bytes())
@@ -204,3 +205,91 @@ class FilteredFeedTests(TestCase):
         self.assertIn("26100.2", items[2].findtext("title"))
         self.assertEqual(len(self.items("windows-11/24h2/oob")), 1)
         self.assertEqual(self.items("windows-11/24h2/kev"), [])
+
+    def test_migration_and_late_discovery_across_rebuilds(self):
+        self.build()
+
+        def dates():
+            return [
+                parsedate_to_datetime(item.findtext("pubDate")) for item in self.items("windows-11")
+            ]
+
+        original = dates()
+        self.assertEqual(original, sorted(set(original), reverse=True))
+        self.assertEqual(original[0], datetime(2026, 1, 15, tzinfo=timezone.utc))
+        # Simulate upgrading an existing installation with only its previous JSON snapshot.
+        (self.output / ".rss-history.json").unlink()
+        self.entries.append(system("Windows 11", "26H2"))
+        now = datetime(2026, 3, 1, 12, tzinfo=timezone.utc)
+        with patch.object(pipeline, "datetime", wraps=datetime) as clock:
+            clock.now.return_value = now
+            self.build()
+            after = dates()
+            self.assertEqual(after[2:], original)
+            self.assertEqual(after[0], now)
+            self.assertEqual((after[0] - after[1]).total_seconds(), 1)
+            self.assertIn(
+                "Released: 2026-01-15", self.items("windows-11")[0].findtext("description")
+            )
+            self.entries.append(system("Windows 11", "27H2"))
+            self.build()
+            self.assertGreater(dates()[1], now)
+        before = {p: p.read_bytes() for p in self.output.rglob("*.rss")}
+        self.build(from_snapshot=True)
+        self.assertEqual(before, {p: p.read_bytes() for p in before})
+
+    def test_new_kev_classifications_only_publish_to_kev_feeds(self):
+        self.build()
+        release = self.entries[0]["SecurityReleases"][0]
+        release["CVEs"] = {
+            name: {
+                "severity": None,
+                "cvss_score": None,
+                "actively_exploited": True,
+                "in_kev": True,
+                "nist_url": "https://example.org/" + name,
+            }
+            for name in ("CVE-1", "CVE-2")
+        }
+        release["UniqueCVEsCount"] = 2
+        release["ActivelyExploitedCVEs"] = list(release["CVEs"])
+
+        def identities():
+            return {
+                p: [
+                    (i.findtext("guid"), i.findtext("pubDate"))
+                    for i in ElementTree.parse(p).findall("channel/item")
+                ]
+                for p in self.output.rglob("*.rss")
+                if p.name != "kev.rss"
+            }
+
+        before = identities()
+        self.build()
+        (first,) = self.items("kev")
+        self.assertIn("CVE-1, CVE-2", first.findtext("description"))
+        self.assertGreater(
+            parsedate_to_datetime(first.findtext("pubDate")),
+            parsedate_to_datetime(self.items("oob")[0].findtext("pubDate")),
+        )
+        release["CVEs"]["CVE-3"] = dict(release["CVEs"]["CVE-1"])
+        self.build()
+        for scope in ("kev", "windows-11/kev", "windows-11/24h2/kev"):
+            new, old = self.items(scope)
+            self.assertEqual(old.findtext("guid"), first.findtext("guid"))
+            self.assertNotEqual(new.findtext("guid"), old.findtext("guid"))
+            self.assertIn("CVE-3", new.findtext("description"))
+            self.assertNotIn("CVE-1", new.findtext("description"))
+            self.assertGreater(
+                parsedate_to_datetime(new.findtext("pubDate")),
+                parsedate_to_datetime(old.findtext("pubDate")),
+            )
+        self.assertEqual(self.items("windows-11/25h2/kev"), [])
+        self.assertEqual(before, identities())
+        expected = [i.findtext("pubDate") for i in self.items("kev")]
+        # A failed catalog lookup and recovery must not notify again.
+        for value in (False, True):
+            for cve in release["CVEs"].values():
+                cve["in_kev"] = value
+            self.build()
+        self.assertEqual([i.findtext("pubDate") for i in self.items("kev")], expected)
