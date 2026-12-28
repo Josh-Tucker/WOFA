@@ -93,6 +93,20 @@
     }
   });
   input.addEventListener('input', search);
+  let trackTimer;
+  input.addEventListener('input', () => {
+    clearTimeout(trackTimer);
+    const query = input.value.trim();
+    if (!index || query.length < 2) return;
+    const resultCount = results.children.length;
+    // Wait for typing to settle. The query text itself is not sent.
+    trackTimer = setTimeout(() => {
+      window.posthog?.capture('docs_searched', {
+        query_length: query.length,
+        result_count: resultCount,
+      });
+    }, 1000);
+  });
   input.addEventListener('keydown', event => {
     if (event.key === 'Enter') {
       event.preventDefault();
@@ -113,6 +127,12 @@
     else (links[i - 1] || input).focus();
   });
   results.addEventListener('click', event => {
-    if (event.target.closest('a')) dialog.close();
+    const link = event.target.closest('a');
+    if (!link) return;
+    window.posthog?.capture('docs_search_result_clicked', {
+      result_url: link.getAttribute('href'),
+      result_position: [...results.querySelectorAll('a')].indexOf(link) + 1,
+    });
+    dialog.close();
   });
 })();

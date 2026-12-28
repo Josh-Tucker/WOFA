@@ -58,6 +58,11 @@
     url.hash = kind.value;
     history.replaceState(null, '', url);
     update();
+    window.posthog?.capture('feed_selection_changed', {
+      changed_field: event.target.name,
+      os_scope: scope || 'all',
+      update_type: kind.value || 'all',
+    });
   });
   window.addEventListener('hashchange', fromLocation);
   picker.hidden = false;
