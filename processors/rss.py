@@ -13,6 +13,9 @@ from pathlib import Path
 
 from feedgen.feed import FeedGenerator
 
+import config
+from processors.api import slug
+
 logger = logging.getLogger(__name__)
 
 FEED_TITLE = "WOFA — Windows Security Updates"
@@ -23,9 +26,9 @@ FEED_DESCRIPTION = (
 )
 
 
-def write_rss(path: Path, feed: dict) -> None:
+def write_rss(path: Path, feed: dict, *, label: str = "") -> None:
     """Preserve lastBuildDate and HTTP validators across unchanged builds."""
-    content = generate_rss(feed).encode("utf-8")
+    content = generate_rss(feed, label=label).encode("utf-8")
     if path.exists():
         date_tag = re.compile(rb"<lastBuildDate>[^<]*</lastBuildDate>")
         if date_tag.sub(b"", path.read_bytes(), count=1) == date_tag.sub(b"", content, count=1):
@@ -34,20 +37,28 @@ def write_rss(path: Path, feed: dict) -> None:
     logger.info("Written %s", path)
 
 
-def generate_rss(v2_feed: dict) -> str:
+def generate_rss(feed: dict, *, label: str = "") -> str:
     """
     Generate an RSS feed string from a feed dict.
     Each OS version's latest security release becomes one RSS entry.
     """
     fg = FeedGenerator()
-    fg.id(FEED_LINK)
-    fg.title(FEED_TITLE)
-    fg.link(href=FEED_LINK, rel="alternate")
+    link = FEED_LINK
+    if label:
+        page = (
+            f"{slug(label)}.html"
+            if any(entry["OSVersion"] == label for entry in feed["OSVersions"])
+            else "resources.html#os-feeds"
+        )
+        link = f"{config.SITE_URL.rstrip('/')}/{page}"
+    fg.id(link)
+    fg.title(f"WOFA — {label} security updates" if label else FEED_TITLE)
+    fg.link(href=link, rel="alternate")
     fg.description(FEED_DESCRIPTION)
     fg.language("en")
     fg.lastBuildDate(datetime.now(timezone.utc))
 
-    for os_entry in v2_feed.get("OSVersions", []):
+    for os_entry in feed.get("OSVersions", []):
         releases = os_entry.get("SecurityReleases", [])
         if not releases:
             continue
@@ -85,9 +96,11 @@ def generate_rss(v2_feed: dict) -> str:
             lines.append(f'<p><a href="{security_info}">KB article</a></p>')
 
         fe = fg.add_entry()
-        fe.id(security_info or f"{FEED_LINK}/{update_name}")
+        guid = security_info or f"{FEED_LINK}/{update_name}"
+        # A single KB can service multiple versions in the same family.
+        fe.id(f"{guid}#{slug(os_entry['OSVersion'])}" if label else guid)
         fe.title(update_name)
-        fe.link(href=security_info or FEED_LINK)
+        fe.link(href=security_info or link)
         fe.description("".join(lines))
         if pub_date:
             fe.pubDate(pub_date)

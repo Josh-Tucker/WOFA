@@ -14,7 +14,7 @@ from zoneinfo import ZoneInfo
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 import config
-from processors.api import write_json
+from processors.api import feed_groups, slug, version_path, write_json
 from processors.support import additional_support, program_badge
 
 logger = logging.getLogger(__name__)
@@ -22,10 +22,6 @@ logger = logging.getLogger(__name__)
 TEMPLATES_DIR = Path("templates")
 STATIC_DIR = Path("static")
 OUTPUT_DIR = Path(config.OUTPUT_DIR)
-
-
-def _slug(os_name: str) -> str:
-    return re.sub(r"[^a-z0-9]+", "-", os_name.lower()).strip("-")
 
 
 def _nav_groups(os_versions: list[dict]) -> list[dict]:
@@ -377,7 +373,8 @@ def generate(feed: dict) -> None:
         os_versions.append(
             {
                 **enriched,
-                "slug": _slug(os_entry["OSVersion"]),
+                "slug": slug(os_entry["OSVersion"]),
+                "feed_path": version_path(os_entry),
                 "group": display_group,
                 "version_label": os_entry.get("VersionLabel", os_entry["OSVersion"]),
                 **_support_status(enriched, today),
@@ -429,7 +426,9 @@ def generate(feed: dict) -> None:
     logger.info("Written output/cve-search.html")
 
     tmpl = env.get_template("resources.html")
-    html = tmpl.render(**base_ctx, current_slug="resources")
+    html = tmpl.render(
+        **base_ctx, current_slug="resources", feed_groups=feed_groups(os_versions), slug=slug
+    )
     (OUTPUT_DIR / "resources.html").write_text(html)
     logger.info("Written output/resources.html")
 

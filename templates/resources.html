@@ -105,9 +105,35 @@
 </section>
 
 <section class="mb-12">
+  <h2 id="os-feeds" class="text-lg font-semibold mb-4 pb-2 border-b border-base-300">Feeds by OS and version</h2>
+  <p class="text-sm text-base-content/70 max-w-3xl mb-4">
+    JSON includes the full release history for the selected versions and uses the
+    <a class="link" href="windows_data_feed.schema.json">same schema</a> as the full feed.
+    Each selection has its own UpdateHash. RSS includes the latest security release per version.
+  </p>
+  {% macro feed_row(name, path) %}
+  <div class="flex items-center gap-4 py-2 border-b border-base-300">
+    <span class="mr-auto">{{ name }}</span>
+    <a class="link underline-offset-4" href="v1/{{ path }}.json" aria-label="{{ name }} JSON feed">JSON</a>
+    <a class="link underline-offset-4" href="v1/{{ path }}.rss" aria-label="{{ name }} RSS feed">RSS</a>
+  </div>
+  {% endmacro %}
+  <div class="grid gap-6 md:grid-cols-3 text-sm">
+    {% for family, versions in feed_groups.items() %}
+    <div>
+      <div class="font-semibold">{{ feed_row(family, slug(family)) }}</div>
+      {% for version in versions %}
+      {{ feed_row(version.OSVersion, version.feed_path) }}
+      {% endfor %}
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="mb-12">
   <h2 class="text-lg font-semibold mb-4 pb-2 border-b border-base-300">Checking for changes</h2>
   <div class="text-sm space-y-2 max-w-3xl">
-    <p>Poll <code>metadata.json</code> and compare <code>UpdateHash</code> with the hash of your last successful feed download.
+    <p>For the full feed, poll <code>metadata.json</code> and compare <code>UpdateHash</code> with the hash of your last successful feed download.
       Fetch the full feed only when the hash changes. Save the hash from the downloaded feed after processing it.</p>
     <p><code>LastCheck</code> advances on each run, so the metadata and full feed can have new ETags even when the patch data is unchanged.
       For RSS and the CVE index, save each URL’s <code>ETag</code> and send it back as <code>If-None-Match</code>.

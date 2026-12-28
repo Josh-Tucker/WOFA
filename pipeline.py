@@ -4,6 +4,7 @@ WOFA Pipeline — entry point.
 
 Fetches Windows security update data from public sources and writes:
   output/v1/windows_data_feed.json  — full feed with CVE severity/exploitation data
+  output/v1/<family>[/<version>].{json,rss} — filtered feeds
   output/metadata.json              — hash + timestamp
   output/windows_release_feed.rss   — RSS feed (latest release per OS version)
 
@@ -11,8 +12,6 @@ Usage:
   python pipeline.py
 """
 
-import hashlib
-import json
 import logging
 import sys
 from datetime import datetime, timezone
@@ -20,7 +19,7 @@ from pathlib import Path
 
 from fastjsonschema import JsonSchemaException
 
-from processors import merge, rss, site
+from processors import api, merge, rss, site
 from processors.api import write_json
 
 logging.basicConfig(
@@ -36,18 +35,16 @@ OUTPUT = Path("output")
 def main() -> None:
     logger.info("WOFA pipeline starting")
 
-    # Build feed
-    feed = merge.build_feed()
-
-    # Compute a stable hash of the content (before adding timestamp)
-    canonical = json.dumps(feed, sort_keys=True, ensure_ascii=False)
-    feed_hash = hashlib.sha256(canonical.encode()).hexdigest()
+    data = merge.build_feed()
     timestamp = datetime.now(timezone.utc).isoformat()
-
-    feed["UpdateHash"] = feed_hash
-    feed["LastCheck"] = timestamp
-
+    feed = api.stamp_feed(data, timestamp)
+    feed_hash = feed["UpdateHash"]
     write_json(OUTPUT / "v1" / "windows_data_feed.json", feed)
+
+    for path, label, entries in api.scoped_feeds(feed):
+        subset = api.stamp_feed({**data, "OSVersions": entries}, timestamp)
+        write_json(OUTPUT / "v1" / f"{path}.json", subset, schema="windows_data_feed")
+        rss.write_rss(OUTPUT / "v1" / f"{path}.rss", subset, label=label)
 
     # Metadata summary
     total_cves = sum(

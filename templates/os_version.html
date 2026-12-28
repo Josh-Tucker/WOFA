@@ -1,6 +1,7 @@
 {% extends "base.html" %}
 {% block title %}{{ os.OSVersion }} | WOFA{% endblock %}
 {% block head %}
+<link rel="alternate" type="application/rss+xml" title="{{ os.OSVersion }} security updates" href="v1/{{ os.feed_path }}.rss">
 <style>
   .os-page h2 { font-size: 1.125rem; font-weight: 600; }
   .os-page section { margin-top: 1.75rem; }
@@ -53,6 +54,10 @@
     {% if os.is_insider %}<span class="text-info">Insider Preview</span>
     {% elif os.out_of_support %}<a href="#support" class="badge badge-error">End of Life</a>
     {% elif os.support_badge %}<a href="#support" class="link underline-offset-2 text-base-content/70 text-sm">{{ os.support_badge }}</a>{% endif %}
+    <div class="sm:ml-auto flex gap-4 text-sm">
+      <a class="link underline-offset-4" href="v1/{{ os.feed_path }}.json">JSON feed</a>
+      <a class="link underline-offset-4" href="v1/{{ os.feed_path }}.rss">RSS feed</a>
+    </div>
   </div>
   {% if os.out_of_support %}
   <p class="mt-2 text-sm text-error">Support has ended. The last recorded build does not establish current security coverage.</p>
