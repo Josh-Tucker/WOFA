@@ -4628,13 +4628,6 @@
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87703"
             },
-            "CVE-2026-105537": {
-              "severity": "Important",
-              "cvss_score": 5.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105537"
-            },
             "CVE-2026-100223": {
               "severity": "Important",
               "cvss_score": 7.8,
@@ -4844,6 +4837,13 @@
               "actively_exploited": false,
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105533"
+            },
+            "CVE-2026-105537": {
+              "severity": "Important",
+              "cvss_score": 5.5,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105537"
             },
             "CVE-2026-105540": {
               "severity": "Important",
@@ -8863,13 +8863,6 @@
               "actively_exploited": false,
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97015"
-            },
-            "CVE-2026-96321": {
-              "severity": "Important",
-              "cvss_score": 5.5,
-              "actively_exploited": false,
-              "in_kev": false,
-              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96321"
             },
             "CVE-2026-100201": {
               "severity": "Important",
@@ -14470,6 +14463,13 @@
               "actively_exploited": false,
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96319"
+            },
+            "CVE-2026-96321": {
+              "severity": "Important",
+              "cvss_score": 5.5,
+              "actively_exploited": false,
+              "in_kev": false,
+              "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96321"
             },
             "CVE-2026-96322": {
               "severity": "Important",
@@ -24148,5 +24148,5 @@
     }
   ],
   "UpdateHash": "db11e279695c0a84076ae0d652c4b37389d0c4f0f22c0899b367a80d5f22e451",
-  "LastCheck": "2026-12-28T10:50:25.040092+00:00"
+  "LastCheck": "2026-12-28T17:15:42.315131+00:00"
 }
