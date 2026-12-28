@@ -1,13 +1,15 @@
 """
 RSS feed generator.
 
-Produces an RSS 2.0 feed from the WOFA v2 feed data, with one entry
+Produces an RSS 2.0 feed from the WOFA feed data, with one entry
 per OS version's latest release. Uses feedgen.
 """
 
 import contextlib
 import logging
+import re
 from datetime import datetime, timezone
+from pathlib import Path
 
 from feedgen.feed import FeedGenerator
 
@@ -21,9 +23,20 @@ FEED_DESCRIPTION = (
 )
 
 
+def write_rss(path: Path, feed: dict) -> None:
+    """Preserve lastBuildDate and HTTP validators across unchanged builds."""
+    content = generate_rss(feed).encode("utf-8")
+    if path.exists():
+        date_tag = re.compile(rb"<lastBuildDate>[^<]*</lastBuildDate>")
+        if date_tag.sub(b"", path.read_bytes(), count=1) == date_tag.sub(b"", content, count=1):
+            return
+    path.write_bytes(content)
+    logger.info("Written %s", path)
+
+
 def generate_rss(v2_feed: dict) -> str:
     """
-    Generate an RSS feed string from a v2 feed dict.
+    Generate an RSS feed string from a feed dict.
     Each OS version's latest security release becomes one RSS entry.
     """
     fg = FeedGenerator()

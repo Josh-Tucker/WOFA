@@ -1,0 +1,113 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [ "Version", "OSVersions", "UpdateHash", "LastCheck" ],
+  "properties": {
+    "Version": { "const": "1.0" },
+    "OSVersions": {
+      "type": "array",
+      "items": { "$ref": "#/definitions/os" }
+    },
+    "UpdateHash": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "LastCheck": { "type": "string", "format": "date-time" }
+  },
+  "definitions": {
+    "os": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [ "OSVersion", "Group", "VersionLabel", "IsInsider", "SupportEndDate", "Latest", "SecurityReleases", "NonSecurityReleases" ],
+      "properties": {
+        "OSVersion": { "type": "string" },
+        "Group": { "type": "string" },
+        "VersionLabel": { "type": "string" },
+        "IsInsider": { "type": "boolean" },
+        "SupportEndDate": { "$ref": "#/definitions/support" },
+        "Latest": { "$ref": "#/definitions/latest" },
+        "SecurityReleases": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/release" }
+        },
+        "NonSecurityReleases": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/preview" }
+        }
+      }
+    },
+    "support": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [ "HomePro", "EnterpriseEducation" ],
+      "properties": {
+        "HomePro": { "type": [ "string", "null" ] },
+        "EnterpriseEducation": { "type": [ "string", "null" ] }
+      }
+    },
+    "latest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [ "UpdateName", "ProductVersion", "ReleaseDate", "SecurityInfo", "ActivelyExploitedCVEs", "UniqueCVEsCount" ],
+      "properties": {
+        "UpdateName": { "type": [ "string", "null" ] },
+        "ProductVersion": { "type": [ "string", "null" ] },
+        "ReleaseDate": { "type": [ "string", "null" ] },
+        "SecurityInfo": { "type": [ "string", "null" ] },
+        "ActivelyExploitedCVEs": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "UniqueCVEsCount": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "release": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [ "UpdateName", "ReleaseDate", "ProductVersion", "SecurityInfo", "CVEs", "ActivelyExploitedCVEs", "UniqueCVEsCount", "DaysSincePreviousRelease", "Supersedes", "PatchTuesdayRelease" ],
+      "properties": {
+        "UpdateName": { "type": "string" },
+        "ReleaseDate": { "type": "string" },
+        "ProductVersion": { "type": "string" },
+        "SecurityInfo": { "type": "string" },
+        "CVEs": {
+          "type": "object",
+          "additionalProperties": { "$ref": "#/definitions/vulnerability" }
+        },
+        "ActivelyExploitedCVEs": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "UniqueCVEsCount": { "type": "integer", "minimum": 0 },
+        "DaysSincePreviousRelease": { "type": [ "integer", "null" ] },
+        "Supersedes": { "type": [ "string", "null" ] },
+        "PatchTuesdayRelease": { "type": "boolean" }
+      }
+    },
+    "preview": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [ "UpdateType", "ReleaseDate", "ProductVersion", "KB", "SecurityInfo" ],
+      "properties": {
+        "UpdateType": { "type": "string" },
+        "ReleaseDate": { "type": "string" },
+        "ProductVersion": { "type": "string" },
+        "KB": { "type": "string" },
+        "SecurityInfo": { "type": [ "string", "null" ] }
+      }
+    },
+    "vulnerability": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [ "severity", "cvss_score", "actively_exploited", "in_kev", "nist_url" ],
+      "properties": {
+        "severity": { "type": [ "string", "null" ] },
+        "cvss_score": { "type": [ "number", "null" ] },
+        "actively_exploited": { "type": "boolean" },
+        "in_kev": { "type": "boolean" },
+        "nist_url": { "type": "string" }
+      }
+    }
+  }
+}

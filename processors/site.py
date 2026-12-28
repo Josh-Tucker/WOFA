@@ -14,6 +14,7 @@ from zoneinfo import ZoneInfo
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 import config
+from processors.api import write_json
 from processors.support import additional_support, program_badge
 
 logger = logging.getLogger(__name__)
@@ -351,7 +352,6 @@ def build_cve_index(os_versions: list[dict]) -> dict:
 
 def generate(feed: dict) -> None:
     """Render all site pages from the feed dict and write to output/."""
-    import json
     from urllib.parse import quote_plus
 
     env = Environment(
@@ -420,9 +420,8 @@ def generate(feed: dict) -> None:
 
     cve_index = build_cve_index(os_versions)
     index_path = OUTPUT_DIR / "v1" / "cve_index.json"
-    index_path.parent.mkdir(parents=True, exist_ok=True)
-    index_path.write_text(json.dumps(cve_index, ensure_ascii=False))
-    logger.info("Written output/v1/cve_index.json (%d CVEs)", len(cve_index))
+    write_json(index_path, cve_index, indent=None)
+    logger.info("CVE index contains %d CVEs", len(cve_index))
 
     tmpl = env.get_template("cve_search.html")
     html = tmpl.render(**base_ctx, current_slug="cve-search")

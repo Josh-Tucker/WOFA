@@ -18,7 +18,10 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
+from fastjsonschema import JsonSchemaException
+
 from processors import merge, rss, site
+from processors.api import write_json
 
 logging.basicConfig(
     level=logging.INFO,
@@ -28,12 +31,6 @@ logging.basicConfig(
 logger = logging.getLogger("wofa.pipeline")
 
 OUTPUT = Path("output")
-
-
-def _write_json(path: Path, data: dict) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(data, indent=2, ensure_ascii=False))
-    logger.info("Written %s", path)
 
 
 def main() -> None:
@@ -50,7 +47,7 @@ def main() -> None:
     feed["UpdateHash"] = feed_hash
     feed["LastCheck"] = timestamp
 
-    _write_json(OUTPUT / "v1" / "windows_data_feed.json", feed)
+    write_json(OUTPUT / "v1" / "windows_data_feed.json", feed)
 
     # Metadata summary
     total_cves = sum(
@@ -73,20 +70,20 @@ def main() -> None:
         "TotalCVEsTracked": total_cves,
         "TotalActivelyExploited": total_exploited,
     }
-    _write_json(OUTPUT / "metadata.json", metadata)
+    write_json(OUTPUT / "metadata.json", metadata)
 
     # RSS
     try:
-        rss_content = rss.generate_rss(feed)
-        rss_path = OUTPUT / "windows_release_feed.rss"
-        rss_path.write_text(rss_content)
-        logger.info("Written %s", rss_path)
+        rss.write_rss(OUTPUT / "windows_release_feed.rss", feed)
     except Exception as exc:
         logger.warning("RSS generation failed (non-fatal): %s", exc)
 
     # Static site
     try:
         site.generate(feed)
+    except JsonSchemaException:
+        # A breaking CVE index change must block publication.
+        raise
     except Exception as exc:
         logger.warning("Site generation failed (non-fatal): %s", exc)
 

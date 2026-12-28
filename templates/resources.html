@@ -47,7 +47,8 @@
         <div class="flex items-center gap-2 flex-wrap">
           <span class="font-mono text-xs text-base-content/60">GET</span>
           <code class="font-mono text-sm" x-text="base + 'v1/windows_data_feed.json'">v1/windows_data_feed.json</code>
-          <a href="v1/windows_data_feed.json" target="_blank" class="btn btn-xs btn-ghost ml-auto">Open ↗</a>
+          <a href="windows_data_feed.schema.json" class="link text-xs ml-auto">JSON Schema</a>
+          <a href="v1/windows_data_feed.json" target="_blank" class="btn btn-xs btn-ghost">Open ↗</a>
         </div>
         <p class="text-sm text-base-content/60 mt-1">
           Full security feed — all tracked OS versions with per-release CVE data, exploitation status, and build versions.
@@ -61,7 +62,8 @@
         <div class="flex items-center gap-2 flex-wrap">
           <span class="font-mono text-xs text-base-content/60">GET</span>
           <code class="font-mono text-sm" x-text="base + 'v1/cve_index.json'">v1/cve_index.json</code>
-          <a href="v1/cve_index.json" target="_blank" class="btn btn-xs btn-ghost ml-auto">Open ↗</a>
+          <a href="cve_index.schema.json" class="link text-xs ml-auto">JSON Schema</a>
+          <a href="v1/cve_index.json" target="_blank" class="btn btn-xs btn-ghost">Open ↗</a>
         </div>
         <p class="text-sm text-base-content/60 mt-1">
           Flat CVE index keyed by CVE ID. Each entry lists severity, CVSS score, exploitation flags, and all
@@ -75,7 +77,8 @@
         <div class="flex items-center gap-2 flex-wrap">
           <span class="font-mono text-xs text-base-content/60">GET</span>
           <code class="font-mono text-sm" x-text="base + 'metadata.json'">metadata.json</code>
-          <a href="metadata.json" target="_blank" class="btn btn-xs btn-ghost ml-auto">Open ↗</a>
+          <a href="metadata.schema.json" class="link text-xs ml-auto">JSON Schema</a>
+          <a href="metadata.json" target="_blank" class="btn btn-xs btn-ghost">Open ↗</a>
         </div>
         <p class="text-sm text-base-content/60 mt-1">
           Lightweight summary — update hash, last check timestamp, and aggregate counts.
@@ -98,6 +101,17 @@
       </div>
     </div>
 
+  </div>
+</section>
+
+<section class="mb-12">
+  <h2 class="text-lg font-semibold mb-4 pb-2 border-b border-base-300">Checking for changes</h2>
+  <div class="text-sm space-y-2 max-w-3xl">
+    <p>Poll <code>metadata.json</code> and compare <code>UpdateHash</code> with the hash of your last successful feed download.
+      Fetch the full feed only when the hash changes. Save the hash from the downloaded feed after processing it.</p>
+    <p><code>LastCheck</code> advances on each run, so the metadata and full feed can have new ETags even when the patch data is unchanged.
+      For RSS and the CVE index, save each URL’s <code>ETag</code> and send it back as <code>If-None-Match</code>.
+      On <code>304 Not Modified</code>, reuse your cached copy.</p>
   </div>
 </section>
 
@@ -125,7 +139,7 @@
   | jq '[.OSVersions[].SecurityReleases[].ActivelyExploitedCVEs[]] | unique | sort[]'</code></pre>
       </div>
       <div>
-        <p class="text-sm text-base-content/60 mb-2">Check when the feed was last updated:</p>
+        <p class="text-sm text-base-content/60 mb-2">Check the last run and feed hash:</p>
         <pre><code class="language-bash">curl -s {{ site_url }}/metadata.json | jq '{LastCheck, UpdateHash}'</code></pre>
       </div>
       <div>
@@ -154,24 +168,28 @@ for os_entry in feed["OSVersions"]:
         print(f"  {cve}")</code></pre>
       </div>
       <div>
-        <p class="text-sm text-base-content/60 mb-2">Alert when a new patch drops by polling the metadata hash:</p>
+        <p class="text-sm text-base-content/60 mb-2">Detect feed changes by polling the metadata hash:</p>
         <pre><code class="language-python">import requests, time
 
 METADATA_URL = "{{ site_url }}/metadata.json"
 
-def get_hash():
-    return requests.get(METADATA_URL, timeout=10).json()["UpdateHash"]
-
-last_hash = get_hash()
-print(f"Watching for updates (current hash: {last_hash[:12]})")
+FEED_URL = "{{ site_url }}/v1/windows_data_feed.json"
+etag = last_hash = None
 
 while True:
-    time.sleep(3600)  # check every hour
-    current = get_hash()
-    if current != last_hash:
-        print(f"Feed updated! New hash: {current[:12]}")
-        last_hash = current
-        # trigger your downstream workflow here</code></pre>
+    headers = {"If-None-Match": etag} if etag else {}
+    response = requests.get(METADATA_URL, headers=headers, timeout=10)
+    response.raise_for_status()
+    if response.status_code != 304:
+        if response.json()["UpdateHash"] != last_hash:
+            download = requests.get(FEED_URL, timeout=60)
+            download.raise_for_status()
+            feed = download.json()
+            # Process the feed before saving its hash.
+            print(f"Feed updated! New hash: {feed['UpdateHash'][:12]}")
+            last_hash = feed["UpdateHash"]
+        etag = response.headers.get("ETag")
+    time.sleep(3600)</code></pre>
       </div>
       <div>
         <p class="text-sm text-base-content/60 mb-2">Search the CVE index for CISA KEV entries:</p>
@@ -262,7 +280,7 @@ if ($entry) {
           <thead><tr><th>Field</th><th>Type</th><th class="font-sans font-normal text-base-content/60">Description</th></tr></thead>
           <tbody>
             <tr><td>Version</td><td class="text-info">string</td><td class="font-sans text-base-content/70">Feed schema version</td></tr>
-            <tr><td>UpdateHash</td><td class="text-info">string</td><td class="font-sans text-base-content/70">SHA-256 of the canonical feed content — use to detect changes</td></tr>
+            <tr><td>UpdateHash</td><td class="text-info">string</td><td class="font-sans text-base-content/70">SHA-256 of the feed excluding UpdateHash and LastCheck, encoded as UTF-8 with sorted keys</td></tr>
             <tr><td>LastCheck</td><td class="text-info">string</td><td class="font-sans text-base-content/70">ISO 8601 UTC timestamp of last pipeline run</td></tr>
             <tr><td>OSVersions</td><td class="text-warning">array</td><td class="font-sans text-base-content/70">One entry per tracked Windows version</td></tr>
           </tbody>
@@ -278,11 +296,15 @@ if ($entry) {
           <thead><tr><th>Field</th><th>Type</th><th class="font-sans font-normal text-base-content/60">Description</th></tr></thead>
           <tbody>
             <tr><td>OSVersion</td><td class="text-info">string</td><td class="font-sans text-base-content/70">Human-readable OS name, e.g. <code>Windows 11 24H2</code></td></tr>
-            <tr><td>SupportEndDate</td><td class="text-warning">object</td><td class="font-sans text-base-content/70">End-of-servicing dates by edition — see below. <code>null</code> if unavailable.</td></tr>
-            <tr><td>SupportEndDate.HomePro</td><td class="text-info">string</td><td class="font-sans text-base-content/70">End date for Home/Pro editions (<code>YYYY-MM-DD</code>). <code>null</code> for Server.</td></tr>
-            <tr><td>SupportEndDate.EnterpriseEducation</td><td class="text-info">string</td><td class="font-sans text-base-content/70">End date for Enterprise/Education editions, or Extended End Date for Server.</td></tr>
-            <tr><td>Latest</td><td class="text-warning">object</td><td class="font-sans text-base-content/70">Snapshot of the most recent release's key fields</td></tr>
-            <tr><td>SecurityReleases</td><td class="text-warning">array</td><td class="font-sans text-base-content/70">All tracked monthly security releases, newest first</td></tr>
+            <tr><td>Group</td><td class="text-info">string</td><td class="font-sans text-base-content/70">OS family, e.g. Windows 11</td></tr>
+            <tr><td>VersionLabel</td><td class="text-info">string</td><td class="font-sans text-base-content/70">Version within the family, e.g. 24H2</td></tr>
+            <tr><td>IsInsider</td><td class="text-success">boolean</td><td class="font-sans text-base-content/70">Insider Preview build</td></tr>
+            <tr><td>SupportEndDate</td><td class="text-warning">object</td><td class="font-sans text-base-content/70">End-of-servicing dates by edition. Either date can be <code>null</code>.</td></tr>
+            <tr><td>SupportEndDate.HomePro</td><td class="text-info">string | null</td><td class="font-sans text-base-content/70">End date for Home/Pro editions (<code>YYYY-MM-DD</code>). <code>null</code> for Server.</td></tr>
+            <tr><td>SupportEndDate.EnterpriseEducation</td><td class="text-info">string | null</td><td class="font-sans text-base-content/70">End date for Enterprise/Education editions, or Extended End Date for Server.</td></tr>
+            <tr><td>Latest</td><td class="text-warning">object</td><td class="font-sans text-base-content/70">First security release’s UpdateName, ProductVersion, ReleaseDate and SecurityInfo (null if absent), ActivelyExploitedCVEs and UniqueCVEsCount (empty array and zero if absent)</td></tr>
+            <tr><td>SecurityReleases</td><td class="text-warning">array</td><td class="font-sans text-base-content/70">Monthly and out-of-band releases, newest first</td></tr>
+            <tr><td>NonSecurityReleases</td><td class="text-warning">array</td><td class="font-sans text-base-content/70">Preview builds or Insider history. Each entry has UpdateType, ReleaseDate, ProductVersion, KB and SecurityInfo (strings, SecurityInfo can be null).</td></tr>
           </tbody>
         </table>
       </div>
@@ -295,15 +317,15 @@ if ($entry) {
         <table class="table table-sm font-mono text-sm">
           <thead><tr><th>Field</th><th>Type</th><th class="font-sans font-normal text-base-content/60">Description</th></tr></thead>
           <tbody>
-            <tr><td>UpdateName</td><td class="text-info">string</td><td class="font-sans text-base-content/70">KB article title, e.g. <code>2025-03 Cumulative Update for Windows 11 (KB5053598)</code></td></tr>
+            <tr><td>UpdateName</td><td class="text-info">string</td><td class="font-sans text-base-content/70">WOFA release name, e.g. <code>Windows 11 24H2 - March 2025 Security Update (KB5053598)</code></td></tr>
             <tr><td>ReleaseDate</td><td class="text-info">string</td><td class="font-sans text-base-content/70">Release date in <code>YYYY-MM-DD</code> format</td></tr>
             <tr><td>ProductVersion</td><td class="text-info">string</td><td class="font-sans text-base-content/70">Full OS build string, e.g. <code>10.0.26100.3476</code></td></tr>
             <tr><td>SecurityInfo</td><td class="text-info">string</td><td class="font-sans text-base-content/70">URL to the Microsoft KB support article</td></tr>
-            <tr><td>CVEs</td><td class="text-warning">object</td><td class="font-sans text-base-content/70">Map of CVE ID → CVE detail object</td></tr>
+            <tr><td>CVEs</td><td class="text-warning">object</td><td class="font-sans text-base-content/70">Map of CVE or advisory ID to details. An empty map can mean no MSRC match.</td></tr>
             <tr><td>ActivelyExploitedCVEs</td><td class="text-warning">array</td><td class="font-sans text-base-content/70">CVE IDs that are actively exploited in the wild</td></tr>
             <tr><td>UniqueCVEsCount</td><td class="text-success">number</td><td class="font-sans text-base-content/70">Total distinct CVEs patched in this release</td></tr>
-            <tr><td>DaysSincePreviousRelease</td><td class="text-success">number</td><td class="font-sans text-base-content/70">Days elapsed since the previous release for this OS version</td></tr>
-            <tr><td>Supersedes</td><td class="text-info">string</td><td class="font-sans text-base-content/70">KB number of the update this release supersedes</td></tr>
+            <tr><td>DaysSincePreviousRelease</td><td class="text-success">number | null</td><td class="font-sans text-base-content/70">Days elapsed since the previous release for this OS version</td></tr>
+            <tr><td>Supersedes</td><td class="text-info">string | null</td><td class="font-sans text-base-content/70">KB number of the update this release supersedes</td></tr>
             <tr><td>PatchTuesdayRelease</td><td class="text-success">boolean</td><td class="font-sans text-base-content/70"><code>true</code> for regular monthly Patch Tuesday releases; <code>false</code> for out-of-band updates</td></tr>
           </tbody>
         </table>
@@ -317,14 +339,23 @@ if ($entry) {
         <table class="table table-sm font-mono text-sm">
           <thead><tr><th>Field</th><th>Type</th><th class="font-sans font-normal text-base-content/60">Description</th></tr></thead>
           <tbody>
-            <tr><td>severity</td><td class="text-info">string</td><td class="font-sans text-base-content/70"><code>Critical</code>, <code>Important</code>, <code>Moderate</code>, or <code>Low</code></td></tr>
-            <tr><td>cvss_score</td><td class="text-success">number</td><td class="font-sans text-base-content/70">CVSS v3 base score (0.0–10.0)</td></tr>
+            <tr><td>severity</td><td class="text-info">string | null</td><td class="font-sans text-base-content/70"><code>Critical</code>, <code>Important</code>, <code>Moderate</code>, or <code>Low</code></td></tr>
+            <tr><td>cvss_score</td><td class="text-success">number | null</td><td class="font-sans text-base-content/70">CVSS v3 base score (0.0–10.0)</td></tr>
             <tr><td>actively_exploited</td><td class="text-success">boolean</td><td class="font-sans text-base-content/70"><code>true</code> if exploitation in the wild is confirmed</td></tr>
             <tr><td>in_kev</td><td class="text-success">boolean</td><td class="font-sans text-base-content/70"><code>true</code> if listed in the CISA Known Exploited Vulnerabilities catalog</td></tr>
             <tr><td>nist_url</td><td class="text-info">string</td><td class="font-sans text-base-content/70">Direct link to the NVD entry at <code>nvd.nist.gov</code></td></tr>
           </tbody>
         </table>
       </div>
+    </div>
+
+    <div class="text-sm space-y-2 max-w-3xl">
+      <h3 class="font-semibold">metadata.json</h3>
+      <p>UpdateHash and LastCheck match the full feed. OSVersionsTracked and TotalSecurityReleases count versions and releases.
+        TotalCVEsTracked and TotalActivelyExploited sum counts across releases. The same ID can count more than once.</p>
+      <h3 class="font-semibold">v1/cve_index.json</h3>
+      <p>Each CVE or advisory ID maps to severity, cvss_score, actively_exploited, in_kev and an affected array.
+        Each affected entry contains os, slug, kb, release_date, security_info and product_version (strings).</p>
     </div>
 
     <!-- Example snippet -->
@@ -337,11 +368,16 @@ if ($entry) {
   "OSVersions": [
     {
       "OSVersion": "Windows 11 24H2",
+      "Group": "Windows 11",
+      "VersionLabel": "24H2",
+      "IsInsider": false,
+      "NonSecurityReleases": [],
       "SupportEndDate": {
         "HomePro": "2026-10-13",
         "EnterpriseEducation": "2027-10-12"
       },
       "Latest": {
+        "UpdateName": "Windows 11 24H2 - March 2025 Security Update (KB5053598)",
         "ReleaseDate": "2025-03-11",
         "ProductVersion": "10.0.26100.3476",
         "SecurityInfo": "https://support.microsoft.com/help/5053598",
@@ -350,7 +386,7 @@ if ($entry) {
       },
       "SecurityReleases": [
         {
-          "UpdateName": "2025-03 Cumulative Update for Windows 11 (KB5053598)",
+          "UpdateName": "Windows 11 24H2 - March 2025 Security Update (KB5053598)",
           "ReleaseDate": "2025-03-11",
           "ProductVersion": "10.0.26100.3476",
           "SecurityInfo": "https://support.microsoft.com/help/5053598",
