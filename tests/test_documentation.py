@@ -30,6 +30,19 @@ class DocumentationTests(TestCase):
     def page(self, name):
         return BeautifulSoup((self.output / name).read_text(), "html.parser")
 
+    def test_homepage_assets_and_accessible_labels(self):
+        page = self.page("index.html")
+        self.assertTrue(page.select_one('meta[name="description"]')["content"].strip())
+        self.assertTrue(page.select_one("#nav-drawer")["aria-label"].strip())
+        for tag in page.select('link[rel="stylesheet"], script[src]'):
+            path = tag.get("href") or tag["src"]
+            self.assertTrue((self.output / path).is_file(), path)
+            if tag.name == "script" and tag.find_parent("head"):
+                self.assertTrue(tag.has_attr("defer"), path)
+        for button in page.select("button[data-feed-url]"):
+            name = button.get("aria-label", button.get_text(" ", strip=True))
+            self.assertIn("Copy URL", name)
+
     def test_directory_matches_published_feed_paths(self):
         links = [a["href"] for a in self.page("feeds.html").select("#directory a")]
         expected = ["v1/windows_data_feed.json", "windows_release_feed.rss"]

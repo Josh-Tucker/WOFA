@@ -48,6 +48,13 @@ This installs a pre-commit hook that runs ruff lint and format checks automatica
 
 ---
 
+## Frontend assets
+
+The Python pipeline copies the built CSS and Alpine.js from `static/`.
+After changing template classes, Tailwind configuration or frontend dependencies,
+run `npm ci` and `npm run build`. Include the updated `static/wofa.min.css` and
+`static/alpine.min.js` in the same commit.
+
 ## Running the pipeline
 
 ```sh

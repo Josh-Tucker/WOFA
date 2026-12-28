@@ -40,7 +40,7 @@
       <h2 class="font-semibold text-lg">{{ format }} feed</h2>
       <a href="docs-{{ 'api' if format == 'JSON' else 'rss' }}.html" class="link text-sm text-base-content/70">Reference</a>
       <button type="button" class="btn btn-ghost btn-sm ml-auto" hidden
-              data-feed-url="{{ site_url.rstrip('/') }}/{{ path }}" aria-label="Copy {{ format }} feed URL"><span>Copy URL</span></button>
+              data-feed-url="{{ site_url.rstrip('/') }}/{{ path }}"><span>Copy URL</span><span class="sr-only"> for {{ format }} feed</span></button>
     </div>
     <a href="{{ path }}" class="feed-link inline-block font-mono text-xs sm:text-sm text-info underline underline-offset-4 [overflow-wrap:anywhere] my-2">{{ site_url.rstrip('/') }}/{{ path }}</a>
     <p class="text-sm text-base-content/70">{{ description }}</p>

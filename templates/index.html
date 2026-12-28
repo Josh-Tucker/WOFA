@@ -17,18 +17,19 @@
   <div class="grid grid-cols-[1fr_auto] items-center py-2">
     <a href="{{ path }}" class="link underline-offset-4 font-semibold w-fit">{{ name }} feed</a>
     <button type="button" class="btn btn-sm btn-ghost w-28 px-1 flex-nowrap whitespace-nowrap text-base-content/70"
-            data-feed-url="{{ site_url.rstrip('/') }}/{{ path }}" aria-label="Copy {{ name }} feed URL" hidden>
+            data-feed-url="{{ site_url.rstrip('/') }}/{{ path }}" hidden>
       <svg aria-hidden="true" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
         <rect x="8" y="8" width="13" height="13" rx="2"/>
         <path d="M16 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h1"/>
       </svg>
-      <span aria-live="polite">Copy URL</span>
+      <span aria-live="polite">Copy URL</span><span class="sr-only"> for {{ name }} feed</span>
     </button>
     <p class="col-span-2 text-sm text-base-content/60">{{ description }}</p>
   </div>
 {% endmacro %}
 
 {% block head %}
+<meta name="description" content="Machine-readable Windows patch and CVE data for system administrators and MDM tools, aggregated from Microsoft and CISA.">
 <link rel="alternate" type="application/rss+xml" title="WOFA Windows updates" href="windows_release_feed.rss">
 <style>
   .briefing table { width: 100%; font-size: .875rem; }
