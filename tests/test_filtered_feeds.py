@@ -86,11 +86,19 @@ class FilteredFeedTests(TestCase):
             self.assertEqual(subset["LastCheck"], full["LastCheck"])
             channel = ElementTree.parse(self.output / "v1" / f"{path}.rss")
             items = channel.findall("channel/item")
-            self.assertCountEqual(
-                [item.findtext("title") for item in items],
-                [entry["Latest"]["UpdateName"] for entry in expected],
-            )
-            self.assertEqual(len({item.findtext("guid") for item in items}), len(expected))
+            self.assert_history(items, expected)
+
+        main = ElementTree.parse(self.output / "windows_release_feed.rss")
+        self.assert_history(main.findall("channel/item"), self.entries)
+
+    def assert_history(self, items, entries):
+        releases = [release for entry in entries for release in entry["SecurityReleases"]]
+        releases.sort(key=lambda release: release["ReleaseDate"], reverse=True)
+        self.assertEqual(
+            [item.findtext("title") for item in items],
+            [release["UpdateName"] for release in releases],
+        )
+        self.assertEqual(len({item.findtext("guid") for item in items}), len(releases))
 
     def test_only_affected_hashes_change(self):
         self.build()
@@ -170,3 +178,29 @@ class FilteredFeedTests(TestCase):
         )
         self.assertEqual(len(self.items("oob")), 5)
         self.assertEqual(self.read("windows-11/24h2")["OSVersions"], [version])
+        preview, *history = self.items("windows-11/24h2")
+        self.assertIn("[Non-security preview]", preview.findtext("title"))
+        self.assertIn("KB9999999", preview.findtext("title"))
+        self.assertNotIn("CVEs addressed", preview.findtext("description"))
+        self.assertTrue(preview.findtext("link").endswith("/windows-11-24h2.html"))
+        self.assert_history(history, [version])
+
+    def test_previews_without_kbs_have_distinct_ids_and_never_enter_alerts(self):
+        version = self.entries[0]
+        version["NonSecurityReleases"] = [
+            {
+                "ReleaseDate": "2026-01-14",
+                "UpdateType": "D",
+                "ProductVersion": build,
+                "KB": "",
+                "SecurityInfo": None,
+            }
+            for build in ("26100.1", "26100.2")
+        ]
+        self.build()
+        items = self.items("windows-11/24h2")
+        self.assertEqual(len({item.findtext("guid") for item in items}), 4)
+        self.assertIn("26100.1", items[1].findtext("title"))
+        self.assertIn("26100.2", items[2].findtext("title"))
+        self.assertEqual(len(self.items("windows-11/24h2/oob")), 1)
+        self.assertEqual(self.items("windows-11/24h2/kev"), [])

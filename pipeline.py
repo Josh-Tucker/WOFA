@@ -6,7 +6,7 @@ Fetches Windows security update data from public sources and writes:
   output/v1/windows_data_feed.json  — full feed with CVE severity/exploitation data
   output/v1/<family>[/<version>].{json,rss} — filtered feeds
   output/metadata.json              — hash + timestamp
-  output/windows_release_feed.rss   — RSS feed (latest release per OS version)
+  output/windows_release_feed.rss   — RSS feed (full tracked release history including previews per OS version)
 
 Usage:
   python pipeline.py

@@ -1,3 +1,4 @@
+import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest import TestCase
@@ -38,10 +39,33 @@ class DocumentationTests(TestCase):
 
     def test_navigation_and_current_page(self):
         for href in ("docs.html", "feeds.html"):
-            self.assertEqual(len(self.page("index.html").select(f'a[href="{href}"]:not(main a)')), 2)
+            self.assertEqual(
+                len(self.page("index.html").select(f'a[href="{href}"]:not(main a)')), 2
+            )
         nav = self.page("docs.html").select_one(".docs-nav")
         for link in nav.select('a[href^="docs"]'):
             name = link["href"]
             page = self.page(name)
             self.assertEqual(page.select_one("h1").get_text(strip=True), link.get_text(strip=True))
             self.assertEqual(page.select_one(".docs-nav [aria-current]")["href"], name)
+
+    def test_search_index_covers_docs_and_links_to_real_sections(self):
+        index = json.loads((self.output / "docs-search.json").read_text())
+        pages = {path.name: self.page(path.name) for path in self.output.glob("docs*.html")}
+        entries = {item["url"]: item for item in index}
+        self.assertEqual(len(index), len(entries))
+        self.assertEqual(set(pages), {url for url in entries if "#" not in url})
+        for url, entry in entries.items():
+            name, _, anchor = url.partition("#")
+            if anchor:
+                heading = pages[name].find(id=anchor)
+                self.assertIsNotNone(heading, url)
+                self.assertEqual(entry["heading"], heading.get_text(" ", strip=True))
+            self.assertNotIn("Documentation menu", entry["text"])
+        self.assertIn("UpdateHash", entries["docs-api.html#root"]["fields"])
+        self.assertTrue(
+            any(
+                item["page"] == "PowerShell" and "Invoke-RestMethod" in item["text"]
+                for item in index
+            )
+        )

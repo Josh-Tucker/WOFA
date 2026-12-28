@@ -8,7 +8,7 @@ Aggregates Windows cumulative security update data from public sources ([MSRC CV
 |---|---|
 | `output/v1/windows_data_feed.json` | Full feed — CVE severity, exploitation status, patch details per OS version |
 | `output/metadata.json` | Summary stats and SHA-256 hash of the feed |
-| `output/windows_release_feed.rss` | RSS feed — latest release per OS version |
+| `output/windows_release_feed.rss` | RSS feed — full tracked release history including previews per OS version |
 | `output/*.html` | Static site for browsing the data |
 
 OS versions are discovered automatically from the MSRC ProductTree — no manual config needed when Microsoft adds a new version.

@@ -6,8 +6,8 @@
     No API keys, no authentication, no rate limits.
   </p>
 <section class="mt-8 space-y-3">
-  <h2 class="text-lg font-semibold">Choose a feed</h2>
-  <p class="text-sm">JSON includes the full release history for the selected versions. RSS includes the latest security release per version.</p>
+  <h2 id="choose-a-feed" class="text-lg font-semibold">Choose a feed</h2>
+  <p class="text-sm">JSON and RSS include the full tracked release history, including non-security previews.</p>
   <div class="flex flex-wrap gap-4 text-sm">
     <a href="feeds.html" class="link underline-offset-4">Feed directory →</a>
     <a href="feeds.html#kev" class="link underline-offset-4">CISA KEV</a>
@@ -15,14 +15,14 @@
   </div>
 </section>
 <section class="mt-8 space-y-3">
-  <h2 class="text-lg font-semibold">Your first API request</h2>
+  <h2 id="your-first-api-request" class="text-lg font-semibold">Your first API request</h2>
         <p class="text-sm text-base-content/60 mb-2">Get the latest build number for Windows 11 24H2:</p>
         <pre><code class="language-bash">curl -s {{ site_url }}/v1/windows-11/24h2.json \
   | jq '.OSVersions[0].Latest.ProductVersion'</code></pre>
   <a class="inline-block link text-sm" href="docs-api.html">JSON API reference →</a>
 </section>
 <section class="mt-8 space-y-3">
-  <h2 class="text-lg font-semibold">Subscribe to updates</h2>
+  <h2 id="subscribe-to-updates" class="text-lg font-semibold">Subscribe to updates</h2>
   <p class="text-sm">Subscribe in any RSS reader to get notified when new patches drop.</p>
   <pre><code class="language-plaintext">{{ site_url.rstrip('/') }}/windows_release_feed.rss</code></pre>
   <a class="inline-block link text-sm" href="docs-rss.html">RSS reference →</a>

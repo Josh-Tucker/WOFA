@@ -23,7 +23,18 @@
     document.addEventListener('DOMContentLoaded', function () { window.hljs?.highlightAll(); });
   })();
 </script>
+<script defer src="docs-search.js"></script>
 <style>
+  .docs-article :is(h2, h3) { scroll-margin-top: 1.5rem; }
+  .docs-article :target { color: var(--focus); }
+  #docs-search { width: min(40rem, 94vw); margin: 10vh auto auto; color: inherit; }
+  #docs-search::backdrop { background: rgb(0 0 0 / .55); }
+  #search-results { max-height: 55dvh; overflow-y: auto; overscroll-behavior: contain; }
+  #search-results a { display: block; padding: .75rem 1.25rem; overflow-wrap: anywhere; }
+  #search-results a:hover, #search-results a:focus { background: oklch(var(--b3)); }
+  #search-results small { display: block; color: var(--muted); font-size: .8rem; }
+  #search-results mark { background: transparent; color: var(--focus); font-weight: 600; }
+  body:has(#docs-search[open]) { overflow: hidden; }
   .docs-nav a { display: block; padding: .32rem .75rem; color: var(--secondary-text); border-left: 2px solid transparent; }
   .docs-nav a:hover, .docs-nav a[aria-current] { color: var(--focus); }
   .docs-nav a[aria-current] { border-color: currentColor; font-weight: 600; }
@@ -48,15 +59,38 @@
 </nav>
 {% endmacro %}
 
+{% macro search_button() %}
+<button type="button" data-search-open hidden aria-haspopup="dialog" aria-controls="docs-search"
+        class="btn btn-sm btn-ghost border-base-300 flex-nowrap whitespace-nowrap text-sm font-normal">
+  <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+    <circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/>
+  </svg>
+  Search docs <kbd class="hidden md:inline ml-3 text-base-content/50">/</kbd>
+</button>
+{% endmacro %}
+
 {% block content %}
+<dialog id="docs-search" class="bg-base-200 border border-base-300 rounded-lg shadow-xl" aria-label="Search documentation">
+  <form method="dialog" class="flex items-center gap-3 px-4 py-3 border-b border-base-300">
+    <input type="search" autofocus autocomplete="off" placeholder="Search documentation" aria-label="Search documentation"
+           class="bg-transparent min-w-0 flex-1 px-1 py-1">
+    <button class="btn btn-ghost btn-sm" aria-label="Close search">Close</button>
+  </form>
+  <p role="status" class="px-5 py-3 text-sm text-base-content/60"></p>
+  <ul id="search-results" class="text-sm"></ul>
+</dialog>
 <div class="md:grid md:grid-cols-[12rem_minmax(0,1fr)] gap-8">
   <aside class="hidden md:block sticky top-6 self-start max-h-[90vh] overflow-auto border-r border-base-300">
+    <div class="mb-5">{{ search_button() }}</div>
     {{ navigation() }}
   </aside>
-  <details class="md:hidden mb-6 border-b border-base-300 pb-3">
-    <summary class="cursor-pointer text-sm font-semibold">Documentation menu</summary>
-    <div class="pt-4">{{ navigation() }}</div>
-  </details>
+  <div class="md:hidden mb-6 border-b border-base-300 pb-3">
+    <div class="float-right">{{ search_button() }}</div>
+    <details class="py-1.5">
+      <summary class="cursor-pointer text-sm font-semibold">Documentation menu</summary>
+      <div class="pt-4">{{ navigation() }}</div>
+    </details>
+  </div>
   <article class="docs-article min-w-0">
     <h1 class="text-2xl sm:text-3xl font-bold tracking-tight mb-5">{{ title }}</h1>
     {% block article %}{% endblock %}

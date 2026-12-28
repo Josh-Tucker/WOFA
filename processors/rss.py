@@ -1,12 +1,13 @@
 """
 RSS feed generator.
 
-Produces an RSS 2.0 feed from the WOFA feed data. Alert feeds include all matches.
+Produces an RSS 2.0 feed from the WOFA feed data. Include all matching releases.
 """
 
 import contextlib
 import logging
 import re
+from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -17,11 +18,10 @@ from processors.api import slug
 
 logger = logging.getLogger(__name__)
 
-FEED_TITLE = "WOFA — Windows Security Updates"
+FEED_TITLE = "WOFA — Windows Updates"
 FEED_LINK = "https://github.com/wofa/wofa"
 FEED_DESCRIPTION = (
-    "Windows cumulative security update feed tracking CVEs, "
-    "exploited vulnerabilities, and patch details per OS version."
+    "Windows release history including monthly updates, out-of-band fixes and previews."
 )
 
 
@@ -37,10 +37,10 @@ def write_rss(path: Path, feed: dict, *, label: str = "", alert: str = "") -> No
 
 
 def generate_rss(feed: dict, *, label: str = "", alert: str = "") -> str:
-    """Keep the original latest-only feeds and include every match for alerts."""
+    """Publish the tracked release history newest first, including all matches for alerts."""
     fg = FeedGenerator()
     link = FEED_LINK
-    title = f"WOFA — {label} security updates" if label else FEED_TITLE
+    title = f"WOFA — {label} updates" if label else FEED_TITLE
     if alert:
         category = {"kev": "CISA KEV", "oob": "Out-of-band updates"}[alert]
         title = f"WOFA — {category} — {label}"
@@ -61,15 +61,22 @@ def generate_rss(feed: dict, *, label: str = "", alert: str = "") -> str:
 
     items = []
     for entry in feed["OSVersions"]:
-        releases = entry["SecurityReleases"]
-        items.extend((entry, release) for release in (releases if alert else releases[:1]))
-    if alert:
-        items.sort(key=lambda item: item[1]["ReleaseDate"], reverse=True)
+        items.extend((entry, release, False) for release in entry["SecurityReleases"])
+        if not alert:
+            items.extend((entry, release, True) for release in entry.get("NonSecurityReleases", []))
+    items.sort(key=lambda item: item[1]["ReleaseDate"], reverse=True)
+    links = Counter(r.get("SecurityInfo") for _, r, preview in items if not preview)
 
-    for os_entry, release in items:
+    for os_entry, release, preview in items:
+        os_name = os_entry["OSVersion"]
         is_insider = os_entry.get("IsInsider", False)
-        update_name = release.get("UpdateName", os_entry["OSVersion"])
-        if is_insider:
+        update_name = release.get("UpdateName", os_name)
+        if preview:
+            kind = "Insider Preview" if is_insider else "Non-security preview"
+            update_name = f"[{kind}] {os_name} - Build {release['ProductVersion']}"
+            if release["KB"]:
+                update_name += f" (KB{release['KB']})"
+        elif is_insider:
             update_name = f"[Insider Preview] {update_name}"
         release_date_str = release.get("ReleaseDate")
         security_info = release.get("SecurityInfo", "")
@@ -87,7 +94,8 @@ def generate_rss(feed: dict, *, label: str = "", alert: str = "") -> str:
         lines = [f"<p><strong>{update_name}</strong></p>"]
         if product_version:
             lines.append(f"<p>Build: {product_version}</p>")
-        lines.append(f"<p>CVEs addressed: {cve_count}</p>")
+        if not preview:
+            lines.append(f"<p>CVEs addressed: {cve_count}</p>")
         if alert == "kev":
             ids = sorted(key for key, cve in release["CVEs"].items() if cve["in_kev"])
             lines.append(f"<p><strong>CISA KEV ({len(ids)}):</strong> {', '.join(ids)}</p>")
@@ -101,14 +109,20 @@ def generate_rss(feed: dict, *, label: str = "", alert: str = "") -> str:
         if security_info:
             lines.append(f'<p><a href="{security_info}">KB article</a></p>')
 
-        fe = fg.add_entry(order="append" if alert else "prepend")
-        guid = security_info or f"{FEED_LINK}/{update_name}"
-        # A single KB can service multiple versions in the same family.
-        if label:
-            guid = f"{guid}#{slug(os_entry['OSVersion'])}"
+        fe = fg.add_entry(order="append")
+        page = f"{config.SITE_URL.rstrip('/')}/{slug(os_name)}.html"
+        if preview:
+            guid = (
+                f"wofa:preview:{slug(os_name)}:{release_date_str}:{product_version}:{release['KB']}"
+            )
+        else:
+            guid = security_info or f"{FEED_LINK}/{update_name}"
+            # Preserve unique legacy GUIDs and distinguish shared KBs across OS versions.
+            if label or links[security_info] > 1:
+                guid = f"{guid}#{slug(os_name)}"
         fe.id(f"{guid}/{alert}" if alert else guid)
         fe.title(f"[CISA KEV] {update_name}" if alert == "kev" else update_name)
-        fe.link(href=security_info or link)
+        fe.link(href=security_info or page)
         fe.description("".join(lines))
         if pub_date:
             fe.pubDate(pub_date)

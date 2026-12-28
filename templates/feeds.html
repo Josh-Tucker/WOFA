@@ -33,7 +33,7 @@
 <div class="mt-8 border-t border-base-300" aria-live="polite">
   {% for format, path, description in [
     ('JSON', 'v1/windows_data_feed.json', 'Full release history for the selected versions'),
-    ('RSS', 'windows_release_feed.rss', 'Latest security release per version')
+    ('RSS', 'windows_release_feed.rss', 'Full release history including previews')
   ] %}
   <section data-format="{{ format|lower }}" class="py-5 border-b border-base-300">
     <div class="flex items-center gap-3">

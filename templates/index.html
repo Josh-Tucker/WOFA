@@ -29,7 +29,7 @@
 {% endmacro %}
 
 {% block head %}
-<link rel="alternate" type="application/rss+xml" title="WOFA Windows security updates" href="windows_release_feed.rss">
+<link rel="alternate" type="application/rss+xml" title="WOFA Windows updates" href="windows_release_feed.rss">
 <style>
   .briefing table { width: 100%; font-size: .875rem; }
   .briefing th, .briefing td { padding: .65rem .75rem; text-align: left; }
@@ -73,7 +73,7 @@
   <div class="lg:border-l border-base-300 lg:pl-8">
     {{ feed_link('JSON', 'v1/windows_data_feed.json', 'Patches, builds and CVEs by OS version') }}
     <hr class="border-base-300">
-    {{ feed_link('RSS', 'windows_release_feed.rss', 'Latest security release per OS version') }}
+    {{ feed_link('RSS', 'windows_release_feed.rss', 'Full release history including previews') }}
   </div>
 </section>
 <script src="copy-feed.js"></script>

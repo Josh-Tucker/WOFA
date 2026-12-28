@@ -15,7 +15,7 @@ WOFA aggregates Windows cumulative security update data from the [MSRC CVRF API]
 
 - **`windows_data_feed.json`** — Full feed with CVE severity, exploitation status, and patch details per OS version
 - **`metadata.json`** — Summary stats and SHA-256 hash of the feed
-- **`windows_release_feed.rss`** — RSS feed of the latest release per OS version
+- **`windows_release_feed.rss`** — RSS feed of the full tracked release history including previews per OS version
 - **Static HTML** — Browseable site for reviewing the data
 
 ## Features

@@ -4,6 +4,7 @@ Static site generator.
 Renders Jinja2 templates against feed data and writes HTML files to the output directory.
 """
 
+import json
 import logging
 import re
 from collections import defaultdict
@@ -15,6 +16,7 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 import config
 from processors.api import feed_groups, slug, version_path, write_json
+from processors.docs_search import index_sections
 from processors.support import additional_support, program_badge
 
 logger = logging.getLogger(__name__)
@@ -440,6 +442,7 @@ def generate(feed: dict) -> None:
         )
         (OUTPUT_DIR / f"{name}.html").write_text(html)
 
+    search_index = []
     for pages in DOC_SECTIONS.values():
         for page, title in pages.items():
             tmpl = env.get_template(f"docs/{page}.html")
@@ -447,7 +450,10 @@ def generate(feed: dict) -> None:
                 **base_ctx, current_slug="docs", page=page, title=title, sections=DOC_SECTIONS
             )
             name = "docs" if page == "start" else f"docs-{page}"
-            (OUTPUT_DIR / f"{name}.html").write_text(html)
+            filename = f"{name}.html"
+            search_index.extend(index_sections(html, filename))
+            (OUTPUT_DIR / filename).write_text(html)
+    (OUTPUT_DIR / "docs-search.json").write_text(json.dumps(search_index, ensure_ascii=False))
 
     # Copy static assets
     for static_file in STATIC_DIR.iterdir():

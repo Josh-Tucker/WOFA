@@ -2,7 +2,7 @@
 {% block article %}
     <div class="flex flex-col gap-4">
       <div>
-        <p class="text-sm text-base-content/60 mb-2">Fetch the feed and print exploited CVEs per OS version:</p>
+        <h2 id="fetch-the-feed-and-print-exploited-cves-per-os-version" class="text-sm text-base-content/60 mb-2">Fetch the feed and print exploited CVEs per OS version:</h2>
         <pre><code class="language-python">import requests
 
 FEED_URL = "{{ site_url }}/v1/windows_data_feed.json"
@@ -17,7 +17,7 @@ for os_entry in feed["OSVersions"]:
         print(f"  {cve}")</code></pre>
       </div>
       <div>
-        <p class="text-sm text-base-content/60 mb-2">Detect feed changes by polling the metadata hash:</p>
+        <h2 id="detect-feed-changes-by-polling-the-metadata-hash" class="text-sm text-base-content/60 mb-2">Detect feed changes by polling the metadata hash:</h2>
         <pre><code class="language-python">import requests, time
 
 METADATA_URL = "{{ site_url }}/metadata.json"
@@ -41,7 +41,7 @@ while True:
     time.sleep(3600)</code></pre>
       </div>
       <div>
-        <p class="text-sm text-base-content/60 mb-2">Search the CVE index for CISA KEV entries:</p>
+        <h2 id="search-the-cve-index-for-cisa-kev-entries" class="text-sm text-base-content/60 mb-2">Search the CVE index for CISA KEV entries:</h2>
         <pre><code class="language-python">import requests
 
 INDEX_URL = "{{ site_url }}/v1/cve_index.json"

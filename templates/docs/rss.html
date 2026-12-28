@@ -1,7 +1,7 @@
 {% extends "docs/layout.html" %}
 {% block article %}
 <section class="mb-12">
-  <h2 class="text-lg font-semibold mb-4 pb-2 border-b border-base-300">Feed Endpoints</h2>
+  <h2 id="feed-endpoints" class="text-lg font-semibold mb-4 pb-2 border-b border-base-300">Feed Endpoints</h2>
   <div class="flex flex-col gap-3">
     <div class="card bg-base-200 border border-base-300">
       <div class="card-body p-5 gap-1">
@@ -11,7 +11,7 @@
           <a href="windows_release_feed.rss" target="_blank" class="btn btn-xs btn-ghost ml-auto">Open ↗</a>
         </div>
         <p class="text-sm text-base-content/60 mt-1">
-          RSS 2.0 feed — one item per OS version for the latest security release. Subscribe in any RSS reader
+          RSS 2.0 includes monthly updates, out-of-band releases and non-security previews for each OS version, newest first. Subscribe in any RSS reader
           to get notified when new patches drop.
         </p>
       </div>
@@ -19,12 +19,12 @@
   </div>
 </section>
 <section class="space-y-4 text-sm">
-  <h2 class="text-lg font-semibold">Feeds by OS and version</h2>
+  <h2 id="feeds-by-os-and-version" class="text-lg font-semibold">Feeds by OS and version</h2>
   <a class="link" href="feeds.html#os-feeds">Select an OS and version</a>
-  <h2 class="text-lg font-semibold">Release alerts</h2>
+  <h2 id="release-alerts" class="text-lg font-semibold">Release alerts</h2>
   <p>RSS includes all matching releases in the tracked history. RSS dates are patch release dates.</p>
   <p><a class="link" href="feeds.html#kev">CISA KEV</a> · <a class="link" href="feeds.html#oob">Out-of-band updates</a></p>
-  <h2 class="text-lg font-semibold">Checking for changes</h2>
+  <h2 id="checking-for-changes" class="text-lg font-semibold">Checking for changes</h2>
   <p>Save each URL’s <code>ETag</code> and send it back as <code>If-None-Match</code>.
      On <code>304 Not Modified</code>, reuse your cached copy.</p>
 </section>

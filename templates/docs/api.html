@@ -1,7 +1,7 @@
 {% extends "docs/layout.html" %}
 {% block article %}
 <section class="mb-12">
-  <h2 class="text-lg font-semibold mb-4 pb-2 border-b border-base-300">Feed Endpoints</h2>
+  <h2 id="feed-endpoints" class="text-lg font-semibold mb-4 pb-2 border-b border-base-300">Feed Endpoints</h2>
   <p class="mb-4 text-sm text-base-content/70">
     <a class="link" href="feeds.html">Feeds by OS and version</a> use the same schema as the full feed.
     Each selection has its own <code>UpdateHash</code>. For
@@ -58,7 +58,7 @@
 </section>
 
 <section class="mb-12">
-  <h2 class="text-lg font-semibold mb-4 pb-2 border-b border-base-300">Checking for changes</h2>
+  <h2 id="checking-for-changes" class="text-lg font-semibold mb-4 pb-2 border-b border-base-300">Checking for changes</h2>
   <div class="text-sm space-y-2 max-w-3xl">
     <p>For the full feed, poll <code>metadata.json</code> and compare <code>UpdateHash</code> with the hash of your last successful feed download.
       Fetch the full feed only when the hash changes. Save the hash from the downloaded feed after processing it.</p>
@@ -76,7 +76,7 @@
 
     <!-- Root -->
     <div>
-      <h3 class="text-sm font-semibold text-base-content/70 uppercase tracking-wide mb-2">Root</h3>
+      <h3 id="root" class="text-sm font-semibold text-base-content/70 uppercase tracking-wide mb-2">Root</h3>
       <div class="card bg-base-200 border border-base-300 overflow-auto">
         <table class="table table-sm font-mono text-sm">
           <thead><tr><th>Field</th><th>Type</th><th class="font-sans font-normal text-base-content/60">Description</th></tr></thead>
@@ -92,7 +92,7 @@
 
     <!-- OSVersions entry -->
     <div>
-      <h3 class="text-sm font-semibold text-base-content/70 uppercase tracking-wide mb-2">OSVersions[ ]</h3>
+      <h3 id="osversions" class="text-sm font-semibold text-base-content/70 uppercase tracking-wide mb-2">OSVersions[ ]</h3>
       <div class="card bg-base-200 border border-base-300 overflow-auto">
         <table class="table table-sm font-mono text-sm">
           <thead><tr><th>Field</th><th>Type</th><th class="font-sans font-normal text-base-content/60">Description</th></tr></thead>
@@ -114,7 +114,7 @@
 
     <!-- SecurityRelease entry -->
     <div>
-      <h3 class="text-sm font-semibold text-base-content/70 uppercase tracking-wide mb-2">SecurityReleases[ ]</h3>
+      <h3 id="securityreleases" class="text-sm font-semibold text-base-content/70 uppercase tracking-wide mb-2">SecurityReleases[ ]</h3>
       <div class="card bg-base-200 border border-base-300 overflow-auto">
         <table class="table table-sm font-mono text-sm">
           <thead><tr><th>Field</th><th>Type</th><th class="font-sans font-normal text-base-content/60">Description</th></tr></thead>
@@ -136,7 +136,7 @@
 
     <!-- CVE entry -->
     <div>
-      <h3 class="text-sm font-semibold text-base-content/70 uppercase tracking-wide mb-2">CVEs{ "CVE-YYYY-NNNNN": … }</h3>
+      <h3 id="cves-cve-yyyy-nnnnn" class="text-sm font-semibold text-base-content/70 uppercase tracking-wide mb-2">CVEs{ "CVE-YYYY-NNNNN": … }</h3>
       <div class="card bg-base-200 border border-base-300 overflow-auto">
         <table class="table table-sm font-mono text-sm">
           <thead><tr><th>Field</th><th>Type</th><th class="font-sans font-normal text-base-content/60">Description</th></tr></thead>
@@ -152,17 +152,17 @@
     </div>
 
     <div class="text-sm space-y-2 max-w-3xl">
-      <h3 class="font-semibold">metadata.json</h3>
+      <h3 id="metadata-json" class="font-semibold">metadata.json</h3>
       <p>UpdateHash and LastCheck match the full feed. OSVersionsTracked and TotalSecurityReleases count versions and releases.
         TotalCVEsTracked and TotalActivelyExploited sum counts across releases. The same ID can count more than once.</p>
-      <h3 class="font-semibold">v1/cve_index.json</h3>
+      <h3 id="v1-cve-index-json" class="font-semibold">v1/cve_index.json</h3>
       <p>Each CVE or advisory ID maps to severity, cvss_score, actively_exploited, in_kev and an affected array.
         Each affected entry contains os, slug, kb, release_date, security_info and product_version (strings).</p>
     </div>
 
     <!-- Example snippet -->
     <div>
-      <h3 class="text-sm font-semibold text-base-content/70 uppercase tracking-wide mb-2">Example Response (abbreviated)</h3>
+      <h3 id="example-response-abbreviated" class="text-sm font-semibold text-base-content/70 uppercase tracking-wide mb-2">Example Response (abbreviated)</h3>
       <pre><code class="language-json">{
   "Version": "1.0",
   "UpdateHash": "a3f9c2...",
