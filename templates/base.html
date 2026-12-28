@@ -20,6 +20,55 @@
       document.documentElement.setAttribute('data-theme', t);
     })();
   </script>
+  {% if posthog_token and posthog_host %}
+  <script>
+    !function(t,e){var o,n,p,r;e.__SV||(window.posthog&&window.posthog.__loaded)||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+    posthog.init({{ posthog_token|tojson }}, {
+      api_host: {{ posthog_host|tojson }},
+      defaults: '2026-01-30',
+      capture_exceptions: true
+    });
+
+    // Delegated so links rendered later by Alpine or rewritten by the feed picker are covered.
+    document.addEventListener('click', function (event) {
+      var link = event.target.closest('a[href]');
+      if (link) {
+        var host = link.hostname;
+        var path = link.pathname;
+        var cve = (link.href.match(/CVE-\d{4}-\d+/i) || [])[0];
+        var source = { 'nvd.nist.gov': 'nvd', 'www.cve.org': 'cve_org', 'msrc.microsoft.com': 'msrc', 'www.cisa.gov': 'cisa_kev' }[host];
+        if (host === location.hostname && /\.(json|rss)$/.test(path) && !path.endsWith('.schema.json')) {
+          window.posthog.capture('feed_link_clicked', { feed_path: path, feed_format: path.split('.').pop() });
+        } else if (source && cve) {
+          window.posthog.capture('cve_reference_clicked', { cve_id: cve.toUpperCase(), source: source });
+        } else if (host === 'support.microsoft.com') {
+          var kb = (link.textContent.match(/KB\s*(\d+)/) || [])[1];
+          window.posthog.capture('kb_article_clicked', { kb: kb || null, article_url: link.href });
+        } else if (host === 'buymeacoffee.com') {
+          window.posthog.capture('donation_link_clicked');
+        } else if (host === 'github.com' && path.startsWith('/Josh-Tucker/WOFA')) {
+          window.posthog.capture('github_link_clicked');
+        }
+        return;
+      }
+      // Capture phase: `open` still holds the state from before this click.
+      var summary = event.target.closest('#releases > details > summary');
+      if (summary && !summary.parentElement.open) {
+        window.posthog.capture('release_details_expanded', { kb: summary.parentElement.id.replace('kb-', '') });
+      }
+    }, true);
+
+    document.addEventListener('copy', function () {
+      var node = document.getSelection().anchorNode;
+      var element = node && (node.nodeType === 1 ? node : node.parentElement);
+      var block = element && element.closest('.docs-article pre');
+      if (!block) return;
+      var code = block.querySelector('code');
+      var language = code && (code.className.match(/language-(\w+)/) || [])[1];
+      window.posthog.capture('code_sample_copied', { page_path: location.pathname, language: language || null });
+    });
+  </script>
+  {% endif %}
   <script defer src="alpine.min.js"></script>
   {% block head %}{% endblock %}
 </head>

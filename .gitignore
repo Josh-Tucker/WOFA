@@ -2,6 +2,9 @@
 .claude/
 PLAN.md
 
+# Local environment variables
+.env
+
 # Python
 __pycache__/
 *.py[cod]

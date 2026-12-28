@@ -46,6 +46,9 @@ jobs:
 
       - name: Run pipeline
         run: python pipeline.py
+        env:
+          POSTHOG_PROJECT_TOKEN: ${{ vars.POSTHOG_PROJECT_TOKEN }}
+          POSTHOG_HOST: ${{ vars.POSTHOG_HOST }}
 
       - name: Commit output if changed
         run: |
