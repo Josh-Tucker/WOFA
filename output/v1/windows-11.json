@@ -42891,7 +42891,7 @@
             },
             "CVE-2026-44815": {
               "severity": "Important",
-              "cvss_score": 8.8,
+              "cvss_score": 9.8,
               "actively_exploited": false,
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-44815"
@@ -71077,7 +71077,7 @@
             },
             "CVE-2026-44815": {
               "severity": "Important",
-              "cvss_score": 8.8,
+              "cvss_score": 9.8,
               "actively_exploited": false,
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-44815"
@@ -99970,7 +99970,7 @@
             },
             "CVE-2026-44815": {
               "severity": "Important",
-              "cvss_score": 8.8,
+              "cvss_score": 9.8,
               "actively_exploited": false,
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-44815"
@@ -120427,7 +120427,7 @@
             },
             "CVE-2026-44815": {
               "severity": "Important",
-              "cvss_score": 8.8,
+              "cvss_score": 9.8,
               "actively_exploited": false,
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-44815"
@@ -123672,6 +123672,6 @@
       ]
     }
   ],
-  "UpdateHash": "226eca4158694ef725b587a925f0de5bdc57f7a4a2f0e86630e1b5c4cc40620e",
-  "LastCheck": "2026-12-28T22:49:28.103380+00:00"
+  "UpdateHash": "751e8cb3c51f7e0b1e4760bc998895f1868591992aae423e5bef0ed3fbff1543",
+  "LastCheck": "2026-12-29T07:30:19.330740+00:00"
 }

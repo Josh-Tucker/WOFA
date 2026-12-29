@@ -25985,7 +25985,7 @@
             },
             "CVE-2026-44815": {
               "severity": "Important",
-              "cvss_score": 8.8,
+              "cvss_score": 9.8,
               "actively_exploited": false,
               "in_kev": false,
               "nist_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-44815"
@@ -28218,6 +28218,6 @@
       ]
     }
   ],
-  "UpdateHash": "eb42b63768cbddda88dfd62a75d1c0d3d27fbc74fa6990b01c99c702bb59445a",
-  "LastCheck": "2026-12-28T22:49:28.103380+00:00"
+  "UpdateHash": "deb04a28ade3d951a0bb266ccd7e6705be29b98589a0abf5557745dce31a9776",
+  "LastCheck": "2026-12-29T07:30:19.330740+00:00"
 }
